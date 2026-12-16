@@ -100,7 +100,7 @@ if (!stripe) {
 
 // --- Livraison -------------------------------------------------------------
 
-const SHIPPING_FEE = 4.9; // frais de port pour la livraison à domicile
+const SHIPPING_FEE = 5.9; // frais de port pour la livraison à domicile
 const PICKUP_CITY = 'Perpignan'; // remise en main propre, gratuite
 
 // --- Application -----------------------------------------------------------
