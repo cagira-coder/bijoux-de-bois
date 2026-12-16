@@ -101,6 +101,7 @@ if (!stripe) {
 // --- Livraison -------------------------------------------------------------
 
 const SHIPPING_FEE = 5.9; // frais de port pour la livraison à domicile
+const RELAY_FEE = 4.9; // point relais Mondial Relay (étiquette créée par le vendeur)
 const PICKUP_CITY = 'Perpignan'; // remise en main propre, gratuite
 
 // --- Application -----------------------------------------------------------
@@ -147,6 +148,7 @@ app.post('/api/webhook', express.raw({ type: 'application/json' }), async (req, 
       shipping: session.shipping_details || session.collected_information?.shipping_details || null,
       delivery: session.metadata?.delivery || 'home',
       phone: session.customer_details?.phone || null,
+      relay: relayPoint(session),
     });
     if (paid && !order.stockUpdated) {
       const alert = await decrementStock(session.id);
@@ -210,7 +212,7 @@ app.use('/api/admin', require('./admin')({ catalog, categoryStore, stripe, dataD
 // --- API -------------------------------------------------------------------
 
 app.get('/api/config', (req, res) => {
-  res.json({ currency: CURRENCY, paymentsEnabled: Boolean(stripe), shippingFee: SHIPPING_FEE, pickupCity: PICKUP_CITY });
+  res.json({ currency: CURRENCY, paymentsEnabled: Boolean(stripe), shippingFee: SHIPPING_FEE, relayFee: RELAY_FEE, pickupCity: PICKUP_CITY });
 });
 
 app.get('/api/products', (req, res) => {
@@ -284,26 +286,42 @@ app.post('/api/checkout', async (req, res) => {
   }
 
   // Remise en main propre : pas d'adresse, mais un téléphone pour fixer le rendez-vous.
-  const delivery = req.body?.delivery === 'pickup' ? 'pickup' : 'home';
-  const deliveryOptions = delivery === 'pickup'
-    ? {
+  // Point relais : adresse, téléphone et relais souhaité, nécessaires pour l'étiquette Mondial Relay.
+  const delivery = ['pickup', 'relay'].includes(req.body?.delivery) ? req.body.delivery : 'home';
+  const shippingRate = (name, fee) => [{
+    shipping_rate_data: {
+      type: 'fixed_amount',
+      display_name: name,
+      fixed_amount: { amount: Math.round(fee * 100), currency: CURRENCY },
+    },
+  }];
+  let deliveryOptions;
+  if (delivery === 'pickup') {
+    deliveryOptions = {
       phone_number_collection: { enabled: true },
       custom_text: {
         submit: { message: `Remise en main propre à ${PICKUP_CITY} : nous vous contacterons pour fixer le rendez-vous.` },
       },
-    }
-    : {
+    };
+  } else if (delivery === 'relay') {
+    deliveryOptions = {
+      phone_number_collection: { enabled: true },
+      shipping_address_collection: { allowed_countries: ['FR', 'BE', 'LU'] },
+      shipping_options: shippingRate('Point relais Mondial Relay', RELAY_FEE),
+      custom_fields: [{
+        key: 'relais',
+        label: { type: 'custom', custom: 'Point relais souhaité (nom et code postal)' },
+        type: 'text',
+      }],
+    };
+  } else {
+    deliveryOptions = {
       shipping_address_collection: {
         allowed_countries: ['FR', 'BE', 'CH', 'LU', 'DE', 'ES', 'IT', 'NL', 'MC'],
       },
-      shipping_options: [{
-        shipping_rate_data: {
-          type: 'fixed_amount',
-          display_name: 'Livraison à domicile',
-          fixed_amount: { amount: Math.round(SHIPPING_FEE * 100), currency: CURRENCY },
-        },
-      }],
+      shipping_options: shippingRate('Livraison à domicile', SHIPPING_FEE),
     };
+  }
 
   try {
     const session = await stripe.checkout.sessions.create({
@@ -351,6 +369,11 @@ app.get('/api/order/:sessionId', async (req, res) => {
 });
 
 // --- Utilitaires -----------------------------------------------------------
+
+// Point relais saisi par le client sur la page de paiement (livraison Mondial Relay).
+function relayPoint(session) {
+  return session.custom_fields?.find((f) => f.key === 'relais')?.text?.value || null;
+}
 
 // Stripe n'affiche que des images accessibles publiquement en https, au format JPG ou PNG.
 function publicImageUrl(product, base) {

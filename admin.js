@@ -428,6 +428,7 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
               shipping: s.shipping_details || s.collected_information?.shipping_details || null,
               delivery: s.metadata?.delivery || 'home',
               phone: s.customer_details?.phone || null,
+              relay: s.custom_fields?.find((f) => f.key === 'relais')?.text?.value || null,
               items: (s.line_items?.data || []).map((line) => ({
                 name: line.description,
                 quantity: line.quantity,

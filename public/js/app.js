@@ -324,7 +324,7 @@
         return;
       }
 
-      const fee = delivery === 'home' ? config.shippingFee || 0 : 0;
+      const fee = deliveryFee(delivery);
       const total = lines.reduce((sum, l) => sum + l.product.price * l.quantity, 0) + fee;
       const count = lines.reduce((n, l) => n + l.quantity, 0);
       const demoNotice = config.paymentsEnabled
@@ -358,6 +358,7 @@
             <div class="summary__row"><span>Articles</span><span>${count}</span></div>
             <fieldset class="delivery">
               <legend>Mode de livraison</legend>
+              <label><input type="radio" name="delivery" value="relay"${delivery === 'relay' ? ' checked' : ''}> Point relais Mondial Relay (${formatPrice(config.relayFee || 0)})</label>
               <label><input type="radio" name="delivery" value="home"${delivery === 'home' ? ' checked' : ''}> Livraison à domicile (${formatPrice(config.shippingFee || 0)})</label>
               <label><input type="radio" name="delivery" value="pickup"${delivery === 'pickup' ? ' checked' : ''}> Remise en main propre à ${escapeHtml(config.pickupCity || '')} (gratuite)</label>
             </fieldset>
@@ -423,7 +424,7 @@
             const p = byId.get(l.id);
             return { name: p.name, quantity: l.quantity, amount: p.price * l.quantity };
           });
-          if (delivery === 'home') lines.push({ name: 'Livraison à domicile', quantity: 1, amount: config.shippingFee || 0 });
+          if (delivery !== 'pickup') lines.push({ name: DELIVERY_NAMES[delivery], quantity: 1, amount: deliveryFee(delivery) });
           const total = lines.reduce((sum, l) => sum + l.amount, 0);
           localStorage.setItem(LAST_ORDER_KEY, JSON.stringify({ items: lines, total }));
         }
@@ -435,6 +436,11 @@
       }
     }
   }
+
+  // ---------- Livraison ----------
+
+  const DELIVERY_NAMES = { home: 'Livraison à domicile', relay: 'Point relais Mondial Relay' };
+  const deliveryFee = (mode) => ({ home: config.shippingFee, relay: config.relayFee })[mode] || 0;
 
   // ---------- Confirmation ----------
 
@@ -474,7 +480,7 @@
         $('#status-text').textContent = 'Votre paiement est en cours de confirmation par votre banque. Vous recevrez un e-mail dès qu’il sera validé.';
       }
       const items = order.shippingAmount
-        ? [...order.items, { name: 'Livraison à domicile', quantity: 1, amount: order.shippingAmount }]
+        ? [...order.items, { name: DELIVERY_NAMES[order.delivery], quantity: 1, amount: order.shippingAmount }]
         : order.items;
       root.innerHTML = `
         ${order.delivery === 'pickup' ? '<p>Remise en main propre : nous vous contacterons pour fixer le rendez-vous.</p>' : ''}
