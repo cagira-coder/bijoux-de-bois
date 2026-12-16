@@ -335,6 +335,8 @@ app.post('/api/checkout', async (req, res) => {
         ...(baseUrl(req).startsWith('https://') ? { icon: { type: 'url', url: `${baseUrl(req)}/icone.png` } } : {}),
       },
       metadata: { delivery },
+      // Ajouté au libellé bancaire du compte (paiements par carte) pour identifier la boutique.
+      payment_intent_data: { statement_descriptor_suffix: 'BIJOUX DE BOIS' },
       success_url: `${baseUrl(req)}/success.html?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${baseUrl(req)}/cancel.html`,
     });
