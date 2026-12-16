@@ -365,7 +365,7 @@
             <div class="summary__row"><span>Livraison</span><span>${fee ? formatPrice(fee) : 'Gratuite'}</span></div>
             <div class="summary__row summary__row--total"><span>Total</span><span>${formatPrice(total)}</span></div>
             <button type="button" class="btn btn--primary btn--lg btn--block" id="checkout-btn">Payer ${formatPrice(total)}</button>
-            <p class="summary__note">Paiement sécurisé par carte bancaire via Stripe.</p>
+            <p class="summary__note">Paiement sécurisé par carte bancaire ou PayPal, via Stripe.</p>
           </aside>
         </div>`;
       applyFocus(root);
