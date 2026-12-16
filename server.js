@@ -336,7 +336,7 @@ app.post('/api/checkout', async (req, res) => {
       },
       metadata: { delivery },
       // Ajouté au libellé bancaire du compte (paiements par carte) pour identifier la boutique.
-      payment_intent_data: { statement_descriptor_suffix: 'BIJOUX DE BOIS' },
+      payment_intent_data: { statement_descriptor_suffix: 'BIJOUXBOIS' },
       success_url: `${baseUrl(req)}/success.html?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${baseUrl(req)}/cancel.html`,
     });
