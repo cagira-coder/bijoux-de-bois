@@ -71,7 +71,7 @@ Enregistrez avec `Ctrl+O` puis `Entrée`, quittez avec `Ctrl+X`, puis :
 pm2 restart boutique
 ```
 
-Dans le Dashboard Stripe, l'URL du webhook à déclarer est `https://bijoux-de-bois.com/api/webhook` (voir le README).
+Dans le Dashboard Stripe, déclarez le webhook `https://bijoux-de-bois.com/api/webhook` avec les événements `checkout.session.completed`, `checkout.session.async_payment_succeeded` et `checkout.session.async_payment_failed`, puis collez son secret de signature (`whsec_…`) après `STRIPE_WEBHOOK_SECRET=` dans le même fichier `.env` et refaites `pm2 restart boutique`. Sans webhook, le stock ne baisse pas après une vente.
 
 ### 5. Déploiement automatique depuis GitHub
 

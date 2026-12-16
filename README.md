@@ -100,11 +100,14 @@ En mode test, utilisez la carte `4242 4242 4242 4242`, n'importe quelle date d'e
 2. Remplacez la clé de test par la **clé secrète live** (`sk_live_...`) dans `.env`.
 3. Mettez `BASE_URL` à l'adresse publique de votre site (en `https://`).
 
-## Enregistrer les commandes (webhook, facultatif)
+## Webhook Stripe (stock et commandes)
 
-Les commandes sont toujours visibles dans le Dashboard Stripe. Pour qu'elles soient aussi écrites dans `data/orders.json` :
+Le webhook retire du stock les articles vendus, enregistre les commandes dans `data/orders.json` et signale dans l'administration les paiements refusés et les ventes au-delà du stock. Sans lui, les paiements fonctionnent mais le stock ne baisse pas.
 
-1. Dans Stripe, **Développeurs → Webhooks → Ajouter un endpoint** avec l'URL `https://votre-site.fr/api/webhook` et l'événement `checkout.session.completed`.
+1. Dans Stripe, **Développeurs → Webhooks → Ajouter un endpoint** avec l'URL `https://votre-site.fr/api/webhook` et ces trois événements :
+   - `checkout.session.completed`
+   - `checkout.session.async_payment_succeeded`
+   - `checkout.session.async_payment_failed`
 2. Copiez le **secret de signature** (`whsec_...`) dans `.env` :
 
    ```
