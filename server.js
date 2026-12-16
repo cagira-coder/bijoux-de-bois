@@ -98,6 +98,11 @@ if (!stripe) {
   console.warn('STRIPE_SECRET_KEY absente : le paiement tourne en mode démonstration (aucun paiement réel).');
 }
 
+// --- Livraison -------------------------------------------------------------
+
+const SHIPPING_FEE = 4.9; // frais de port pour la livraison à domicile
+const PICKUP_CITY = 'Perpignan'; // remise en main propre, gratuite
+
 // --- Application -----------------------------------------------------------
 
 const app = express();
@@ -140,6 +145,8 @@ app.post('/api/webhook', express.raw({ type: 'application/json' }), async (req, 
       currency: session.currency,
       status,
       shipping: session.shipping_details || session.collected_information?.shipping_details || null,
+      delivery: session.metadata?.delivery || 'home',
+      phone: session.customer_details?.phone || null,
     });
     if (paid && !order.stockUpdated) {
       const alert = await decrementStock(session.id);
@@ -203,7 +210,7 @@ app.use('/api/admin', require('./admin')({ catalog, categoryStore, stripe, dataD
 // --- API -------------------------------------------------------------------
 
 app.get('/api/config', (req, res) => {
-  res.json({ currency: CURRENCY, paymentsEnabled: Boolean(stripe) });
+  res.json({ currency: CURRENCY, paymentsEnabled: Boolean(stripe), shippingFee: SHIPPING_FEE, pickupCity: PICKUP_CITY });
 });
 
 app.get('/api/products', (req, res) => {
@@ -276,14 +283,35 @@ app.post('/api/checkout', async (req, res) => {
     return res.json({ demo: true, url: `${baseUrl(req)}/success.html?demo=1` });
   }
 
+  // Remise en main propre : pas d'adresse, mais un téléphone pour fixer le rendez-vous.
+  const delivery = req.body?.delivery === 'pickup' ? 'pickup' : 'home';
+  const deliveryOptions = delivery === 'pickup'
+    ? {
+      phone_number_collection: { enabled: true },
+      custom_text: {
+        submit: { message: `Remise en main propre à ${PICKUP_CITY} : nous vous contacterons pour fixer le rendez-vous.` },
+      },
+    }
+    : {
+      shipping_address_collection: {
+        allowed_countries: ['FR', 'BE', 'CH', 'LU', 'DE', 'ES', 'IT', 'NL', 'MC'],
+      },
+      shipping_options: [{
+        shipping_rate_data: {
+          type: 'fixed_amount',
+          display_name: 'Livraison à domicile',
+          fixed_amount: { amount: Math.round(SHIPPING_FEE * 100), currency: CURRENCY },
+        },
+      }],
+    };
+
   try {
     const session = await stripe.checkout.sessions.create({
       mode: 'payment',
       locale: 'fr',
       line_items: lineItems,
-      shipping_address_collection: {
-        allowed_countries: ['FR', 'BE', 'CH', 'LU', 'DE', 'ES', 'IT', 'NL', 'MC'],
-      },
+      ...deliveryOptions,
+      metadata: { delivery },
       success_url: `${baseUrl(req)}/success.html?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${baseUrl(req)}/cancel.html`,
     });
@@ -309,6 +337,8 @@ app.get('/api/order/:sessionId', async (req, res) => {
       email: session.customer_details?.email || null,
       total: session.amount_total / 100,
       currency: session.currency,
+      delivery: session.metadata?.delivery || 'home',
+      shippingAmount: (session.total_details?.amount_shipping || 0) / 100,
       items: (session.line_items?.data || []).map((line) => ({
         name: line.description,
         quantity: line.quantity,

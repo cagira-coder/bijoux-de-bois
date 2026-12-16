@@ -564,7 +564,9 @@
             ${o.alert ? `<p class="order__alert">⚠ ${escapeHtml(o.alert)}</p>` : ''}
             <div class="order__body">
               ${o.items?.length ? `<div><h4>Articles</h4><ul>${o.items.map((it) => `<li>${escapeHtml(it.name)} × ${it.quantity} — ${money.format(it.amount)}</li>`).join('')}</ul></div>` : ''}
-              ${formatAddress(o.shipping) ? `<div><h4>Livraison</h4><address>${escapeHtml(formatAddress(o.shipping))}</address></div>` : ''}
+              ${o.delivery === 'pickup'
+    ? `<div><h4>Remise en main propre</h4><p>${o.phone ? `Téléphone : ${escapeHtml(o.phone)}` : 'Contacter le client par e-mail'}</p></div>`
+    : formatAddress(o.shipping) ? `<div><h4>Livraison</h4><address>${escapeHtml(formatAddress(o.shipping))}</address></div>` : ''}
             </div>
           </article>`).join('')
         : '<p class="empty">Aucune commande pour le moment.</p>'}

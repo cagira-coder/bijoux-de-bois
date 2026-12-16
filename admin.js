@@ -426,6 +426,8 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
               status: saved?.status === 'failed' ? 'failed' : s.payment_status,
               ...(saved?.alert ? { alert: saved.alert } : {}),
               shipping: s.shipping_details || s.collected_information?.shipping_details || null,
+              delivery: s.metadata?.delivery || 'home',
+              phone: s.customer_details?.phone || null,
               items: (s.line_items?.data || []).map((line) => ({
                 name: line.description,
                 quantity: line.quantity,

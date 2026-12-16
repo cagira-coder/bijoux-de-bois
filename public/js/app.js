@@ -303,6 +303,7 @@
     const byId = new Map(products.map((p) => [p.id, p]));
 
     let firstRender = true;
+    let delivery = 'home';
     const render = () => {
       const stored = getCart();
       // Les produits retirés du catalogue ou épuisés sont retirés du panier, et les quantités
@@ -323,7 +324,8 @@
         return;
       }
 
-      const total = lines.reduce((sum, l) => sum + l.product.price * l.quantity, 0);
+      const fee = delivery === 'home' ? config.shippingFee || 0 : 0;
+      const total = lines.reduce((sum, l) => sum + l.product.price * l.quantity, 0) + fee;
       const count = lines.reduce((n, l) => n + l.quantity, 0);
       const demoNotice = config.paymentsEnabled
         ? ''
@@ -354,7 +356,12 @@
           <aside class="summary">
             <h2>Récapitulatif</h2>
             <div class="summary__row"><span>Articles</span><span>${count}</span></div>
-            <div class="summary__row"><span>Livraison</span><span>Calculée au paiement</span></div>
+            <fieldset class="delivery">
+              <legend>Mode de livraison</legend>
+              <label><input type="radio" name="delivery" value="home"${delivery === 'home' ? ' checked' : ''}> Livraison à domicile (${formatPrice(config.shippingFee || 0)})</label>
+              <label><input type="radio" name="delivery" value="pickup"${delivery === 'pickup' ? ' checked' : ''}> Remise en main propre à ${escapeHtml(config.pickupCity || '')} (gratuite)</label>
+            </fieldset>
+            <div class="summary__row"><span>Livraison</span><span>${fee ? formatPrice(fee) : 'Gratuite'}</span></div>
             <div class="summary__row summary__row--total"><span>Total</span><span>${formatPrice(total)}</span></div>
             <button type="button" class="btn btn--primary btn--lg btn--block" id="checkout-btn">Payer ${formatPrice(total)}</button>
             <p class="summary__note">Paiement sécurisé par carte bancaire via Stripe.</p>
@@ -385,6 +392,11 @@
     });
 
     root.addEventListener('change', (e) => {
+      if (e.target.name === 'delivery') {
+        delivery = e.target.value;
+        render();
+        return;
+      }
       const input = e.target.closest('[data-qty-input]');
       if (!input) return;
       setQuantity(byId.get(input.closest('.cart-item').dataset.id), parseInt(input.value, 10) || 1);
@@ -401,7 +413,7 @@
         const res = await fetch('/api/checkout', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ items }),
+          body: JSON.stringify({ items, delivery }),
         });
         const data = await res.json().catch(() => ({}));
         if (!res.ok) throw new Error(data.error || 'Le paiement est indisponible pour le moment.');
@@ -411,6 +423,7 @@
             const p = byId.get(l.id);
             return { name: p.name, quantity: l.quantity, amount: p.price * l.quantity };
           });
+          if (delivery === 'home') lines.push({ name: 'Livraison à domicile', quantity: 1, amount: config.shippingFee || 0 });
           const total = lines.reduce((sum, l) => sum + l.amount, 0);
           localStorage.setItem(LAST_ORDER_KEY, JSON.stringify({ items: lines, total }));
         }
@@ -460,9 +473,13 @@
         $('#status-title').textContent = 'Commande enregistrée';
         $('#status-text').textContent = 'Votre paiement est en cours de confirmation par votre banque. Vous recevrez un e-mail dès qu’il sera validé.';
       }
+      const items = order.shippingAmount
+        ? [...order.items, { name: 'Livraison à domicile', quantity: 1, amount: order.shippingAmount }]
+        : order.items;
       root.innerHTML = `
+        ${order.delivery === 'pickup' ? '<p>Remise en main propre : nous vous contacterons pour fixer le rendez-vous.</p>' : ''}
         ${order.email ? `<p>Un reçu a été envoyé à <strong>${escapeHtml(order.email)}</strong>.</p>` : ''}
-        ${orderLines(order.items, order.total)}`;
+        ${orderLines(items, order.total)}`;
     } catch {
       // Le récapitulatif est facultatif.
     }
