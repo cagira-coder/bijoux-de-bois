@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Bijoux de Bois</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand"><span class="brand__mark">✦</span>Bijoux de Bois</a>
+      <nav class="nav">
+        <a href="/">Boutique</a>
+        <a href="/cart.html" class="cart-link">Panier <span class="badge" data-cart-count hidden>0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="legal">
+      <h1>Nous contacter</h1>
+      <p>Une question sur un bijou, une commande ou une livraison ? Écrivez-nous, nous vous répondons par e-mail dès que possible.</p>
+      <form id="contact-form" class="contact" novalidate>
+        <label for="c-name">Votre nom</label>
+        <input id="c-name" name="name" required maxlength="80" autocomplete="name">
+        <label for="c-email">Votre adresse e-mail</label>
+        <input id="c-email" name="email" type="email" required maxlength="120" autocomplete="email">
+        <label for="c-message">Votre message</label>
+        <textarea id="c-message" name="message" required rows="7" maxlength="3000"></textarea>
+        <div class="contact__trap" aria-hidden="true"><label for="c-website">Ne pas remplir</label><input id="c-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <p class="contact__error" id="contact-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--primary">Envoyer</button>
+      </form>
+      <p id="contact-done" class="contact__done" hidden>Merci, votre message est bien envoyé. Nous vous répondons rapidement.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Bijoux de Bois. Tous droits réservés. · <a href="/conditions-de-vente.html">Conditions de vente</a> · <a href="/mentions-legales.html">Mentions légales</a> · <a href="/contact.html">Contact</a></span>
+      <span>Paiement sécurisé par <a href="https://stripe.com" target="_blank" rel="noopener">Stripe</a></span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -685,6 +685,53 @@
       </div>`;
   }
 
+  // ---------- Messages ----------
+
+  async function renderMessages() {
+    view.innerHTML = '<p class="muted">Chargement…</p>';
+    let list;
+    try {
+      list = await api('/messages');
+    } catch (err) {
+      view.innerHTML = `<p class="empty">${escapeHtml(err.message)}</p>`;
+      return;
+    }
+    view.innerHTML = `
+      <div class="admin-head"><div><h1>Messages</h1><p>Envoyés depuis le formulaire de contact. Répondez avec le bouton : il ouvre votre messagerie.</p></div></div>
+      <div class="orders">
+        ${list.length ? list.map((m) => `
+          <article class="order" data-id="${escapeHtml(m.id)}">
+            <div class="order__head">
+              <strong>${escapeHtml(m.name)}</strong>
+              <span>${escapeHtml(m.email)}</span>
+              <span class="order__date">${dateFmt.format(new Date(m.date))}</span>
+            </div>
+            <p style="white-space: pre-wrap">${escapeHtml(m.message)}</p>
+            <p>
+              <a class="btn btn--primary btn--sm" href="mailto:${escapeHtml(m.email)}?subject=${encodeURIComponent('Bijoux de Bois : votre message')}">Répondre</a>
+              <button type="button" class="btn btn--danger btn--sm" data-delete>Supprimer</button>
+            </p>
+          </article>`).join('') : '<p class="empty">Aucun message pour le moment.</p>'}
+      </div>`;
+    view.addEventListener('click', async (e) => {
+      const del = e.target.closest('[data-delete]');
+      const card = e.target.closest('[data-id]');
+      if (!del || !card) return;
+      if (!del.dataset.confirm) {
+        del.dataset.confirm = '1';
+        del.textContent = 'Confirmer la suppression';
+        setTimeout(() => { delete del.dataset.confirm; del.textContent = 'Supprimer'; }, 4000);
+        return;
+      }
+      try {
+        await api(`/messages/${encodeURIComponent(card.dataset.id)}`, { method: 'DELETE' });
+        renderMessages();
+      } catch (err) {
+        toast(err.message, true);
+      }
+    }, { once: true });
+  }
+
   // ---------- Mot de passe ----------
 
   function renderAccount() {
@@ -719,6 +766,7 @@
     if (route === 'produit' && arg) return renderProductForm(decodeURIComponent(arg));
     if (route === 'categories') return renderCategories();
     if (route === 'commandes') return renderOrders();
+    if (route === 'messages') return renderMessages();
     if (route === 'compte') return renderAccount();
     return renderProducts();
   }

@@ -278,6 +278,21 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
     res.json({ ok: true });
   });
 
+  // --- Messages du formulaire de contact -----------------------------------
+  const messagesFile = path.join(dataDir, 'messages.json');
+  const readMessages = () => { try { return JSON.parse(fs.readFileSync(messagesFile, 'utf8')); } catch { return []; } };
+
+  router.get('/messages', requireAuth, (req, res) => res.json(readMessages().reverse()));
+
+  router.delete('/messages/:id', requireAuth, (req, res) => {
+    const list = readMessages();
+    const next = list.filter((m) => m.id !== req.params.id);
+    if (next.length === list.length) return res.status(404).json({ error: 'Message introuvable.' });
+    fs.writeFileSync(`${messagesFile}.tmp`, JSON.stringify(next, null, 2));
+    fs.renameSync(`${messagesFile}.tmp`, messagesFile);
+    res.json({ ok: true });
+  });
+
   // Actions groupées : catégorie, mise en ligne / masquage, suppression.
   router.post('/bulk', requireAuth, (req, res) => {
     const ids = new Set(Array.isArray(req.body?.ids) ? req.body.ids.map(String) : []);

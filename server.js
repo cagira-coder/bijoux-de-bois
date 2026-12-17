@@ -4,6 +4,7 @@ require('dotenv').config();
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const express = require('express');
 
 const PORT = Number(process.env.PORT) || 3000;
@@ -216,6 +217,36 @@ app.get('/api/config', (req, res) => {
 });
 
 // Les produits masqués (hidden: true, ex. catégorie « À trier ») ne sont jamais visibles en boutique.
+// --- Formulaire de contact -------------------------------------------------
+// Les messages sont enregistrés dans data/messages.json et lus dans l'administration.
+const MESSAGES_FILE = path.join(DATA_DIR, 'messages.json');
+const contactHits = new Map(); // ip -> horodatages (5 messages par heure et par adresse)
+
+app.post('/api/contact', (req, res) => {
+  const body = req.body || {};
+  if (body.website) return res.json({ ok: true }); // champ piège : réservé aux robots
+  const name = String(body.name || '').trim().slice(0, 80);
+  const email = String(body.email || '').trim().slice(0, 120);
+  const message = String(body.message || '').trim().slice(0, 3000);
+  if (!name || !message) return res.status(400).json({ error: 'Indiquez votre nom et votre message.' });
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ error: 'Adresse e-mail invalide.' });
+  if (message.length < 5) return res.status(400).json({ error: 'Votre message est trop court.' });
+
+  const now = Date.now();
+  const hits = (contactHits.get(req.ip) || []).filter((t) => now - t < 3600_000);
+  if (hits.length >= 5) return res.status(429).json({ error: 'Trop de messages envoyés. Réessayez plus tard.' });
+  contactHits.set(req.ip, [...hits, now]);
+
+  let list = [];
+  try { list = JSON.parse(fs.readFileSync(MESSAGES_FILE, 'utf8')); } catch { /* premier message */ }
+  list.push({ id: crypto.randomBytes(6).toString('hex'), date: new Date(now).toISOString(), name, email, message });
+  const tmp = `${MESSAGES_FILE}.tmp`;
+  fs.writeFileSync(tmp, JSON.stringify(list, null, 2));
+  fs.renameSync(tmp, MESSAGES_FILE);
+  console.log(`Nouveau message de contact de ${name}`);
+  res.status(201).json({ ok: true });
+});
+
 const isOnline = (p) => p && p.hidden !== true;
 
 app.get('/api/products', (req, res) => {

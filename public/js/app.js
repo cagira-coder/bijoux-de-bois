@@ -504,10 +504,36 @@
     }
   });
 
+  function initContact() {
+    const form = document.getElementById('contact-form');
+    const errorEl = document.getElementById('contact-error');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errorEl.hidden = true;
+      const button = form.querySelector('button[type=submit]');
+      button.disabled = true;
+      try {
+        const res = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || "Envoi impossible, réessayez.");
+        form.hidden = true;
+        document.getElementById('contact-done').hidden = false;
+      } catch (err) {
+        errorEl.textContent = err.message;
+        errorEl.hidden = false;
+        button.disabled = false;
+      }
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', async () => {
     updateCartBadge();
     await loadConfig();
-    const inits = { home: initHome, product: initProduct, cart: initCart, success: initSuccess };
+    const inits = { home: initHome, product: initProduct, cart: initCart, success: initSuccess, contact: initContact };
     const init = inits[document.body.dataset.page];
     if (init) init();
   });
