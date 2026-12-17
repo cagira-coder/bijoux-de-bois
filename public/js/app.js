@@ -504,6 +504,54 @@
     }
   });
 
+  // Affiche le texte des conditions de vente (titres « ## », listes « - », liens [texte](url)).
+  async function initLegalText() {
+    const box = document.getElementById('legal-text');
+    const date = document.getElementById('legal-date');
+    try {
+      const res = await fetch('/api/pages/conditions-de-vente');
+      if (!res.ok) throw new Error();
+      const page = await res.json();
+      const addInline = (el, text) => {
+        const re = /\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]+)\)/g;
+        let last = 0;
+        for (const m of text.matchAll(re)) {
+          el.append(text.slice(last, m.index));
+          const a = document.createElement('a');
+          a.textContent = m[1];
+          a.href = m[2];
+          if (m[2].startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
+          el.append(a);
+          last = m.index + m[0].length;
+        }
+        el.append(text.slice(last));
+      };
+      const nodes = [];
+      let ul = null;
+      for (const block of page.text.split(/\n\s*\n/)) {
+        const lines = block.trim().split('\n');
+        if (lines[0].startsWith('- ')) {
+          ul = document.createElement('ul');
+          for (const line of lines) { const li = document.createElement('li'); addInline(li, line.replace(/^-\s*/, '')); ul.append(li); }
+          nodes.push(ul);
+        } else if (lines[0].startsWith('## ')) {
+          const h = document.createElement('h2');
+          addInline(h, lines[0].slice(3));
+          nodes.push(h);
+          if (lines.length > 1) { const p = document.createElement('p'); addInline(p, lines.slice(1).join(' ')); nodes.push(p); }
+        } else {
+          const p = document.createElement('p');
+          addInline(p, lines.join(' '));
+          nodes.push(p);
+        }
+      }
+      box.replaceChildren(...nodes);
+      date.textContent = `Dernière mise à jour : ${new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' }).format(new Date(page.updatedAt))}`;
+    } catch {
+      box.textContent = 'Impossible de charger les conditions de vente. Réessayez dans un instant.';
+    }
+  }
+
   function initContact() {
     const form = document.getElementById('contact-form');
     const errorEl = document.getElementById('contact-error');
@@ -533,7 +581,7 @@
   document.addEventListener('DOMContentLoaded', async () => {
     updateCartBadge();
     await loadConfig();
-    const inits = { home: initHome, product: initProduct, cart: initCart, success: initSuccess, contact: initContact };
+    const inits = { home: initHome, product: initProduct, cart: initCart, success: initSuccess, contact: initContact, legalcgv: initLegalText };
     const init = inits[document.body.dataset.page];
     if (init) init();
   });

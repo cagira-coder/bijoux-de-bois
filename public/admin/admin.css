@@ -137,3 +137,13 @@
 .prow { grid-template-columns: 28px 64px 1fr auto; }
 .prow__sel { display: flex; align-items: center; justify-content: center; }
 @media (max-width: 560px) { .prow { grid-template-columns: 28px 56px 1fr; } }
+
+/* Cases à cocher agrandies */
+.prow__sel input, .bulk label input[type=checkbox], #f-hidden, .ptools__check input { width: 26px; height: 26px; cursor: pointer; accent-color: var(--accent); }
+.prow { grid-template-columns: 40px 64px 1fr auto; }
+.prow__sel { width: 40px; }
+.bulk label, .ptools__check { display: flex; gap: 0.5rem; align-items: center; font-weight: 600; cursor: pointer; }
+.cgv-text { min-height: 60vh; width: 100%; font-family: inherit; line-height: 1.5; }
+@media (max-width: 560px) { .prow { grid-template-columns: 40px 56px 1fr; } }
+.bigcheck { display: flex; gap: 0.6rem; align-items: center; font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+.bigcheck input { width: 26px; height: 26px; accent-color: var(--accent); }

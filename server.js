@@ -217,6 +217,16 @@ app.get('/api/config', (req, res) => {
 });
 
 // Les produits masqués (hidden: true, ex. catégorie « À trier ») ne sont jamais visibles en boutique.
+// --- Conditions de vente modifiables depuis l'administration ----------------
+// Texte personnalisé dans data/pages.json ; à défaut, le texte d'origine data/cgv.default.txt.
+const PAGES_FILE = path.join(DATA_DIR, 'pages.json');
+app.get('/api/pages/conditions-de-vente', (req, res) => {
+  let custom = null;
+  try { custom = JSON.parse(fs.readFileSync(PAGES_FILE, 'utf8'))['conditions-de-vente']; } catch { /* pas de version personnalisée */ }
+  if (custom && typeof custom.text === 'string' && custom.text.trim()) return res.json(custom);
+  res.json({ text: fs.readFileSync(path.join(DATA_DIR, 'cgv.default.txt'), 'utf8'), updatedAt: '2026-12-17T00:00:00.000Z' });
+});
+
 // --- Formulaire de contact -------------------------------------------------
 // Les messages sont enregistrés dans data/messages.json et lus dans l'administration.
 const MESSAGES_FILE = path.join(DATA_DIR, 'messages.json');

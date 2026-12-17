@@ -353,7 +353,7 @@
           </div>
         </div>
         <div class="field">
-          <label><input id="f-hidden" type="checkbox" ${product.hidden ? 'checked' : ''}> Masqué (hors ligne, invisible en boutique)</label>
+          <label class="bigcheck"><input id="f-hidden" type="checkbox" ${product.hidden ? 'checked' : ''}> Masqué (hors ligne, invisible en boutique)</label>
         </div>
         <div class="field">
           <label for="f-short">Résumé (une ligne)</label>
@@ -740,6 +740,65 @@
     }, { once: true });
   }
 
+  // ---------- Conditions de vente ----------
+
+  async function renderCgv() {
+    view.innerHTML = '<p class="muted">Chargement…</p>';
+    let page;
+    try {
+      page = await api('/pages/conditions-de-vente');
+    } catch (err) {
+      view.innerHTML = `<p class="empty">${escapeHtml(err.message)}</p>`;
+      return;
+    }
+    view.innerHTML = `
+      <div class="admin-head">
+        <div>
+          <h1>Conditions de vente</h1>
+          <p>${page.custom ? `Texte modifié le ${dateFmt.format(new Date(page.updatedAt))}.` : "Texte d'origine (jamais modifié)."} <a href="/conditions-de-vente.html" target="_blank" rel="noopener">Voir la page ↗</a></p>
+        </div>
+      </div>
+      <form id="cgv-form" class="form">
+        <div class="field">
+          <label for="cgv-text">Texte de la page</label>
+          <textarea id="cgv-text" class="cgv-text" spellcheck="true">${escapeHtml(page.text)}</textarea>
+          <small>Pour un titre, commencez la ligne par <code>## </code>. Pour une liste, commencez chaque ligne par <code>- </code>. Laissez une ligne vide entre deux paragraphes. Un lien s'écrit <code>[texte](https://adresse)</code>.</small>
+        </div>
+        <div class="form__actions">
+          <button type="submit" class="btn btn--primary">Enregistrer</button>
+          ${page.custom ? '<button type="button" class="btn btn--ghost" id="cgv-reset">Revenir au texte d\'origine</button>' : ''}
+        </div>
+      </form>`;
+    $('#cgv-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try {
+        await api('/pages/conditions-de-vente', { method: 'PUT', body: { text: $('#cgv-text').value } });
+        toast('Conditions de vente enregistrées.');
+        renderCgv();
+      } catch (err) {
+        toast(err.message, true);
+      }
+    });
+    const reset = $('#cgv-reset');
+    if (reset) {
+      reset.addEventListener('click', async () => {
+        if (!reset.dataset.confirm) {
+          reset.dataset.confirm = '1';
+          reset.textContent = 'Confirmer : perdre mes modifications';
+          setTimeout(() => { delete reset.dataset.confirm; reset.textContent = "Revenir au texte d'origine"; }, 4000);
+          return;
+        }
+        try {
+          await api('/pages/conditions-de-vente', { method: 'DELETE' });
+          toast("Texte d'origine rétabli.");
+          renderCgv();
+        } catch (err) {
+          toast(err.message, true);
+        }
+      });
+    }
+  }
+
   // ---------- Mot de passe ----------
 
   function renderAccount() {
@@ -775,6 +834,7 @@
     if (route === 'categories') return renderCategories();
     if (route === 'commandes') return renderOrders();
     if (route === 'messages') return renderMessages();
+    if (route === 'cgv') return renderCgv();
     if (route === 'compte') return renderAccount();
     return renderProducts();
   }

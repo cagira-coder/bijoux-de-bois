@@ -293,6 +293,36 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
     res.json({ ok: true });
   });
 
+  // --- Conditions de vente (texte modifiable) ------------------------------
+  const pagesFile = path.join(dataDir, 'pages.json');
+  const readPages = () => { try { return JSON.parse(fs.readFileSync(pagesFile, 'utf8')); } catch { return {}; } };
+  const writePages = (pages) => {
+    fs.writeFileSync(`${pagesFile}.tmp`, JSON.stringify(pages, null, 2));
+    fs.renameSync(`${pagesFile}.tmp`, pagesFile);
+  };
+
+  router.get('/pages/conditions-de-vente', requireAuth, (req, res) => {
+    const custom = readPages()['conditions-de-vente'];
+    const text = custom?.text || fs.readFileSync(path.join(dataDir, 'cgv.default.txt'), 'utf8');
+    res.json({ text, custom: Boolean(custom?.text), updatedAt: custom?.updatedAt || null });
+  });
+
+  router.put('/pages/conditions-de-vente', requireAuth, (req, res) => {
+    const text = String(req.body?.text || '').replace(/\r\n/g, '\n').trim();
+    if (text.length < 20) return res.status(400).json({ error: 'Le texte est trop court.' });
+    if (text.length > 60000) return res.status(400).json({ error: 'Le texte est trop long.' });
+    writePages({ ...readPages(), 'conditions-de-vente': { text: `${text}\n`, updatedAt: new Date().toISOString() } });
+    res.json({ ok: true });
+  });
+
+  // Revient au texte d'origine.
+  router.delete('/pages/conditions-de-vente', requireAuth, (req, res) => {
+    const pages = readPages();
+    delete pages['conditions-de-vente'];
+    writePages(pages);
+    res.json({ ok: true });
+  });
+
   // Actions groupées : catégorie, mise en ligne / masquage, suppression.
   router.post('/bulk', requireAuth, (req, res) => {
     const ids = new Set(Array.isArray(req.body?.ids) ? req.body.ids.map(String) : []);

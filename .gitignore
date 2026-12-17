@@ -10,3 +10,4 @@ public/images/products/*.png
 public/images/products/*.webp
 data/categories.json
 data/messages.json
+data/pages.json
