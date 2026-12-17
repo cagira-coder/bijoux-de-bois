@@ -232,7 +232,7 @@ const rdv = require('./rdv')(DATA_DIR);
 const rdvHits = new Map();
 
 app.get('/api/rdv/slots', (req, res) => {
-  const type = rdv.TYPES.includes(req.query.type) ? req.query.type : 'retrait';
+  const type = rdv.TYPES.includes(req.query.type) ? req.query.type : 'telephone';
   res.json({ type, duration: rdv.getSettings(type).duration, days: rdv.availability(type) });
 });
 
@@ -242,7 +242,7 @@ app.post('/api/rdv', (req, res) => {
   const now = Date.now();
   const hits = (rdvHits.get(req.ip) || []).filter((t) => now - t < 3600_000);
   if (hits.length >= 5) return res.status(429).json({ error: 'Trop de réservations. Réessayez plus tard.' });
-  const result = rdv.book({ type: String(body.type || 'retrait'), date: String(body.date), time: String(body.time), name: body.name, email: body.email, phone: body.phone, note: body.note });
+  const result = rdv.book({ type: String(body.type || 'telephone'), order: String(body.order || ''), date: String(body.date), time: String(body.time), name: body.name, email: body.email, phone: body.phone, note: body.note });
   if (result.error) return res.status(409).json({ error: result.error });
   rdvHits.set(req.ip, [...hits, now]);
   console.log(`Nouveau rendez-vous ${result.booking.date} ${result.booking.time} : ${result.booking.name}`);

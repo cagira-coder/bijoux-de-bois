@@ -483,7 +483,7 @@
         ? [...order.items, { name: DELIVERY_NAMES[order.delivery], quantity: 1, amount: order.shippingAmount }]
         : order.items;
       root.innerHTML = `
-        ${order.delivery === 'pickup' ? '<p>Remise en main propre : nous vous contacterons pour fixer le rendez-vous.</p>' : ''}
+        ${order.delivery === 'pickup' ? `<p>Remise en main propre à Perpignan : <a class="btn btn--primary" href="/rendez-vous.html?order=${encodeURIComponent(sessionId)}">choisissez votre créneau de rendez-vous</a></p>` : ''}
         ${order.email ? `<p>Un reçu a été envoyé à <strong>${escapeHtml(order.email)}</strong>.</p>` : ''}
         ${orderLines(items, order.total)}`;
     } catch {
@@ -568,12 +568,14 @@
         done: 'Nous vous appellerons au numéro indiqué.',
       },
     };
-    let type = new URLSearchParams(location.search).get('type') === 'telephone' ? 'telephone' : 'retrait';
+    // Avec un numéro de commande (lien de la page de confirmation) : remise en main propre. Sinon : rendez-vous téléphonique.
+    const order = new URLSearchParams(location.search).get('order') || '';
+    const type = /^cs_(test|live)_[A-Za-z0-9]+$/.test(order) ? 'retrait' : 'telephone';
+    $id('rdv-title').textContent = type === 'retrait' ? 'Remise en main propre : choisissez votre créneau' : 'Rendez-vous téléphonique';
     let chosen = { date: null, time: null };
 
     async function load() {
       chosen = { date: null, time: null };
-      $id('rdv-types').querySelectorAll('[data-type]').forEach((b) => b.classList.toggle('is-selected', b.dataset.type === type));
       const t = TEXTS[type];
       $id('rdv-intro').textContent = t.intro;
       $id('r-phone-label').textContent = t.phone;
@@ -624,13 +626,6 @@
       }));
     }
 
-    $id('rdv-types').addEventListener('click', (e) => {
-      const b = e.target.closest('[data-type]');
-      if (!b || b.dataset.type === type) return;
-      type = b.dataset.type;
-      load();
-    });
-
     $id('rdv-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const form = e.target;
@@ -642,13 +637,13 @@
         const res = await fetch('/api/rdv', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), type, date: chosen.date, time: chosen.time }),
+          body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), type, order, date: chosen.date, time: chosen.time }),
         });
         const out = await res.json().catch(() => ({}));
         if (!res.ok) throw new Error(out.error || 'Réservation impossible, réessayez.');
         $id('rdv-picker').hidden = true;
-        $id('rdv-types').hidden = true;
         $id('rdv-intro').hidden = true;
+        $id('rdv-title').hidden = true;
         const done = $id('rdv-done');
         done.textContent = `Rendez-vous confirmé : ${label(out.date)} à ${out.time.replace(':', 'h')}. ${TEXTS[type].done}`;
         done.hidden = false;

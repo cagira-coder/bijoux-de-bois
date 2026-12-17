@@ -793,6 +793,7 @@
               <span>${escapeHtml(b.email)}${b.phone ? ` · ${escapeHtml(b.phone)}` : ''}</span>
             </div>
             ${b.type === 'telephone' && b.phone ? `<p><strong>À rappeler au ${escapeHtml(b.phone)}</strong></p>` : ''}
+            ${b.order ? `<p>Commande Stripe …${escapeHtml(b.order.slice(-8))}</p>` : ''}
             ${b.note ? `<p>${escapeHtml(b.note)}</p>` : ''}
             <p>
               <a class="btn btn--ghost btn--sm" href="mailto:${escapeHtml(b.email)}?subject=${encodeURIComponent('Bijoux de Bois : votre rendez-vous')}">Écrire au client</a>

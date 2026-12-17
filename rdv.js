@@ -82,13 +82,14 @@ module.exports = function createRdv(dataDir) {
     return days;
   }
 
-  function book({ type = 'retrait', date, time, name, email, phone, note }) {
+  function book({ type = 'retrait', order, date, time, name, email, phone, note }) {
     if (!TYPES.includes(type)) return { error: 'Type de rendez-vous inconnu.' };
     const day = availability(type).find((d) => d.date === date);
     if (!day || !day.slots.includes(time)) return { error: "Ce créneau n'est plus disponible. Choisissez-en un autre." };
     const booking = {
       id: crypto.randomBytes(6).toString('hex'),
       type,
+      order: type === 'retrait' ? String(order || '') : '',
       date, time,
       name: String(name || '').trim().slice(0, 80),
       email: String(email || '').trim().slice(0, 120),
@@ -96,6 +97,7 @@ module.exports = function createRdv(dataDir) {
       note: String(note || '').trim().slice(0, 500),
       createdAt: new Date().toISOString(),
     };
+    if (type === 'retrait' && !/^cs_(test|live)_[A-Za-z0-9]+$/.test(booking.order)) return { error: 'La remise en main propre se réserve depuis la page de confirmation de votre commande.' };
     if (!booking.name) return { error: 'Indiquez votre nom.' };
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(booking.email)) return { error: 'Adresse e-mail invalide.' };
     if (type === 'telephone' && !/\d{6,}/.test(booking.phone.replace(/[\s.+()-]/g, ''))) return { error: 'Indiquez le numéro de téléphone où vous rappeler.' };
