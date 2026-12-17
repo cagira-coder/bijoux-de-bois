@@ -229,6 +229,7 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
         images,
         focus,
         stock,
+        hidden: body.hidden === true,
       },
     };
   }

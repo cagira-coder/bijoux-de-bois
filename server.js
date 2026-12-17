@@ -215,19 +215,22 @@ app.get('/api/config', (req, res) => {
   res.json({ currency: CURRENCY, paymentsEnabled: Boolean(stripe), shippingFee: SHIPPING_FEE, relayFee: RELAY_FEE, pickupCity: PICKUP_CITY });
 });
 
+// Les produits masqués (hidden: true, ex. catégorie « À trier ») ne sont jamais visibles en boutique.
+const isOnline = (p) => p && p.hidden !== true;
+
 app.get('/api/products', (req, res) => {
-  res.json(products);
+  res.json(products.filter(isOnline));
 });
 
 // Catégories dans l'ordre choisi dans l'administration (seules celles qui ont des produits).
 app.get('/api/categories', (req, res) => {
-  const used = new Set(products.map((p) => p.category));
+  const used = new Set(products.filter(isOnline).map((p) => p.category));
   res.json(categories.filter((c) => used.has(c)));
 });
 
 app.get('/api/products/:id', (req, res) => {
   const product = productById.get(req.params.id);
-  if (!product) return res.status(404).json({ error: 'Produit introuvable.' });
+  if (!isOnline(product)) return res.status(404).json({ error: 'Produit introuvable.' });
   res.json(product);
 });
 
@@ -248,7 +251,7 @@ app.post('/api/checkout', async (req, res) => {
 
   for (const [id, quantity] of wanted) {
     const product = productById.get(id);
-    if (!product || quantity > 99) {
+    if (!isOnline(product) || quantity > 99) {
       return res.status(400).json({ error: 'Panier invalide.' });
     }
     if (product.stock === 0) {

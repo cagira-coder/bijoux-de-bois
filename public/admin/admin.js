@@ -127,6 +127,7 @@
               <h3 class="prow__name"><a href="#produit/${escapeHtml(p.id)}">${escapeHtml(p.name)}</a></h3>
               <p class="prow__meta">
                 <span>${escapeHtml(p.category)}</span>
+                ${p.hidden ? '<span><strong>Hors ligne</strong></span>' : ''}
                 <span><strong>${money.format(p.price)}</strong></span>
                 ${stockTag(p.stock)}
                 <span>${p.images.length} photo${p.images.length > 1 ? 's' : ''}</span>
@@ -237,6 +238,9 @@
             <input id="f-stock" type="number" step="1" min="0" required inputmode="numeric" value="${escapeHtml(product.stock)}">
             <small>0 affiche « Épuisé » et bloque l'achat.</small>
           </div>
+        </div>
+        <div class="field">
+          <label><input id="f-hidden" type="checkbox" ${product.hidden ? 'checked' : ''}> Masqué (hors ligne, invisible en boutique)</label>
         </div>
         <div class="field">
           <label for="f-short">Résumé (une ligne)</label>
@@ -413,6 +417,7 @@
         description: $('#f-desc').value,
         images: product.images,
         focus: product.focus,
+        hidden: $('#f-hidden').checked,
       };
       try {
         await api(isNew ? '/products' : `/products/${encodeURIComponent(product.id)}`, { method: isNew ? 'POST' : 'PUT', body });
