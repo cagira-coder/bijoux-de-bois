@@ -147,3 +147,7 @@
 @media (max-width: 560px) { .prow { grid-template-columns: 40px 56px 1fr; } }
 .bigcheck { display: flex; gap: 0.6rem; align-items: center; font-size: 1.05rem; font-weight: 600; cursor: pointer; }
 .bigcheck input { width: 26px; height: 26px; accent-color: var(--accent); }
+
+.daychecks { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; }
+.prewrap { white-space: pre-wrap; }
+h2.spaced { margin-top: 2rem; }

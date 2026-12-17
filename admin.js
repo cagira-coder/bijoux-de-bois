@@ -323,6 +323,22 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
     res.json({ ok: true });
   });
 
+  // --- Rendez-vous ------------------------------------------------------------
+  const rdv = require('./rdv')(dataDir);
+
+  router.get('/rdv', requireAuth, (req, res) => res.json({ settings: { retrait: rdv.getSettings('retrait'), telephone: rdv.getSettings('telephone') }, bookings: rdv.upcoming() }));
+
+  router.put('/rdv/settings/:type', requireAuth, (req, res) => {
+    const result = rdv.saveSettings(req.params.type, req.body || {});
+    if (result.error) return res.status(400).json({ error: result.error });
+    res.json(result.settings);
+  });
+
+  router.delete('/rdv/:id', requireAuth, (req, res) => {
+    if (!rdv.cancel(req.params.id)) return res.status(404).json({ error: 'Rendez-vous introuvable.' });
+    res.json({ ok: true });
+  });
+
   // Actions groupées : catégorie, mise en ligne / masquage, suppression.
   router.post('/bulk', requireAuth, (req, res) => {
     const ids = new Set(Array.isArray(req.body?.ids) ? req.body.ids.map(String) : []);

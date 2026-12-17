@@ -227,6 +227,28 @@ app.get('/api/pages/conditions-de-vente', (req, res) => {
   res.json({ text: fs.readFileSync(path.join(DATA_DIR, 'cgv.default.txt'), 'utf8'), updatedAt: '2026-12-17T00:00:00.000Z' });
 });
 
+// --- Rendez-vous (remise en main propre) -------------------------------------
+const rdv = require('./rdv')(DATA_DIR);
+const rdvHits = new Map();
+
+app.get('/api/rdv/slots', (req, res) => {
+  const type = rdv.TYPES.includes(req.query.type) ? req.query.type : 'retrait';
+  res.json({ type, duration: rdv.getSettings(type).duration, days: rdv.availability(type) });
+});
+
+app.post('/api/rdv', (req, res) => {
+  const body = req.body || {};
+  if (body.website) return res.json({ ok: true }); // champ piège
+  const now = Date.now();
+  const hits = (rdvHits.get(req.ip) || []).filter((t) => now - t < 3600_000);
+  if (hits.length >= 5) return res.status(429).json({ error: 'Trop de réservations. Réessayez plus tard.' });
+  const result = rdv.book({ type: String(body.type || 'retrait'), date: String(body.date), time: String(body.time), name: body.name, email: body.email, phone: body.phone, note: body.note });
+  if (result.error) return res.status(409).json({ error: result.error });
+  rdvHits.set(req.ip, [...hits, now]);
+  console.log(`Nouveau rendez-vous ${result.booking.date} ${result.booking.time} : ${result.booking.name}`);
+  res.status(201).json({ ok: true, date: result.booking.date, time: result.booking.time });
+});
+
 // --- Formulaire de contact -------------------------------------------------
 // Les messages sont enregistrés dans data/messages.json et lus dans l'administration.
 const MESSAGES_FILE = path.join(DATA_DIR, 'messages.json');

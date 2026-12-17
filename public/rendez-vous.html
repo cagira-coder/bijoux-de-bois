@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rendez-vous · Bijoux de Bois</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="rdv">
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand"><span class="brand__mark">✦</span>Bijoux de Bois</a>
+      <nav class="nav">
+        <a href="/">Boutique</a>
+        <a href="/cart.html" class="cart-link">Panier <span class="badge" data-cart-count hidden>0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="legal">
+      <h1>Prendre rendez-vous</h1>
+      <div class="rdv-types" id="rdv-types">
+        <button type="button" class="rdv-btn is-selected" data-type="retrait">Remise en main propre à Perpignan</button>
+        <button type="button" class="rdv-btn" data-type="telephone">Rendez-vous téléphonique (renseignements)</button>
+      </div>
+      <p id="rdv-intro"></p>
+      <div id="rdv-loading" class="muted">Chargement des créneaux…</div>
+      <div id="rdv-none" hidden><p>Aucun créneau disponible pour le moment. Écrivez-nous via le <a href="/contact.html">formulaire de contact</a>.</p></div>
+      <div id="rdv-picker" hidden>
+        <h2>1. Choisissez un jour</h2>
+        <div class="rdv-days" id="rdv-days"></div>
+        <h2>2. Choisissez une heure</h2>
+        <div class="rdv-times" id="rdv-times"><p class="muted">Sélectionnez d'abord un jour.</p></div>
+        <form id="rdv-form" class="contact" novalidate hidden>
+          <h2>3. Vos coordonnées</h2>
+          <p id="rdv-chosen" class="rdv-chosen"></p>
+          <label for="r-name">Votre nom</label>
+          <input id="r-name" name="name" required maxlength="80" autocomplete="name">
+          <label for="r-email">Votre adresse e-mail</label>
+          <input id="r-email" name="email" type="email" required maxlength="120" autocomplete="email">
+          <label for="r-phone" id="r-phone-label">Téléphone (facultatif)</label>
+          <input id="r-phone" name="phone" type="tel" maxlength="30" autocomplete="tel">
+          <label for="r-note" id="r-note-label">Numéro de commande ou précision (facultatif)</label>
+          <input id="r-note" name="note" maxlength="200">
+          <div class="contact__trap" aria-hidden="true"><label for="r-website">Ne pas remplir</label><input id="r-website" name="website" tabindex="-1" autocomplete="off"></div>
+          <p class="contact__error" id="rdv-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn--primary">Confirmer le rendez-vous</button>
+        </form>
+      </div>
+      <p id="rdv-done" class="contact__done" hidden></p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Bijoux de Bois. Tous droits réservés. · <a href="/conditions-de-vente.html">Conditions de vente</a> · <a href="/mentions-legales.html">Mentions légales</a> · <a href="/contact.html">Contact</a> · <a href="/rendez-vous.html">Rendez-vous</a></span>
+      <span>Paiement sécurisé par <a href="https://stripe.com" target="_blank" rel="noopener">Stripe</a></span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/js/app.js"></script>
+</body>
+</html>

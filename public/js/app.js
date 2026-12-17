@@ -552,6 +552,116 @@
     }
   }
 
+  async function initRdv() {
+    const $id = (id) => document.getElementById(id);
+    const dayFmt = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+    const label = (iso) => dayFmt.format(new Date(`${iso}T12:00:00Z`));
+    const TEXTS = {
+      retrait: {
+        intro: 'Pour la remise en main propre de votre commande à Perpignan : choisissez un jour puis un créneau. Nous vous confirmons le lieu précis par e-mail.',
+        phone: 'Téléphone (facultatif)', note: 'Numéro de commande ou précision (facultatif)',
+        done: 'Nous vous écrirons pour préciser le lieu.',
+      },
+      telephone: {
+        intro: 'Une question sur la boutique, un bijou, une commande ? Choisissez un créneau : nous vous appelons au numéro indiqué.',
+        phone: 'Numéro où vous rappeler', note: 'Votre question en quelques mots (facultatif)',
+        done: 'Nous vous appellerons au numéro indiqué.',
+      },
+    };
+    let type = new URLSearchParams(location.search).get('type') === 'telephone' ? 'telephone' : 'retrait';
+    let chosen = { date: null, time: null };
+
+    async function load() {
+      chosen = { date: null, time: null };
+      $id('rdv-types').querySelectorAll('[data-type]').forEach((b) => b.classList.toggle('is-selected', b.dataset.type === type));
+      const t = TEXTS[type];
+      $id('rdv-intro').textContent = t.intro;
+      $id('r-phone-label').textContent = t.phone;
+      $id('r-phone').required = type === 'telephone';
+      $id('r-note-label').textContent = t.note;
+      $id('rdv-form').hidden = true;
+      $id('rdv-picker').hidden = true;
+      $id('rdv-none').hidden = true;
+      $id('rdv-loading').hidden = false;
+      $id('rdv-loading').textContent = 'Chargement des créneaux…';
+      let data;
+      try {
+        data = await (await fetch(`/api/rdv/slots?type=${type}`)).json();
+      } catch {
+        $id('rdv-loading').textContent = 'Impossible de charger les créneaux. Réessayez dans un instant.';
+        return;
+      }
+      $id('rdv-loading').hidden = true;
+      if (!data.days.length) { $id('rdv-none').hidden = false; return; }
+      $id('rdv-picker').hidden = false;
+      $id('rdv-times').replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: "Sélectionnez d'abord un jour." }));
+      const daysEl = $id('rdv-days');
+      daysEl.replaceChildren(...data.days.map((d) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'rdv-btn';
+        b.textContent = label(d.date);
+        b.addEventListener('click', () => {
+          chosen = { date: d.date, time: null };
+          daysEl.querySelectorAll('.rdv-btn').forEach((x) => x.classList.toggle('is-selected', x === b));
+          $id('rdv-form').hidden = true;
+          const timesEl = $id('rdv-times');
+          timesEl.replaceChildren(...d.slots.map((time) => {
+            const tb = document.createElement('button');
+            tb.type = 'button';
+            tb.className = 'rdv-btn';
+            tb.textContent = time.replace(':', 'h');
+            tb.addEventListener('click', () => {
+              chosen.time = time;
+              timesEl.querySelectorAll('.rdv-btn').forEach((x) => x.classList.toggle('is-selected', x === tb));
+              $id('rdv-chosen').textContent = `${label(chosen.date)} à ${time.replace(':', 'h')}`;
+              $id('rdv-form').hidden = false;
+            });
+            return tb;
+          }));
+        });
+        return b;
+      }));
+    }
+
+    $id('rdv-types').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-type]');
+      if (!b || b.dataset.type === type) return;
+      type = b.dataset.type;
+      load();
+    });
+
+    $id('rdv-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const form = e.target;
+      const errorEl = $id('rdv-error');
+      errorEl.hidden = true;
+      const button = form.querySelector('button[type=submit]');
+      button.disabled = true;
+      try {
+        const res = await fetch('/api/rdv', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), type, date: chosen.date, time: chosen.time }),
+        });
+        const out = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(out.error || 'Réservation impossible, réessayez.');
+        $id('rdv-picker').hidden = true;
+        $id('rdv-types').hidden = true;
+        $id('rdv-intro').hidden = true;
+        const done = $id('rdv-done');
+        done.textContent = `Rendez-vous confirmé : ${label(out.date)} à ${out.time.replace(':', 'h')}. ${TEXTS[type].done}`;
+        done.hidden = false;
+      } catch (err) {
+        errorEl.textContent = err.message;
+        errorEl.hidden = false;
+        button.disabled = false;
+      }
+    });
+
+    load();
+  }
+
   function initContact() {
     const form = document.getElementById('contact-form');
     const errorEl = document.getElementById('contact-error');
@@ -581,7 +691,7 @@
   document.addEventListener('DOMContentLoaded', async () => {
     updateCartBadge();
     await loadConfig();
-    const inits = { home: initHome, product: initProduct, cart: initCart, success: initSuccess, contact: initContact, legalcgv: initLegalText };
+    const inits = { home: initHome, product: initProduct, cart: initCart, success: initSuccess, contact: initContact, legalcgv: initLegalText, rdv: initRdv };
     const init = inits[document.body.dataset.page];
     if (init) init();
   });

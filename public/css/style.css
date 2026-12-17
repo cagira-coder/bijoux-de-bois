@@ -268,3 +268,12 @@ h1, h2, h3 { font-weight: 700; }
 .contact__trap { position: absolute; left: -9999px; }
 .contact__error { color: var(--danger); margin: 0; }
 .contact__done { margin-top: 1.25rem; padding: 1rem; background: var(--accent-soft); border-radius: 10px; }
+
+/* Prise de rendez-vous */
+.rdv-days, .rdv-times { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.rdv-btn { border: 1px solid var(--border); background: #fff; border-radius: 10px; padding: 0.55rem 0.9rem; font: inherit; cursor: pointer; text-transform: capitalize; }
+.rdv-btn:hover { border-color: var(--accent); }
+.rdv-btn.is-selected { background: var(--accent); border-color: var(--accent); color: #fff; }
+.rdv-chosen { font-weight: 700; margin: 0; }
+.rdv-types { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.rdv-types .rdv-btn { text-transform: none; }

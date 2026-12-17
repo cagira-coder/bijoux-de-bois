@@ -714,14 +714,14 @@
               <span>${escapeHtml(m.email)}</span>
               <span class="order__date">${dateFmt.format(new Date(m.date))}</span>
             </div>
-            <p style="white-space: pre-wrap">${escapeHtml(m.message)}</p>
+            <p class="prewrap">${escapeHtml(m.message)}</p>
             <p>
               <a class="btn btn--primary btn--sm" href="mailto:${escapeHtml(m.email)}?subject=${encodeURIComponent('Bijoux de Bois : votre message')}">Répondre</a>
               <button type="button" class="btn btn--danger btn--sm" data-delete>Supprimer</button>
             </p>
           </article>`).join('') : '<p class="empty">Aucun message pour le moment.</p>'}
       </div>`;
-    view.addEventListener('click', async (e) => {
+    view.onclick = async (e) => {
       const del = e.target.closest('[data-delete]');
       const card = e.target.closest('[data-id]');
       if (!del || !card) return;
@@ -737,7 +737,110 @@
       } catch (err) {
         toast(err.message, true);
       }
-    }, { once: true });
+    };
+  }
+
+  // ---------- Rendez-vous ----------
+
+  async function renderRdv() {
+    view.innerHTML = '<p class="muted">Chargement…</p>';
+    let data;
+    try {
+      data = await api('/rdv');
+    } catch (err) {
+      view.innerHTML = `<p class="empty">${escapeHtml(err.message)}</p>`;
+      return;
+    }
+    const dayNames = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
+    const typeNames = { retrait: 'Remise en main propre', telephone: 'Appel téléphonique' };
+    const dayFmt = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+    const settingsForm = (type, title) => {
+      const s = data.settings[type];
+      return `
+      <h2 class="spaced">${title}</h2>
+      <form class="form rdv-settings" data-type="${type}">
+        <div class="field">
+          <label>Jours ouverts</label>
+          <div class="daychecks">${dayNames.map((n, i) => `<label class="bigcheck"><input type="checkbox" name="day" value="${i + 1}" ${s.days.includes(i + 1) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label>De</label><input name="start" type="time" value="${escapeHtml(s.start)}" required></div>
+          <div class="field"><label>À</label><input name="end" type="time" value="${escapeHtml(s.end)}" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label>Durée d'un rendez-vous</label>
+            <select name="duration">${[10, 15, 20, 30, 45, 60].map((d) => `<option value="${d}" ${d === s.duration ? 'selected' : ''}>${d} minutes</option>`).join('')}</select></div>
+          <div class="field"><label>Délai minimum avant un rendez-vous (heures)</label><input name="noticeHours" type="number" min="0" max="720" value="${s.noticeHours}"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label>Réservable jusqu'à (jours à l'avance)</label><input name="horizonDays" type="number" min="1" max="120" value="${s.horizonDays}"></div>
+          <div class="field"><label>Jours fermés (un par ligne, AAAA-MM-JJ)</label><textarea name="closedDates" rows="3" placeholder="2026-12-25">${escapeHtml(s.closedDates.join('\n'))}</textarea></div>
+        </div>
+        <div class="form__actions"><button type="submit" class="btn btn--primary">Enregistrer</button></div>
+      </form>`;
+    };
+    view.innerHTML = `
+      <div class="admin-head"><div><h1>Rendez-vous</h1><p>Page de réservation : <a href="/rendez-vous.html" target="_blank" rel="noopener">/rendez-vous.html ↗</a>. Un créneau pris pour un type n'est plus proposé pour l'autre.</p></div></div>
+
+      <h2>À venir (${data.bookings.length})</h2>
+      <div class="orders">
+        ${data.bookings.length ? data.bookings.map((b) => `
+          <article class="order" data-id="${escapeHtml(b.id)}">
+            <div class="order__head">
+              <strong>${escapeHtml(dayFmt.format(new Date(`${b.date}T12:00:00Z`)))} à ${escapeHtml(b.time.replace(':', 'h'))}</strong>
+              <span class="tag ${b.type === 'telephone' ? 'tag--low' : 'tag--ok'}">${typeNames[b.type] || typeNames.retrait}</span>
+              <span>${escapeHtml(b.name)}</span>
+              <span>${escapeHtml(b.email)}${b.phone ? ` · ${escapeHtml(b.phone)}` : ''}</span>
+            </div>
+            ${b.type === 'telephone' && b.phone ? `<p><strong>À rappeler au ${escapeHtml(b.phone)}</strong></p>` : ''}
+            ${b.note ? `<p>${escapeHtml(b.note)}</p>` : ''}
+            <p>
+              <a class="btn btn--ghost btn--sm" href="mailto:${escapeHtml(b.email)}?subject=${encodeURIComponent('Bijoux de Bois : votre rendez-vous')}">Écrire au client</a>
+              <button type="button" class="btn btn--danger btn--sm" data-cancel>Annuler</button>
+            </p>
+          </article>`).join('') : '<p class="empty">Aucun rendez-vous à venir.</p>'}
+      </div>
+      ${settingsForm('retrait', 'Horaires : remise en main propre')}
+      ${settingsForm('telephone', 'Horaires : appels téléphoniques')}`;
+
+    $$('.rdv-settings').forEach((form) => form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = form.elements;
+      try {
+        await api(`/rdv/settings/${form.dataset.type}`, { method: 'PUT', body: {
+          days: $$('input[name=day]:checked', form).map((i) => Number(i.value)),
+          start: f.start.value,
+          end: f.end.value,
+          duration: Number(f.duration.value),
+          noticeHours: Number(f.noticeHours.value),
+          horizonDays: Number(f.horizonDays.value),
+          closedDates: f.closedDates.value.split('\n').map((l) => l.trim()).filter(Boolean),
+        } });
+        toast('Horaires enregistrés.');
+        renderRdv();
+      } catch (err) {
+        toast(err.message, true);
+      }
+    }));
+
+    view.onclick = async (e) => {
+      const btn = e.target.closest('[data-cancel]');
+      const card = e.target.closest('[data-id]');
+      if (!btn || !card) return;
+      if (!btn.dataset.confirm) {
+        btn.dataset.confirm = '1';
+        btn.textContent = "Confirmer l'annulation";
+        setTimeout(() => { delete btn.dataset.confirm; btn.textContent = 'Annuler'; }, 4000);
+        return;
+      }
+      try {
+        await api(`/rdv/${encodeURIComponent(card.dataset.id)}`, { method: 'DELETE' });
+        toast('Rendez-vous annulé.');
+        renderRdv();
+      } catch (err) {
+        toast(err.message, true);
+      }
+    };
   }
 
   // ---------- Conditions de vente ----------
@@ -834,6 +937,7 @@
     if (route === 'categories') return renderCategories();
     if (route === 'commandes') return renderOrders();
     if (route === 'messages') return renderMessages();
+    if (route === 'rdv') return renderRdv();
     if (route === 'cgv') return renderCgv();
     if (route === 'compte') return renderAccount();
     return renderProducts();
