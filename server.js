@@ -233,7 +233,7 @@ const rdvHits = new Map();
 
 app.get('/api/rdv/slots', (req, res) => {
   const type = rdv.TYPES.includes(req.query.type) ? req.query.type : 'telephone';
-  res.json({ type, duration: rdv.getSettings(type).duration, days: rdv.availability(type) });
+  res.json({ type, duration: rdv.getSettings(type).duration, calendlyUrl: type === 'telephone' ? rdv.getSettings(type).calendlyUrl || '' : '', days: rdv.availability(type) });
 });
 
 app.post('/api/rdv', (req, res) => {

@@ -594,6 +594,14 @@
         return;
       }
       $id('rdv-loading').hidden = true;
+      if (data.calendlyUrl) {
+        // Appel téléphonique géré sur Calendly : simple lien (aucun script externe chargé sur la boutique).
+        const link = Object.assign(document.createElement('a'), { className: 'btn btn--primary', href: data.calendlyUrl, target: '_blank', rel: 'noopener', textContent: 'Choisir un créneau (Calendly)' });
+        const box = $id('rdv-none');
+        box.replaceChildren(Object.assign(document.createElement('p'), { textContent: "La réservation se fait sur Calendly : vous choisissez un créneau et vous recevez une confirmation par e-mail." }), link);
+        box.hidden = false;
+        return;
+      }
       if (!data.days.length) { $id('rdv-none').hidden = false; return; }
       $id('rdv-picker').hidden = false;
       $id('rdv-times').replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: "Sélectionnez d'abord un jour." }));

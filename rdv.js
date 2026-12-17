@@ -8,7 +8,7 @@ const crypto = require('crypto');
 const TYPES = ['retrait', 'telephone'];
 const DEFAULTS = {
   retrait: { days: [1, 2, 3, 4, 5], start: '14:00', end: '18:00', duration: 15, noticeHours: 24, horizonDays: 30, closedDates: [] }, // 1 = lundi … 7 = dimanche
-  telephone: { days: [1, 2, 3, 4, 5], start: '10:00', end: '12:00', duration: 15, noticeHours: 4, horizonDays: 30, closedDates: [] },
+  telephone: { calendlyUrl: '', days: [1, 2, 3, 4, 5], start: '10:00', end: '12:00', duration: 15, noticeHours: 4, horizonDays: 30, closedDates: [] },
 };
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -52,7 +52,10 @@ module.exports = function createRdv(dataDir) {
     const noticeHours = Math.min(720, Math.max(0, Math.round(Number(input.noticeHours) || 0)));
     const horizonDays = Math.min(120, Math.max(1, Math.round(Number(input.horizonDays) || 30)));
     const closedDates = [...new Set((Array.isArray(input.closedDates) ? input.closedDates : []).map(String).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)))].sort();
-    const settings = { days, start: input.start, end: input.end, duration, noticeHours, horizonDays, closedDates };
+    // Lien Calendly facultatif (appel téléphonique) : s'il est renseigné, la page y renvoie au lieu du calendrier intégré.
+    const calendlyUrl = String(input.calendlyUrl || '').trim();
+    if (calendlyUrl && !/^https:\/\/calendly\.com\/[A-Za-z0-9_\-./]+$/.test(calendlyUrl)) return { error: 'Le lien Calendly doit ressembler à https://calendly.com/votre-nom/appel.' };
+    const settings = { ...(type === 'telephone' ? { calendlyUrl } : {}), days, start: input.start, end: input.end, duration, noticeHours, horizonDays, closedDates };
     write(settingsFile, { ...stored(), [type]: settings });
     return { settings };
   }

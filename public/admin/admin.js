@@ -759,6 +759,7 @@
       return `
       <h2 class="spaced">${title}</h2>
       <form class="form rdv-settings" data-type="${type}">
+        ${type === 'telephone' ? `<div class="field"><label>Lien Calendly (facultatif)</label><input name="calendlyUrl" type="url" placeholder="https://calendly.com/votre-nom/appel" value="${escapeHtml(s.calendlyUrl || '')}"><small>S'il est rempli, la page « Rendez-vous téléphonique » renvoie vers Calendly et le calendrier ci-dessous n'est plus proposé aux clients. Laissez vide pour utiliser le calendrier de la boutique.</small></div>` : ''}
         <div class="field">
           <label>Jours ouverts</label>
           <div class="daychecks">${dayNames.map((n, i) => `<label class="bigcheck"><input type="checkbox" name="day" value="${i + 1}" ${s.days.includes(i + 1) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
@@ -815,6 +816,7 @@
           duration: Number(f.duration.value),
           noticeHours: Number(f.noticeHours.value),
           horizonDays: Number(f.horizonDays.value),
+          calendlyUrl: f.calendlyUrl ? f.calendlyUrl.value : undefined,
           closedDates: f.closedDates.value.split('\n').map((l) => l.trim()).filter(Boolean),
         } });
         toast('Horaires enregistrés.');
