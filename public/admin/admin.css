@@ -124,3 +124,16 @@
 
 .muted { color: var(--muted); }
 .confirm-box { display: inline-flex; gap: 0.4rem; align-items: center; }
+
+/* Recherche et sélection groupée */
+.ptools { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.75rem; }
+.ptools input[type=search] { flex: 1 1 220px; }
+.ptools__check { display: flex; gap: 0.4rem; align-items: center; font-size: 0.9rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; flex-basis: 100%; }
+.chip { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 0.2rem 0.7rem; font-size: 0.85rem; cursor: pointer; text-transform: capitalize; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.bulk { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; background: var(--accent-soft); border-radius: var(--radius); padding: 0.6rem 0.75rem; margin-bottom: 0.75rem; }
+.bulk__actions { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.prow { grid-template-columns: 28px 64px 1fr auto; }
+.prow__sel { display: flex; align-items: center; justify-content: center; }
+@media (max-width: 560px) { .prow { grid-template-columns: 28px 56px 1fr; } }

@@ -278,6 +278,31 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
     res.json({ ok: true });
   });
 
+  // Actions groupées : catégorie, mise en ligne / masquage, suppression.
+  router.post('/bulk', requireAuth, (req, res) => {
+    const ids = new Set(Array.isArray(req.body?.ids) ? req.body.ids.map(String) : []);
+    if (ids.size === 0) return res.status(400).json({ error: 'Aucun produit sélectionné.' });
+    const list = catalog.all();
+    const targets = list.filter((p) => ids.has(p.id));
+    if (req.body.delete === true) {
+      const next = list.filter((p) => !ids.has(p.id));
+      for (const p of targets) removeOrphanImages(p.images, next);
+      catalog.save(next);
+      return res.json({ count: targets.length });
+    }
+    const category = typeof req.body.category === 'string' ? req.body.category.trim().replace(/\s+/g, ' ') : null;
+    if (category !== null && (!category || category.length > 40)) return res.status(400).json({ error: 'Catégorie invalide.' });
+    if (category === null && typeof req.body.hidden !== 'boolean') return res.status(400).json({ error: 'Action inconnue.' });
+    catalog.save(list.map((p) => {
+      if (!ids.has(p.id)) return p;
+      const next = { ...p };
+      if (category !== null) next.category = category;
+      if (typeof req.body.hidden === 'boolean') next.hidden = req.body.hidden;
+      return next;
+    }));
+    res.json({ count: targets.length });
+  });
+
   // Ordre d'affichage dans la boutique.
   router.put('/order', requireAuth, (req, res) => {
     const ids = Array.isArray(req.body?.ids) ? req.body.ids : [];

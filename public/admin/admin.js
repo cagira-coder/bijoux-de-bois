@@ -102,6 +102,8 @@
 
   // ---------- Produits : liste ----------
 
+  const listState = { q: '', cat: '', offline: false, selected: new Set() };
+
   async function renderProducts() {
     view.innerHTML = '<p class="muted">Chargement…</p>';
     try {
@@ -110,19 +112,62 @@
       view.innerHTML = `<p class="empty">${escapeHtml(err.message)}</p>`;
       return;
     }
+    const known = new Set(products.map((p) => p.id));
+    for (const id of [...listState.selected]) if (!known.has(id)) listState.selected.delete(id);
+
+    const cats = [...new Set(products.map((p) => p.category))];
+    // Mots les plus fréquents en début de nom (Bracelet, Sautoir, Collier…) : sélection rapide par type.
+    const counts = new Map();
+    for (const p of products) {
+      const w = p.name.trim().split(/\s+/)[0]?.toLowerCase();
+      if (w && w.length > 2) counts.set(w, (counts.get(w) || 0) + 1);
+    }
+    const words = [...counts].filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).slice(0, 14).map(([w]) => w);
 
     view.innerHTML = `
       <div class="admin-head">
         <div>
           <h1>Produits</h1>
-          <p>${products.length} article${products.length > 1 ? 's' : ''} en boutique. Les flèches changent l'ordre d'affichage.</p>
+          <p id="count"></p>
         </div>
         <a class="btn btn--primary" href="#produit/nouveau">+ Ajouter un produit</a>
       </div>
-      <div class="plist" id="plist">
-        ${products.length ? products.map((p, i) => `
+      <div class="ptools">
+        <input id="f-search" type="search" placeholder="Rechercher (bracelet, sautoir, bague…)" value="${escapeHtml(listState.q)}">
+        <select id="f-cat"><option value="">Toutes les catégories</option>${cats.map((c) => `<option ${c === listState.cat ? 'selected' : ''}>${escapeHtml(c)}</option>`).join('')}</select>
+        <label class="ptools__check"><input id="f-offline" type="checkbox" ${listState.offline ? 'checked' : ''}> Hors ligne seulement</label>
+        <div class="chips">${words.map((w) => `<button type="button" class="chip" data-word="${escapeHtml(w)}">${escapeHtml(w)}</button>`).join('')}</div>
+      </div>
+      <div class="bulk" id="bulk">
+        <label><input id="sel-all" type="checkbox"> Tout sélectionner</label>
+        <strong id="sel-count"></strong>
+        <span class="bulk__actions" id="bulk-actions" hidden>
+          <input id="bulk-cat" list="bulk-cats" placeholder="Nouvelle catégorie" maxlength="40">
+          <datalist id="bulk-cats">${cats.map((c) => `<option value="${escapeHtml(c)}">`).join('')}</datalist>
+          <button type="button" class="btn btn--ghost btn--sm" data-bulk="category">Changer la catégorie</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-bulk="show">Mettre en ligne</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-bulk="hide">Masquer</button>
+          <button type="button" class="btn btn--danger btn--sm" data-bulk="delete">Supprimer</button>
+        </span>
+      </div>
+      <div class="plist" id="plist"></div>`;
+
+    const visible = () => {
+      const q = listState.q.trim().toLowerCase();
+      return products.filter((p) => (!q || `${p.name} ${p.category} ${p.shortDescription || ''}`.toLowerCase().includes(q))
+        && (!listState.cat || p.category === listState.cat)
+        && (!listState.offline || p.hidden));
+    };
+    const filtered = () => Boolean(listState.q.trim() || listState.cat || listState.offline);
+
+    function drawRows() {
+      const list = visible();
+      $('#count').textContent = `${list.length} sur ${products.length} article${products.length > 1 ? 's' : ''}.${filtered() ? '' : " Les flèches changent l'ordre d'affichage."}`;
+      const arrows = !filtered();
+      $('#plist').innerHTML = list.length ? list.slice(0, 300).map((p, i) => `
           <div class="prow" data-id="${escapeHtml(p.id)}">
-            <a class="prow__img" href="#produit/${escapeHtml(p.id)}"><img src="${escapeHtml(p.images[0] || '')}" alt=""></a>
+            <label class="prow__sel"><input type="checkbox" data-sel ${listState.selected.has(p.id) ? 'checked' : ''} aria-label="Sélectionner"></label>
+            <a class="prow__img" href="#produit/${escapeHtml(p.id)}"><img src="${escapeHtml(p.images[0] || '')}" alt="" loading="lazy"></a>
             <div>
               <h3 class="prow__name"><a href="#produit/${escapeHtml(p.id)}">${escapeHtml(p.name)}</a></h3>
               <p class="prow__meta">
@@ -134,27 +179,85 @@
               </p>
             </div>
             <div class="prow__actions">
-              <button type="button" class="btn btn--ghost btn--sm" data-move="-1" ${i === 0 ? 'disabled' : ''} aria-label="Monter">↑</button>
-              <button type="button" class="btn btn--ghost btn--sm" data-move="1" ${i === products.length - 1 ? 'disabled' : ''} aria-label="Descendre">↓</button>
+              ${arrows ? `<button type="button" class="btn btn--ghost btn--sm" data-move="-1" ${i === 0 ? 'disabled' : ''} aria-label="Monter">↑</button>
+              <button type="button" class="btn btn--ghost btn--sm" data-move="1" ${i === products.length - 1 ? 'disabled' : ''} aria-label="Descendre">↓</button>` : ''}
               <a class="btn btn--ghost btn--sm" href="#produit/${escapeHtml(p.id)}">Modifier</a>
               <button type="button" class="btn btn--danger btn--sm" data-delete>Supprimer</button>
             </div>
-          </div>`).join('')
-        : '<p class="empty">Aucun produit. Ajoutez-en un !</p>'}
-      </div>`;
-    $$('.prow').forEach((row) => {
-      const p = products.find((item) => item.id === row.dataset.id);
-      if (p) setFocus($('img', row), p.focus && p.focus[p.images[0]]);
+          </div>`).join('') + (list.length > 300 ? `<p class="muted">300 premiers résultats affichés sur ${list.length} : « Tout sélectionner » prend bien les ${list.length}. Affinez la recherche pour voir les autres.</p>` : '')
+        : '<p class="empty">Aucun produit.</p>';
+      $$('.prow').forEach((row) => {
+        const p = products.find((item) => item.id === row.dataset.id);
+        if (p) setFocus($('img', row), p.focus && p.focus[p.images[0]]);
+      });
+      drawBulk();
+    }
+
+    function drawBulk() {
+      const n = listState.selected.size;
+      $('#sel-count').textContent = n ? `${n} sélectionné${n > 1 ? 's' : ''}` : '';
+      $('#bulk-actions').hidden = !n;
+      const list = visible();
+      $('#sel-all').checked = list.length > 0 && list.every((p) => listState.selected.has(p.id));
+    }
+
+    $('#f-search').addEventListener('input', (e) => { listState.q = e.target.value; drawRows(); });
+    $('#f-cat').addEventListener('change', (e) => { listState.cat = e.target.value; drawRows(); });
+    $('#f-offline').addEventListener('change', (e) => { listState.offline = e.target.checked; drawRows(); });
+    $('.chips').addEventListener('click', (e) => {
+      const chip = e.target.closest('[data-word]');
+      if (!chip) return;
+      listState.q = chip.dataset.word;
+      $('#f-search').value = listState.q;
+      drawRows();
+    });
+    $('#sel-all').addEventListener('change', (e) => {
+      for (const p of visible()) (e.target.checked ? listState.selected.add(p.id) : listState.selected.delete(p.id));
+      drawRows();
+    });
+
+    $('#bulk-actions').addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-bulk]');
+      if (!btn) return;
+      const action = btn.dataset.bulk;
+      const ids = [...listState.selected];
+      const body = { ids };
+      if (action === 'category') {
+        body.category = $('#bulk-cat').value.trim();
+        if (!body.category) return toast('Indiquez la nouvelle catégorie.', true);
+      } else if (action === 'show' || action === 'hide') {
+        body.hidden = action === 'hide';
+      } else if (action === 'delete') {
+        if (!btn.dataset.confirm) {
+          btn.dataset.confirm = '1';
+          btn.textContent = `Confirmer : supprimer ${ids.length}`;
+          setTimeout(() => { delete btn.dataset.confirm; btn.textContent = 'Supprimer'; }, 4000);
+          return;
+        }
+        body.delete = true;
+      }
+      try {
+        const res = await api('/bulk', { method: 'POST', body });
+        toast(body.delete ? `${res.count} produit(s) supprimé(s).` : `${res.count} produit(s) modifié(s).`);
+        listState.selected.clear();
+        renderProducts();
+      } catch (err) {
+        toast(err.message, true);
+      }
     });
 
     $('#plist').addEventListener('click', async (e) => {
       const row = e.target.closest('.prow');
       if (!row) return;
       const id = row.dataset.id;
+      const sel = e.target.closest('[data-sel]');
       const move = e.target.closest('[data-move]');
       const del = e.target.closest('[data-delete]');
 
-      if (move) {
+      if (sel) {
+        if (sel.checked) listState.selected.add(id); else listState.selected.delete(id);
+        drawBulk();
+      } else if (move) {
         const ids = products.map((p) => p.id);
         const from = ids.indexOf(id);
         const to = from + Number(move.dataset.move);
@@ -182,6 +285,8 @@
         }
       }
     });
+
+    drawRows();
   }
 
   // ---------- Produits : formulaire ----------
