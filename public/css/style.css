@@ -253,3 +253,9 @@ h1, h2, h3 { font-weight: 700; }
   .cart-item__right { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center; }
   .summary { position: static; }
 }
+
+/* Pages légales */
+.legal { max-width: 760px; margin: 2rem auto 3rem; line-height: 1.65; }
+.legal h1 { margin-bottom: 0.25rem; }
+.legal h2 { margin: 2rem 0 0.5rem; font-size: 1.15rem; }
+.legal .maj { color: var(--muted); font-size: 0.9rem; }
