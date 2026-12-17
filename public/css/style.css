@@ -277,3 +277,12 @@ h1, h2, h3 { font-weight: 700; }
 .rdv-chosen { font-weight: 700; margin: 0; }
 .rdv-types { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
 .rdv-types .rdv-btn { text-transform: none; }
+
+/* Zoom de la photo produit */
+.gallery__main img { transition: transform 0.15s ease-out; }
+.gallery__main.is-zoomable { cursor: zoom-in; }
+.gallery__main.is-zoom img { transform: scale(2.5); transition: transform 0.2s ease-out; }
+.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(0, 0, 0, 0.92); display: flex; align-items: center; justify-content: center; touch-action: pinch-zoom; }
+.lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.lightbox__close { position: absolute; top: 0.5rem; right: 0.75rem; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.9); font-size: 1.8rem; line-height: 1; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .gallery__main img, .gallery__main.is-zoom img { transition: none; } }

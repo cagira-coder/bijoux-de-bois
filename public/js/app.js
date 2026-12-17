@@ -263,6 +263,37 @@
 
     applyFocus(root);
 
+    // Zoom de la photo principale : au survol de la souris (ordinateur) ou plein écran au toucher (téléphone).
+    const mainBox = $('.gallery__main', root);
+    const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    if (canHover) {
+      mainBox.classList.add('is-zoomable');
+      const mainImg = $('#main-image', root);
+      const moveZoom = (e) => {
+        const r = mainBox.getBoundingClientRect();
+        mainImg.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
+      };
+      mainBox.addEventListener('mouseenter', (e) => { moveZoom(e); mainBox.classList.add('is-zoom'); });
+      mainBox.addEventListener('mousemove', moveZoom);
+      mainBox.addEventListener('mouseleave', () => mainBox.classList.remove('is-zoom'));
+    } else {
+      mainBox.addEventListener('click', () => {
+        const box = document.createElement('div');
+        box.className = 'lightbox';
+        const img = document.createElement('img');
+        img.src = $('#main-image', root).src;
+        img.alt = product.name;
+        const close = document.createElement('button');
+        close.type = 'button';
+        close.className = 'lightbox__close';
+        close.setAttribute('aria-label', 'Fermer');
+        close.textContent = '×';
+        box.append(img, close);
+        box.addEventListener('click', (e) => { if (e.target !== img) box.remove(); });
+        document.body.append(box);
+      });
+    }
+
     const qtyInput = $('#qty', root);
     const readQty = () => clamp(parseInt(qtyInput.value, 10) || 1, 1, maxQty(product));
 
