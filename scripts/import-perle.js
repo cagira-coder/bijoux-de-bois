@@ -31,7 +31,7 @@ const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCa
 function parse(file) {
   const html = decode(fs.readFileSync(file));
   const name = clean((html.match(/size="5" color="#CC0066">([\s\S]*?)<\/font>/) || [])[1] || '');
-  const desc = clean((html.match(/<p align="justify">[\s\S]*?<font[^>]*>([\s\S]*?)<\/font>/) || [])[1] || '');
+  const desc = clean((html.match(/<p align="justify"[^>]*>[\s\S]*?<font[^>]*>([\s\S]*?)<\/font>/) || [])[1] || '');
   const price = Number((html.match(/name="amount" value="([\d.]+)"/) || [])[1]);
   const ref = (html.match(/name="item_number" value="([^"]+)"/) || [])[1] || '';
   const stock = Number((html.match(/Stock\s*:\s*(\d+)/) || [])[1] || 0);
