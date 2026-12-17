@@ -102,7 +102,7 @@
 
   // ---------- Produits : liste ----------
 
-  const listState = { q: '', cat: '', offline: false, selected: new Set() };
+  const listState = { q: '', cat: '', sort: '', offline: false, selected: new Set() };
 
   async function renderProducts() {
     view.innerHTML = '<p class="muted">Chargement…</p>';
@@ -135,6 +135,7 @@
       <div class="ptools">
         <input id="f-search" type="search" placeholder="Rechercher (bracelet, sautoir, bague…)" value="${escapeHtml(listState.q)}">
         <select id="f-cat"><option value="">Toutes les catégories</option>${cats.map((c) => `<option ${c === listState.cat ? 'selected' : ''}>${escapeHtml(c)}</option>`).join('')}</select>
+        <select id="f-sort" aria-label="Trier">${[['', 'Ordre de la boutique'], ['titre', 'Titre A → Z'], ['titre-desc', 'Titre Z → A'], ['prix', 'Prix croissant'], ['prix-desc', 'Prix décroissant']].map(([v, l]) => `<option value="${v}" ${v === listState.sort ? 'selected' : ''}>${l}</option>`).join('')}</select>
         <label class="ptools__check"><input id="f-offline" type="checkbox" ${listState.offline ? 'checked' : ''}> Hors ligne seulement</label>
         <div class="chips">${words.map((w) => `<button type="button" class="chip" data-word="${escapeHtml(w)}">${escapeHtml(w)}</button>`).join('')}</div>
       </div>
@@ -154,11 +155,17 @@
 
     const visible = () => {
       const q = listState.q.trim().toLowerCase();
-      return products.filter((p) => (!q || `${p.name} ${p.category} ${p.shortDescription || ''}`.toLowerCase().includes(q))
+      const sorters = {
+        titre: (a, b) => a.name.localeCompare(b.name, 'fr', { sensitivity: 'base', numeric: true }),
+        prix: (a, b) => a.price - b.price,
+      };
+      const key = listState.sort.replace('-desc', '');
+      const sorted = sorters[key] ? [...products].sort(listState.sort.endsWith('-desc') ? (a, b) => sorters[key](b, a) : sorters[key]) : products;
+      return sorted.filter((p) => (!q || `${p.name} ${p.category} ${p.shortDescription || ''}`.toLowerCase().includes(q))
         && (!listState.cat || p.category === listState.cat)
         && (!listState.offline || p.hidden));
     };
-    const filtered = () => Boolean(listState.q.trim() || listState.cat || listState.offline);
+    const filtered = () => Boolean(listState.q.trim() || listState.cat || listState.offline || listState.sort);
 
     function drawRows() {
       const list = visible();
@@ -203,6 +210,7 @@
 
     $('#f-search').addEventListener('input', (e) => { listState.q = e.target.value; drawRows(); });
     $('#f-cat').addEventListener('change', (e) => { listState.cat = e.target.value; drawRows(); });
+    $('#f-sort').addEventListener('change', (e) => { listState.sort = e.target.value; drawRows(); });
     $('#f-offline').addEventListener('change', (e) => { listState.offline = e.target.checked; drawRows(); });
     $('.chips').addEventListener('click', (e) => {
       const chip = e.target.closest('[data-word]');
