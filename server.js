@@ -220,6 +220,12 @@ app.get('/api/config', (req, res) => {
 // --- Conditions de vente modifiables depuis l'administration ----------------
 // Texte personnalisé dans data/pages.json ; à défaut, le texte d'origine data/cgv.default.txt.
 const PAGES_FILE = path.join(DATA_DIR, 'pages.json');
+app.get('/api/pages/accueil', (req, res) => {
+  let home = {};
+  try { home = JSON.parse(fs.readFileSync(PAGES_FILE, 'utf8')).accueil || {}; } catch { /* textes d'origine */ }
+  res.json({ title: home.title || '', text: home.text || '' });
+});
+
 app.get('/api/pages/conditions-de-vente', (req, res) => {
   let custom = null;
   try { custom = JSON.parse(fs.readFileSync(PAGES_FILE, 'utf8'))['conditions-de-vente']; } catch { /* pas de version personnalisée */ }

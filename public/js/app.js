@@ -168,6 +168,17 @@
     const grid = $('#product-grid');
     const filters = $('#category-filters');
 
+    // Titre et texte de l'accueil modifiables dans l'administration (sinon, ceux de la page).
+    fetch('/api/pages/accueil').then((res) => (res.ok ? res.json() : null)).then((home) => {
+      if (!home) return;
+      if (home.title) {
+        const h1 = $('.hero h1');
+        h1.textContent = home.title; // les retours à la ligne sont conservés par le style
+        h1.classList.add('hero__custom');
+      }
+      if (home.text) $('.hero p').textContent = home.text;
+    }).catch(() => {});
+
     let products;
     try {
       products = await loadProducts();
@@ -192,18 +203,44 @@
       .map((c) => `<button class="chip${c === initial ? ' is-active' : ''}" data-category="${escapeHtml(c)}">${escapeHtml(c)}</button>`)
       .join('');
 
-    const render = (category) => {
-      const list = products.filter((p) => category === 'Tous' || p.category === category);
-      grid.innerHTML = list.length ? list.map(productCard).join('') : '<p class="empty">Aucun produit dans cette catégorie.</p>';
+    // Tranches de prix : seules celles qui contiennent des produits sont proposées.
+    const RANGES = [
+      { label: 'Tous les prix', min: 0, max: Infinity },
+      { label: 'Moins de 5 €', min: 0, max: 5 },
+      { label: 'De 5 à 10 €', min: 5, max: 10 },
+      { label: 'De 10 à 20 €', min: 10, max: 20 },
+      { label: '20 € et plus', min: 20, max: Infinity },
+    ];
+    const inRange = (p, r) => p.price >= r.min && p.price < r.max;
+    const ranges = RANGES.filter((r, i) => i === 0 || products.some((p) => inRange(p, r)));
+    const priceBar = document.createElement('div');
+    priceBar.className = 'filters filters--price';
+    priceBar.setAttribute('aria-label', 'Filtrer par prix');
+    priceBar.innerHTML = ranges.map((r, i) => `<button type="button" class="chip${i === 0 ? ' is-active' : ''}" data-range="${i}">${escapeHtml(r.label)}</button>`).join('');
+    filters.after(priceBar);
+
+    let category = initial;
+    let range = ranges[0];
+    const render = () => {
+      const list = products.filter((p) => (category === 'Tous' || p.category === category) && inRange(p, range));
+      grid.innerHTML = list.length ? list.map(productCard).join('') : '<p class="empty">Aucun produit pour ce choix.</p>';
       applyFocus(grid);
     };
-    render(initial);
+    render();
 
     filters.addEventListener('click', (e) => {
       const chip = e.target.closest('[data-category]');
       if (!chip) return;
       $$('.chip', filters).forEach((c) => c.classList.toggle('is-active', c === chip));
-      render(chip.dataset.category);
+      category = chip.dataset.category;
+      render();
+    });
+    priceBar.addEventListener('click', (e) => {
+      const chip = e.target.closest('[data-range]');
+      if (!chip) return;
+      $$('.chip', priceBar).forEach((c) => c.classList.toggle('is-active', c === chip));
+      range = ranges[Number(chip.dataset.range)];
+      render();
     });
   }
 
@@ -263,36 +300,65 @@
 
     applyFocus(root);
 
-    // Zoom de la photo principale : au survol de la souris (ordinateur) ou plein écran au toucher (téléphone).
+    // Zoom façon Amazon : une loupe sur la photo, la zone agrandie s'affiche à côté.
+    // Sur téléphone ou petit écran : toucher la photo l'ouvre en plein écran.
     const mainBox = $('.gallery__main', root);
-    const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-    if (canHover) {
-      mainBox.classList.add('is-zoomable');
+    const wide = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 860px)');
+    const ZOOM = 2.5;
+    let lens = null;
+    let pane = null;
+    const hideZoom = () => { lens?.remove(); pane?.remove(); lens = pane = null; };
+    const moveZoom = (e) => {
+      if (!wide.matches) return;
       const mainImg = $('#main-image', root);
-      const moveZoom = (e) => {
-        const r = mainBox.getBoundingClientRect();
-        mainImg.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
-      };
-      mainBox.addEventListener('mouseenter', (e) => { moveZoom(e); mainBox.classList.add('is-zoom'); });
-      mainBox.addEventListener('mousemove', moveZoom);
-      mainBox.addEventListener('mouseleave', () => mainBox.classList.remove('is-zoom'));
-    } else {
-      mainBox.addEventListener('click', () => {
-        const box = document.createElement('div');
-        box.className = 'lightbox';
-        const img = document.createElement('img');
-        img.src = $('#main-image', root).src;
-        img.alt = product.name;
-        const close = document.createElement('button');
-        close.type = 'button';
-        close.className = 'lightbox__close';
-        close.setAttribute('aria-label', 'Fermer');
-        close.textContent = '×';
-        box.append(img, close);
-        box.addEventListener('click', (e) => { if (e.target !== img) box.remove(); });
-        document.body.append(box);
-      });
-    }
+      const r = mainBox.getBoundingClientRect();
+      if (!lens) {
+        lens = document.createElement('div');
+        lens.className = 'zoom-lens';
+        pane = document.createElement('div');
+        pane.className = 'zoom-pane';
+        const big = document.createElement('img');
+        big.alt = '';
+        big.src = mainImg.src;
+        // Même cadrage que la photo principale, simplement agrandi.
+        const style = getComputedStyle(mainImg);
+        big.style.objectFit = style.objectFit;
+        big.style.objectPosition = style.objectPosition;
+        big.style.width = `${r.width * ZOOM}px`;
+        big.style.height = `${r.height * ZOOM}px`;
+        pane.append(big);
+        pane.style.width = `${r.width}px`;
+        pane.style.height = `${r.height}px`;
+        mainBox.append(lens);
+        mainBox.parentElement.append(pane);
+      }
+      const size = r.width / ZOOM;
+      const x = clamp(e.clientX - r.left - size / 2, 0, r.width - size);
+      const y = clamp(e.clientY - r.top - size / 2, 0, r.height - size);
+      Object.assign(lens.style, { width: `${size}px`, height: `${size}px`, left: `${x}px`, top: `${y}px` });
+      pane.firstChild.style.transform = `translate(${-x * ZOOM}px, ${-y * ZOOM}px)`;
+    };
+    mainBox.addEventListener('mouseenter', moveZoom);
+    mainBox.addEventListener('mousemove', moveZoom);
+    mainBox.addEventListener('mouseleave', hideZoom);
+    mainBox.classList.toggle('is-zoomable', wide.matches);
+    wide.addEventListener('change', () => { hideZoom(); mainBox.classList.toggle('is-zoomable', wide.matches); });
+    mainBox.addEventListener('click', () => {
+      if (wide.matches) return;
+      const box = document.createElement('div');
+      box.className = 'lightbox';
+      const img = document.createElement('img');
+      img.src = $('#main-image', root).src;
+      img.alt = product.name;
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.className = 'lightbox__close';
+      close.setAttribute('aria-label', 'Fermer');
+      close.textContent = '×';
+      box.append(img, close);
+      box.addEventListener('click', (e) => { if (e.target !== img) box.remove(); });
+      document.body.append(box);
+    });
 
     const qtyInput = $('#qty', root);
     const readQty = () => clamp(parseInt(qtyInput.value, 10) || 1, 1, maxQty(product));

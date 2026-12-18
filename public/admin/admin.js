@@ -846,6 +846,47 @@
     };
   }
 
+  // ---------- Accueil ----------
+
+  const HOME_DEFAULTS = {
+    title: "Des bijoux en bois,\nfaçonnés à la main.",
+    text: "Bracelets, colliers, boucles d'oreilles et bagues taillés dans des bois nobles : chaque pièce est unique. Livraison en France et en Europe, paiement sécurisé par carte bancaire.",
+  };
+
+  async function renderHomeTexts() {
+    view.innerHTML = '<p class="muted">Chargement…</p>';
+    let home;
+    try {
+      home = await api('/pages/accueil');
+    } catch (err) {
+      view.innerHTML = `<p class="empty">${escapeHtml(err.message)}</p>`;
+      return;
+    }
+    view.innerHTML = `
+      <div class="admin-head"><div><h1>Accueil</h1><p>Le grand titre et le texte en haut de la boutique. <a href="/" target="_blank" rel="noopener">Voir la boutique ↗</a></p></div></div>
+      <form id="home-form" class="form">
+        <div class="field">
+          <label for="h-title">Grand titre</label>
+          <textarea id="h-title" rows="3" maxlength="120">${escapeHtml(home.title || HOME_DEFAULTS.title)}</textarea>
+          <small>Un retour à la ligne dans le champ donne un retour à la ligne sur le site.</small>
+        </div>
+        <div class="field">
+          <label for="h-text">Texte sous le titre</label>
+          <textarea id="h-text" rows="4" maxlength="500">${escapeHtml(home.text || HOME_DEFAULTS.text)}</textarea>
+        </div>
+        <div class="form__actions"><button type="submit" class="btn btn--primary">Enregistrer</button></div>
+      </form>`;
+    $('#home-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try {
+        await api('/pages/accueil', { method: 'PUT', body: { title: $('#h-title').value, text: $('#h-text').value } });
+        toast('Accueil enregistré.');
+      } catch (err) {
+        toast(err.message, true);
+      }
+    });
+  }
+
   // ---------- Conditions de vente ----------
 
   async function renderCgv() {
@@ -941,6 +982,7 @@
     if (route === 'commandes') return renderOrders();
     if (route === 'messages') return renderMessages();
     if (route === 'rdv') return renderRdv();
+    if (route === 'accueil') return renderHomeTexts();
     if (route === 'cgv') return renderCgv();
     if (route === 'compte') return renderAccount();
     return renderProducts();

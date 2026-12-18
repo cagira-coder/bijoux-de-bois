@@ -301,6 +301,16 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
     fs.renameSync(`${pagesFile}.tmp`, pagesFile);
   };
 
+  // Titre et texte de la page d'accueil (vide = texte d'origine).
+  router.get('/pages/accueil', requireAuth, (req, res) => res.json(readPages().accueil || {}));
+
+  router.put('/pages/accueil', requireAuth, (req, res) => {
+    const title = String(req.body?.title || '').replace(/\r\n/g, '\n').trim().slice(0, 120);
+    const text = String(req.body?.text || '').trim().slice(0, 500);
+    writePages({ ...readPages(), accueil: { title, text } });
+    res.json({ ok: true });
+  });
+
   router.get('/pages/conditions-de-vente', requireAuth, (req, res) => {
     const custom = readPages()['conditions-de-vente'];
     const text = custom?.text || fs.readFileSync(path.join(dataDir, 'cgv.default.txt'), 'utf8');

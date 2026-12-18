@@ -278,11 +278,17 @@ h1, h2, h3 { font-weight: 700; }
 .rdv-types { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
 .rdv-types .rdv-btn { text-transform: none; }
 
-/* Zoom de la photo produit */
-.gallery__main img { transition: transform 0.15s ease-out; }
-.gallery__main.is-zoomable { cursor: zoom-in; }
-.gallery__main.is-zoom img { transform: scale(2.5); transition: transform 0.2s ease-out; }
+/* Zoom de la photo produit (loupe + zone agrandie à côté) */
+.gallery { position: relative; }
+.gallery__main { position: relative; }
+.gallery__main.is-zoomable { cursor: crosshair; }
+.zoom-lens { position: absolute; border: 1px solid var(--accent); background: rgba(43, 95, 143, 0.15); pointer-events: none; }
+.zoom-pane { position: absolute; top: 0; left: calc(100% + 1.5rem); z-index: 20; overflow: hidden; background: #eaeff5; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18); pointer-events: none; }
+.zoom-pane img { display: block; max-width: none; transform-origin: 0 0; }
 .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(0, 0, 0, 0.92); display: flex; align-items: center; justify-content: center; touch-action: pinch-zoom; }
 .lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .lightbox__close { position: absolute; top: 0.5rem; right: 0.75rem; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.9); font-size: 1.8rem; line-height: 1; cursor: pointer; }
-@media (prefers-reduced-motion: reduce) { .gallery__main img, .gallery__main.is-zoom img { transition: none; } }
+
+/* Filtre par prix et titre d'accueil personnalisé */
+.filters--price { margin-top: -0.75rem; }
+.hero h1.hero__custom { white-space: pre-line; }
