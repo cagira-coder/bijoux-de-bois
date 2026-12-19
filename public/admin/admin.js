@@ -165,12 +165,12 @@
         && (!listState.cat || p.category === listState.cat)
         && (!listState.offline || p.hidden));
     };
-    const filtered = () => Boolean(listState.q.trim() || listState.cat || listState.offline || listState.sort);
 
     function drawRows() {
       const list = visible();
-      $('#count').textContent = `${list.length} sur ${products.length} article${products.length > 1 ? 's' : ''}.${filtered() ? '' : " Les flèches changent l'ordre d'affichage."}`;
-      const arrows = !filtered();
+      $('#count').textContent = `${list.length} sur ${products.length} article${products.length > 1 ? 's' : ''}.${listState.sort ? " Choisissez « Ordre de la boutique » pour déplacer les articles." : " Les flèches changent l'ordre d'affichage."}`;
+      // Les flèches suivent la liste affichée (catégorie, recherche…), pas un tri par titre ou prix.
+      const arrows = !listState.sort;
       $('#plist').innerHTML = list.length ? list.slice(0, 300).map((p, i) => `
           <div class="prow" data-id="${escapeHtml(p.id)}">
             <label class="prow__sel"><input type="checkbox" data-sel ${listState.selected.has(p.id) ? 'checked' : ''} aria-label="Sélectionner"></label>
@@ -187,7 +187,7 @@
             </div>
             <div class="prow__actions">
               ${arrows ? `<button type="button" class="btn btn--ghost btn--sm" data-move="-1" ${i === 0 ? 'disabled' : ''} aria-label="Monter">↑</button>
-              <button type="button" class="btn btn--ghost btn--sm" data-move="1" ${i === products.length - 1 ? 'disabled' : ''} aria-label="Descendre">↓</button>` : ''}
+              <button type="button" class="btn btn--ghost btn--sm" data-move="1" ${i === list.length - 1 ? 'disabled' : ''} aria-label="Descendre">↓</button>` : ''}
               <a class="btn btn--ghost btn--sm" href="#produit/${escapeHtml(p.id)}">Modifier</a>
               <button type="button" class="btn btn--danger btn--sm" data-delete>Supprimer</button>
             </div>
@@ -266,14 +266,19 @@
         if (sel.checked) listState.selected.add(id); else listState.selected.delete(id);
         drawBulk();
       } else if (move) {
+        // Voisin dans la liste affichée : l'article prend sa place dans l'ordre général.
+        const list = visible();
+        const neighbour = list[list.findIndex((p) => p.id === id) + Number(move.dataset.move)];
+        if (!neighbour) return;
         const ids = products.map((p) => p.id);
         const from = ids.indexOf(id);
-        const to = from + Number(move.dataset.move);
-        if (to < 0 || to >= ids.length) return;
+        const to = ids.indexOf(neighbour.id);
         ids.splice(to, 0, ids.splice(from, 1)[0]);
         try {
           await api('/order', { method: 'PUT', body: { ids } });
-          renderProducts();
+          // Redessine sans recharger la page, pour garder la position à l'écran.
+          products.splice(to, 0, products.splice(from, 1)[0]);
+          drawRows();
         } catch (err) {
           toast(err.message, true);
         }
