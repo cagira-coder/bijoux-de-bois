@@ -2,11 +2,13 @@
 (() => {
   'use strict';
 
+  const { t, locale } = window.i18n;
+
   const CART_KEY = 'boutique-cart';
   const LAST_ORDER_KEY = 'boutique-last-order';
 
   let config = { currency: 'eur', paymentsEnabled: false };
-  let formatter = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' });
+  let formatter = new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR' });
   let productsPromise = null;
 
   const $ = (selector, root = document) => root.querySelector(selector);
@@ -55,7 +57,7 @@
       const res = await fetch('/api/config');
       if (!res.ok) return;
       config = await res.json();
-      formatter = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: config.currency.toUpperCase() });
+      formatter = new Intl.NumberFormat(locale, { style: 'currency', currency: config.currency.toUpperCase() });
     } catch {
       // Valeurs par défaut conservées.
     }
@@ -64,11 +66,29 @@
   function loadProducts() {
     if (!productsPromise) {
       productsPromise = fetch('/api/products').then((res) => {
-        if (!res.ok) throw new Error('Impossible de charger le catalogue.');
+        if (!res.ok) throw new Error(t('Impossible de charger le catalogue.'));
         return res.json();
-      });
+      }).then((list) => list.map((p) => ({ ...p, name: t(p.name), shortDescription: translateShort(p), description: t(p.description || '') })));
     }
     return productsPromise;
+  }
+
+  // La description courte est souvent le début de la description longue : on reprend alors sa traduction.
+  function translateShort(p) {
+    const short = p.shortDescription || '';
+    const long = p.description || '';
+    if (!short || !long.startsWith(short) || t(long) === long) return t(short);
+    const out = t(long);
+    return out.length > 120 ? `${out.slice(0, 119).trimEnd()}…` : out;
+  }
+
+  // Messages du serveur, dont ceux qui citent un produit.
+  function serverError(message) {
+    let m = /^« (.+) » est épuisé\.$/.exec(message);
+    if (m) return t('« {x} » est épuisé.', { x: t(m[1]) });
+    m = /^« (.+) » : il ne reste que (\d+) exemplaires? en stock\.$/.exec(message);
+    if (m) return t('« {x} » : quantité demandée supérieure au stock ({n}).', { x: t(m[1]), n: m[2] });
+    return t(message);
   }
 
   // ---------- Panier ----------
@@ -101,8 +121,8 @@
   }
 
   function addedToast(added) {
-    if (added > 0) toast('Ajouté au panier', { href: '/cart.html', label: 'Voir le panier' });
-    else toast('Quantité maximale déjà dans le panier', { href: '/cart.html', label: 'Voir le panier' });
+    if (added > 0) toast(t('Ajouté au panier'), { href: '/cart.html', label: t('Voir le panier') });
+    else toast(t('Quantité maximale déjà dans le panier'), { href: '/cart.html', label: t('Voir le panier') });
   }
 
   function setQuantity(product, quantity) {
@@ -141,13 +161,13 @@
           <img src="${escapeHtml(p.images[0])}" alt="${escapeHtml(p.name)}" loading="lazy"${focusAttr(p, p.images[0])}>
         </a>
         <div class="card__body">
-          <span class="card__category">${escapeHtml(p.category)}</span>
+          <span class="card__category">${escapeHtml(t(p.category))}</span>
           <h3 class="card__title"><a href="${productUrl(p)}">${escapeHtml(p.name)}</a></h3>
           <p class="card__desc">${escapeHtml(p.shortDescription)}</p>
           <div class="card__footer">
             <span class="price">${formatPrice(p.price)}</span>
             <button class="btn btn--primary" data-add="${escapeHtml(p.id)}" ${soldOut ? 'disabled' : ''}>
-              ${soldOut ? 'Épuisé' : 'Ajouter'}
+              ${soldOut ? t('Épuisé') : t('Ajouter')}
             </button>
           </div>
         </div>
@@ -158,7 +178,7 @@
     return `
       <ul class="order-lines">
         ${items.map((l) => `<li><span>${escapeHtml(l.name)} × ${l.quantity}</span><span>${formatPrice(l.amount)}</span></li>`).join('')}
-        <li class="total"><span>Total</span><span>${formatPrice(total)}</span></li>
+        <li class="total"><span>${t('Total')}</span><span>${formatPrice(total)}</span></li>
       </ul>`;
   }
 
@@ -173,10 +193,10 @@
       if (!home) return;
       if (home.title) {
         const h1 = $('.hero h1');
-        h1.textContent = home.title; // les retours à la ligne sont conservés par le style
+        h1.textContent = t(home.title); // les retours à la ligne sont conservés par le style
         h1.classList.add('hero__custom');
       }
-      if (home.text) $('.hero p').textContent = home.text;
+      if (home.text) $('.hero p').textContent = t(home.text);
     }).catch(() => {});
 
     let products;
@@ -200,7 +220,7 @@
     const categories = ['Tous', ...ordered.filter((c) => fromProducts.includes(c)), ...fromProducts.filter((c) => !ordered.includes(c))];
     const initial = categories.includes(requested) ? requested : 'Tous';
     filters.innerHTML = categories
-      .map((c) => `<button class="chip${c === initial ? ' is-active' : ''}" data-category="${escapeHtml(c)}">${escapeHtml(c)}</button>`)
+      .map((c) => `<button class="chip${c === initial ? ' is-active' : ''}" data-category="${escapeHtml(c)}">${escapeHtml(t(c))}</button>`)
       .join('');
 
     // Tranches de prix : seules celles qui contiennent des produits sont proposées.
@@ -215,15 +235,15 @@
     const ranges = RANGES.filter((r, i) => i === 0 || products.some((p) => inRange(p, r)));
     const priceBar = document.createElement('div');
     priceBar.className = 'filters filters--price';
-    priceBar.setAttribute('aria-label', 'Filtrer par prix');
-    priceBar.innerHTML = ranges.map((r, i) => `<button type="button" class="chip${i === 0 ? ' is-active' : ''}" data-range="${i}">${escapeHtml(r.label)}</button>`).join('');
+    priceBar.setAttribute('aria-label', t('Filtrer par prix'));
+    priceBar.innerHTML = ranges.map((r, i) => `<button type="button" class="chip${i === 0 ? ' is-active' : ''}" data-range="${i}">${escapeHtml(t(r.label))}</button>`).join('');
     filters.after(priceBar);
 
     let category = initial;
     let range = ranges[0];
     const render = () => {
       const list = products.filter((p) => (category === 'Tous' || p.category === category) && inRange(p, range));
-      grid.innerHTML = list.length ? list.map(productCard).join('') : '<p class="empty">Aucun produit pour ce choix.</p>';
+      grid.innerHTML = list.length ? list.map(productCard).join('') : `<p class="empty">${t('Aucun produit pour ce choix.')}</p>`;
       applyFocus(grid);
     };
     render();
@@ -257,7 +277,7 @@
       // Géré ci-dessous.
     }
     if (!product) {
-      root.innerHTML = '<div class="empty"><p>Ce produit est introuvable.</p><a class="btn btn--primary" href="/">Retour à la boutique</a></div>';
+      root.innerHTML = `<div class="empty"><p>${t('Ce produit est introuvable.')}</p><a class="btn btn--primary" href="/">${t('Retour à la boutique')}</a></div>`;
       return;
     }
 
@@ -265,7 +285,7 @@
     const soldOut = product.stock === 0;
     const thumbs = product.images.length > 1
       ? `<div class="gallery__thumbs">${product.images.map((src, i) => `
-          <button type="button" class="gallery__thumb${i === 0 ? ' is-active' : ''}" data-src="${escapeHtml(src)}" aria-label="Photo ${i + 1}">
+          <button type="button" class="gallery__thumb${i === 0 ? ' is-active' : ''}" data-src="${escapeHtml(src)}" aria-label="${t('Photo {x}', { x: i + 1 })}">
             <img src="${escapeHtml(src)}" alt="" loading="lazy"${focusAttr(product, src)}>
           </button>`).join('')}</div>`
       : '';
@@ -276,25 +296,25 @@
         ${thumbs}
       </div>
       <div class="product-info">
-        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <nav class="breadcrumb" aria-label="${t("Fil d'Ariane")}">
           <ol>
-            <li><a href="/">Boutique</a></li>
-            <li><a href="/?categorie=${encodeURIComponent(product.category)}">${escapeHtml(product.category)}</a></li>
+            <li><a href="/">${t('Boutique')}</a></li>
+            <li><a href="/?categorie=${encodeURIComponent(product.category)}">${escapeHtml(t(product.category))}</a></li>
             <li aria-current="page">${escapeHtml(product.name)}</li>
           </ol>
         </nav>
-        <div><span class="card__category">${escapeHtml(product.category)}</span></div>
+        <div><span class="card__category">${escapeHtml(t(product.category))}</span></div>
         <h1>${escapeHtml(product.name)}</h1>
         <p class="price price--lg">${formatPrice(product.price)}</p>
         <p class="product-info__desc">${escapeHtml(product.description)}</p>
-        <p class="stock ${soldOut ? 'out' : 'in'}">${soldOut ? 'Épuisé' : 'En stock'}</p>
+        <p class="stock ${soldOut ? 'out' : 'in'}">${soldOut ? t('Épuisé') : t('En stock')}</p>
         <div class="add-row">
-          <div class="qty" aria-label="Quantité">
-            <button type="button" data-qty="-1" aria-label="Diminuer">−</button>
+          <div class="qty" aria-label="${t('Quantité')}">
+            <button type="button" data-qty="-1" aria-label="${t('Diminuer')}">−</button>
             <input id="qty" type="number" min="1" max="${maxQty(product)}" value="1" inputmode="numeric">
-            <button type="button" data-qty="1" aria-label="Augmenter">+</button>
+            <button type="button" data-qty="1" aria-label="${t('Augmenter')}">+</button>
           </div>
-          <button class="btn btn--primary btn--lg" id="add-btn" ${soldOut ? 'disabled' : ''}>Ajouter au panier</button>
+          <button class="btn btn--primary btn--lg" id="add-btn" ${soldOut ? 'disabled' : ''}>${t('Ajouter au panier')}</button>
         </div>
       </div>`;
 
@@ -353,7 +373,7 @@
       const close = document.createElement('button');
       close.type = 'button';
       close.className = 'lightbox__close';
-      close.setAttribute('aria-label', 'Fermer');
+      close.setAttribute('aria-label', t('Fermer'));
       close.textContent = '×';
       box.append(img, close);
       box.addEventListener('click', (e) => { if (e.target !== img) box.remove(); });
@@ -412,12 +432,12 @@
       const changed = lines.length !== stored.length || lines.some((l) => l.quantity !== stored.find((s) => s.id === l.id)?.quantity);
       if (changed) {
         saveCart(lines.map(({ id, quantity }) => ({ id, quantity })));
-        if (firstRender) toast('Votre panier a été ajusté au stock disponible.');
+        if (firstRender) toast(t('Votre panier a été ajusté au stock disponible.'));
       }
       firstRender = false;
 
       if (lines.length === 0) {
-        root.innerHTML = '<div class="empty"><p>Votre panier est vide.</p><a class="btn btn--primary" href="/">Découvrir la boutique</a></div>';
+        root.innerHTML = `<div class="empty"><p>${t('Votre panier est vide.')}</p><a class="btn btn--primary" href="/">${t('Découvrir la boutique')}</a></div>`;
         return;
       }
 
@@ -437,32 +457,32 @@
                 <a class="cart-item__img" href="${productUrl(p)}"><img src="${escapeHtml(p.images[0])}" alt="${escapeHtml(p.name)}"${focusAttr(p, p.images[0])}></a>
                 <div>
                   <h3 class="cart-item__name"><a href="${productUrl(p)}">${escapeHtml(p.name)}</a></h3>
-                  <p class="cart-item__unit">${formatPrice(p.price)} l'unité</p>
-                  <div class="qty" aria-label="Quantité">
-                    <button type="button" data-qty="-1" aria-label="Diminuer">−</button>
+                  <p class="cart-item__unit">${t('{x} l\'unité', { x: formatPrice(p.price) })}</p>
+                  <div class="qty" aria-label="${t('Quantité')}">
+                    <button type="button" data-qty="-1" aria-label="${t('Diminuer')}">−</button>
                     <input type="number" min="1" max="${maxQty(p)}" value="${quantity}" data-qty-input inputmode="numeric">
-                    <button type="button" data-qty="1" aria-label="Augmenter">+</button>
+                    <button type="button" data-qty="1" aria-label="${t('Augmenter')}">+</button>
                   </div>
                 </div>
                 <div class="cart-item__right">
                   <span class="price">${formatPrice(p.price * quantity)}</span>
-                  <button type="button" class="link-danger" data-remove>Retirer</button>
+                  <button type="button" class="link-danger" data-remove>${t('Retirer')}</button>
                 </div>
               </div>`).join('')}
           </div>
           <aside class="summary">
-            <h2>Récapitulatif</h2>
-            <div class="summary__row"><span>Articles</span><span>${count}</span></div>
+            <h2>${t('Récapitulatif')}</h2>
+            <div class="summary__row"><span>${t('Articles')}</span><span>${count}</span></div>
             <fieldset class="delivery">
-              <legend>Mode de livraison</legend>
-              <label><input type="radio" name="delivery" value="relay"${delivery === 'relay' ? ' checked' : ''}> Point relais Mondial Relay (${formatPrice(config.relayFee || 0)})</label>
-              <label><input type="radio" name="delivery" value="home"${delivery === 'home' ? ' checked' : ''}> Livraison à domicile (${formatPrice(config.shippingFee || 0)})</label>
-              <label><input type="radio" name="delivery" value="pickup"${delivery === 'pickup' ? ' checked' : ''}> Remise en main propre à ${escapeHtml(config.pickupCity || '')} (gratuite)</label>
+              <legend>${t('Mode de livraison')}</legend>
+              <label><input type="radio" name="delivery" value="relay"${delivery === 'relay' ? ' checked' : ''}> ${t('Point relais Mondial Relay ({x})', { x: formatPrice(config.relayFee || 0) })}</label>
+              <label><input type="radio" name="delivery" value="home"${delivery === 'home' ? ' checked' : ''}> ${t('Livraison à domicile ({x})', { x: formatPrice(config.shippingFee || 0) })}</label>
+              <label><input type="radio" name="delivery" value="pickup"${delivery === 'pickup' ? ' checked' : ''}> ${escapeHtml(t('Remise en main propre à {x} (gratuite)', { x: config.pickupCity || '' }))}</label>
             </fieldset>
-            <div class="summary__row"><span>Livraison</span><span>${fee ? formatPrice(fee) : 'Gratuite'}</span></div>
-            <div class="summary__row summary__row--total"><span>Total</span><span>${formatPrice(total)}</span></div>
-            <button type="button" class="btn btn--primary btn--lg btn--block" id="checkout-btn">Payer ${formatPrice(total)}</button>
-            <p class="summary__note">Paiement sécurisé par carte bancaire ou PayPal, via Stripe.</p>
+            <div class="summary__row"><span>${t('Livraison')}</span><span>${fee ? formatPrice(fee) : t('Gratuite')}</span></div>
+            <div class="summary__row summary__row--total"><span>${t('Total')}</span><span>${formatPrice(total)}</span></div>
+            <button type="button" class="btn btn--primary btn--lg btn--block" id="checkout-btn">${t('Payer {x}', { x: formatPrice(total) })}</button>
+            <p class="summary__note">${t('Paiement sécurisé par carte bancaire ou PayPal, via Stripe.')}</p>
           </aside>
         </div>`;
       applyFocus(root);
@@ -505,23 +525,23 @@
       const items = getCart();
       const label = btn.textContent;
       btn.disabled = true;
-      btn.textContent = 'Redirection vers le paiement…';
+      btn.textContent = t('Redirection vers le paiement…');
 
       try {
         const res = await fetch('/api/checkout', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ items, delivery }),
+          body: JSON.stringify({ items, delivery, lang: window.i18n.lang }),
         });
         const data = await res.json().catch(() => ({}));
-        if (!res.ok) throw new Error(data.error || 'Le paiement est indisponible pour le moment.');
+        if (!res.ok) throw new Error(serverError(data.error || 'Le paiement est indisponible pour le moment.'));
 
         if (data.demo) {
           const lines = items.map((l) => {
             const p = byId.get(l.id);
             return { name: p.name, quantity: l.quantity, amount: p.price * l.quantity };
           });
-          if (delivery !== 'pickup') lines.push({ name: DELIVERY_NAMES[delivery], quantity: 1, amount: deliveryFee(delivery) });
+          if (delivery !== 'pickup') lines.push({ name: t(DELIVERY_NAMES[delivery]), quantity: 1, amount: deliveryFee(delivery) });
           const total = lines.reduce((sum, l) => sum + l.amount, 0);
           localStorage.setItem(LAST_ORDER_KEY, JSON.stringify({ items: lines, total }));
         }
@@ -573,15 +593,15 @@
       const order = await res.json();
       const pending = order.status !== 'paid' && order.status !== 'no_payment_required';
       if (pending) {
-        $('#status-title').textContent = 'Commande enregistrée';
-        $('#status-text').textContent = 'Votre paiement est en cours de confirmation par votre banque. Vous recevrez un e-mail dès qu’il sera validé.';
+        $('#status-title').textContent = t('Commande enregistrée');
+        $('#status-text').textContent = t('Votre paiement est en cours de confirmation par votre banque. Vous recevrez un e-mail dès qu’il sera validé.');
       }
-      const items = order.shippingAmount
+      const items = (order.shippingAmount
         ? [...order.items, { name: DELIVERY_NAMES[order.delivery], quantity: 1, amount: order.shippingAmount }]
-        : order.items;
+        : order.items).map((l) => ({ ...l, name: t(l.name || '') }));
       root.innerHTML = `
-        ${order.delivery === 'pickup' ? `<p>Remise en main propre à Perpignan : <a class="btn btn--primary" href="/rendez-vous.html?order=${encodeURIComponent(sessionId)}">choisissez votre créneau de rendez-vous</a></p>` : ''}
-        ${order.email ? `<p>Un reçu a été envoyé à <strong>${escapeHtml(order.email)}</strong>.</p>` : ''}
+        ${order.delivery === 'pickup' ? `<p>${t('Remise en main propre à Perpignan :')} <a class="btn btn--primary" href="/rendez-vous.html?order=${encodeURIComponent(sessionId)}">${t('choisissez votre créneau de rendez-vous')}</a></p>` : ''}
+        ${order.email ? `<p>${t('Un reçu a été envoyé à')} <strong>${escapeHtml(order.email)}</strong>.</p>` : ''}
         ${orderLines(items, order.total)}`;
     } catch {
       // Le récapitulatif est facultatif.
@@ -626,7 +646,7 @@
       const nodes = [];
       let ul = null;
       for (const block of page.text.split(/\n\s*\n/)) {
-        const lines = block.trim().split('\n');
+        const lines = t(block.trim()).split('\n');
         if (lines[0].startsWith('- ')) {
           ul = document.createElement('ul');
           for (const line of lines) { const li = document.createElement('li'); addInline(li, line.replace(/^-\s*/, '')); ul.append(li); }
@@ -643,15 +663,15 @@
         }
       }
       box.replaceChildren(...nodes);
-      date.textContent = `Dernière mise à jour : ${new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' }).format(new Date(page.updatedAt))}`;
+      date.textContent = t('Dernière mise à jour : {x}', { x: new Intl.DateTimeFormat(locale, { dateStyle: 'long' }).format(new Date(page.updatedAt)) });
     } catch {
-      box.textContent = 'Impossible de charger les conditions de vente. Réessayez dans un instant.';
+      box.textContent = t('Impossible de charger les conditions de vente. Réessayez dans un instant.');
     }
   }
 
   async function initRdv() {
     const $id = (id) => document.getElementById(id);
-    const dayFmt = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+    const dayFmt = new Intl.DateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
     const label = (iso) => dayFmt.format(new Date(`${iso}T12:00:00Z`));
     const TEXTS = {
       retrait: {
@@ -668,40 +688,42 @@
     // Avec un numéro de commande (lien de la page de confirmation) : remise en main propre. Sinon : rendez-vous téléphonique.
     const order = new URLSearchParams(location.search).get('order') || '';
     const type = /^cs_(test|live)_[A-Za-z0-9]+$/.test(order) ? 'retrait' : 'telephone';
-    $id('rdv-title').textContent = type === 'retrait' ? 'Remise en main propre : choisissez votre créneau' : 'Rendez-vous téléphonique';
+    $id('rdv-title').textContent = t(type === 'retrait' ? 'Remise en main propre : choisissez votre créneau' : 'Rendez-vous téléphonique');
+    const hour = (time) => (window.i18n.lang === 'fr' ? time.replace(':', 'h') : time);
+    const when = (date, time) => t('{d} à {h}', { d: label(date), h: hour(time) });
     let chosen = { date: null, time: null };
 
     async function load() {
       chosen = { date: null, time: null };
-      const t = TEXTS[type];
-      $id('rdv-intro').textContent = t.intro;
-      $id('r-phone-label').textContent = t.phone;
+      const texts = TEXTS[type];
+      $id('rdv-intro').textContent = t(texts.intro);
+      $id('r-phone-label').textContent = t(texts.phone);
       $id('r-phone').required = type === 'telephone';
-      $id('r-note-label').textContent = t.note;
+      $id('r-note-label').textContent = t(texts.note);
       $id('rdv-form').hidden = true;
       $id('rdv-picker').hidden = true;
       $id('rdv-none').hidden = true;
       $id('rdv-loading').hidden = false;
-      $id('rdv-loading').textContent = 'Chargement des créneaux…';
+      $id('rdv-loading').textContent = t('Chargement des créneaux…');
       let data;
       try {
         data = await (await fetch(`/api/rdv/slots?type=${type}`)).json();
       } catch {
-        $id('rdv-loading').textContent = 'Impossible de charger les créneaux. Réessayez dans un instant.';
+        $id('rdv-loading').textContent = t('Impossible de charger les créneaux. Réessayez dans un instant.');
         return;
       }
       $id('rdv-loading').hidden = true;
       if (data.calendlyUrl) {
         // Appel téléphonique géré sur Calendly : simple lien (aucun script externe chargé sur la boutique).
-        const link = Object.assign(document.createElement('a'), { className: 'btn btn--primary', href: data.calendlyUrl, target: '_blank', rel: 'noopener', textContent: 'Choisir un créneau (Calendly)' });
+        const link = Object.assign(document.createElement('a'), { className: 'btn btn--primary', href: data.calendlyUrl, target: '_blank', rel: 'noopener', textContent: t('Choisir un créneau (Calendly)') });
         const box = $id('rdv-none');
-        box.replaceChildren(Object.assign(document.createElement('p'), { textContent: "La réservation se fait sur Calendly : vous choisissez un créneau et vous recevez une confirmation par e-mail." }), link);
+        box.replaceChildren(Object.assign(document.createElement('p'), { textContent: t('La réservation se fait sur Calendly : vous choisissez un créneau et vous recevez une confirmation par e-mail.') }), link);
         box.hidden = false;
         return;
       }
       if (!data.days.length) { $id('rdv-none').hidden = false; return; }
       $id('rdv-picker').hidden = false;
-      $id('rdv-times').replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: "Sélectionnez d'abord un jour." }));
+      $id('rdv-times').replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: t("Sélectionnez d'abord un jour.") }));
       const daysEl = $id('rdv-days');
       daysEl.replaceChildren(...data.days.map((d) => {
         const b = document.createElement('button');
@@ -717,11 +739,11 @@
             const tb = document.createElement('button');
             tb.type = 'button';
             tb.className = 'rdv-btn';
-            tb.textContent = time.replace(':', 'h');
+            tb.textContent = hour(time);
             tb.addEventListener('click', () => {
               chosen.time = time;
               timesEl.querySelectorAll('.rdv-btn').forEach((x) => x.classList.toggle('is-selected', x === tb));
-              $id('rdv-chosen').textContent = `${label(chosen.date)} à ${time.replace(':', 'h')}`;
+              $id('rdv-chosen').textContent = when(chosen.date, time);
               $id('rdv-form').hidden = false;
             });
             return tb;
@@ -745,12 +767,12 @@
           body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), type, order, date: chosen.date, time: chosen.time }),
         });
         const out = await res.json().catch(() => ({}));
-        if (!res.ok) throw new Error(out.error || 'Réservation impossible, réessayez.');
+        if (!res.ok) throw new Error(t(out.error || 'Réservation impossible, réessayez.'));
         $id('rdv-picker').hidden = true;
         $id('rdv-intro').hidden = true;
         $id('rdv-title').hidden = true;
         const done = $id('rdv-done');
-        done.textContent = `Rendez-vous confirmé : ${label(out.date)} à ${out.time.replace(':', 'h')}. ${TEXTS[type].done}`;
+        done.textContent = `${t('Rendez-vous confirmé : {x}.', { x: when(out.date, out.time) })} ${t(TEXTS[type].done)}`;
         done.hidden = false;
       } catch (err) {
         errorEl.textContent = err.message;
@@ -777,7 +799,7 @@
           body: JSON.stringify(Object.fromEntries(new FormData(form))),
         });
         const data = await res.json().catch(() => ({}));
-        if (!res.ok) throw new Error(data.error || "Envoi impossible, réessayez.");
+        if (!res.ok) throw new Error(t(data.error || 'Envoi impossible, réessayez.'));
         form.hidden = true;
         document.getElementById('contact-done').hidden = false;
       } catch (err) {
@@ -790,6 +812,7 @@
 
   document.addEventListener('DOMContentLoaded', async () => {
     updateCartBadge();
+    await window.i18n.ready;
     await loadConfig();
     const inits = { home: initHome, product: initProduct, cart: initCart, success: initSuccess, contact: initContact, legalcgv: initLegalText, rdv: initRdv };
     const init = inits[document.body.dataset.page];

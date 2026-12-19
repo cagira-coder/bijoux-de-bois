@@ -1,0 +1,313 @@
+U0|Pago cancelado · Bijoux de Bois
+U1|Bijoux de Bois
+U2|Tienda
+U3|Carrito
+U4|Pago cancelado
+U5|No se ha cobrado ningún importe. Su carrito se ha conservado; puede retomar el pedido cuando quiera.
+U6|Volver al carrito
+U7|Volver a la tienda
+U8|© 2026 Bijoux de Bois. Todos los derechos reservados. ·
+U9|Condiciones de venta
+U10|Aviso legal
+U11|Contacto
+U12|Cita telefónica
+U13|Pago seguro con
+U14|Stripe
+U15|Carrito · Bijoux de Bois
+U16|Su carrito
+U17|Condiciones generales de venta · Bijoux de Bois
+U18|Condiciones generales de venta
+U19|Cargando…
+U20|Contacto · Bijoux de Bois
+U21|Contáctenos
+U22|¿Una pregunta sobre una joya, un pedido o una entrega? Escríbanos y le responderemos por correo electrónico lo antes posible. ¿Prefiere hablar?
+U23|Pida una cita telefónica
+U24|Su nombre
+U25|Su dirección de correo electrónico
+U26|Su mensaje
+U27|No rellenar
+U28|Enviar
+U29|Gracias, su mensaje se ha enviado. Le responderemos pronto.
+U30|Bijoux de Bois · Joyas de madera hechas a mano
+U31|Joyas de madera hechas a mano: pulseras, collares, pendientes y anillos tallados en maderas nobles. Pago seguro con tarjeta.
+U32|Filtrar por categoría
+U33|Joyas de madera,
+U34|hechas a mano.
+U35|Pulseras, collares, pendientes y anillos tallados en maderas nobles: cada pieza es única. Envíos a Francia y Europa, pago seguro con tarjeta bancaria.
+U36|Aviso legal · Bijoux de Bois
+U37|Última actualización: 17 de diciembre de 2026
+U38|Editor del sitio
+U39|El sitio bijoux-de-bois.com está editado por Stéphane Petitcuenot, empresario individual (nombre comercial: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpiñán, Francia.
+U40|Contacto:
+U41|formulario de contacto
+U42|Director de la publicación: Stéphane Petitcuenot.
+U43|Alojamiento
+U44|El sitio está alojado por OVH SAS, 2 rue Kellermann, 59100 Roubaix, Francia.
+U45|Pago
+U46|Los pagos los gestiona Stripe (Stripe Payments Europe Ltd, Irlanda) y, según su elección, PayPal. En este sitio no se guarda ningún dato bancario.
+U47|Propiedad intelectual
+U48|Las fotografías, textos y logotipos del sitio son propiedad del editor, salvo indicación contraria. Queda prohibida toda reproducción sin autorización escrita.
+U49|Datos personales y cookies
+U50|Los datos introducidos al hacer un pedido (nombre, dirección, correo electrónico) solo sirven para tramitarlo y entregarlo. No se revenden. Puede solicitar su acceso, rectificación o supresión escribiendo a la dirección de contacto indicada arriba. También puede presentar una reclamación ante la CNIL (cnil.fr).
+U51|El sitio no utiliza cookies publicitarias ni herramientas de medición de audiencia. El contenido de su carrito se guarda únicamente en su navegador para el buen funcionamiento de la tienda.
+U52|Las condiciones de venta pueden consultarse en la página
+U53|Producto · Bijoux de Bois
+U54|Cita · Bijoux de Bois
+U55|Pedir cita
+U56|Cargando horarios…
+U57|No hay horarios disponibles por el momento. Escríbanos mediante el
+U58|1. Elija un día
+U59|2. Elija una hora
+U60|Seleccione primero un día.
+U61|3. Sus datos
+U62|Teléfono (opcional)
+U63|Número de pedido o aclaración (opcional)
+U64|Confirmar la cita
+U65|Gracias por su pedido · Bijoux de Bois
+U66|¡Gracias por su pedido!
+U67|Hemos recibido su pago. Recibirá un correo de confirmación con los detalles de su pedido.
+U68|Seguir comprando
+J0|No se puede cargar el catálogo.
+J1|Añadido al carrito
+J2|Ver el carrito
+J3|Ya tiene la cantidad máxima en el carrito
+J4|Agotado
+J5|Añadir
+J6|Total
+J7|Todos
+J8|Todos los precios
+J9|Menos de 5 €
+J10|De 5 a 10 €
+J11|De 10 a 20 €
+J12|20 € o más
+J13|Filtrar por precio
+J14|No hay productos para esta selección.
+J15|No se encuentra este producto.
+J16|Foto {x}
+J17|Ruta de navegación
+J18|En stock
+J19|Cantidad
+J20|Disminuir
+J21|Aumentar
+J22|Añadir al carrito
+J23|Cerrar
+J24|Su carrito se ha ajustado al stock disponible.
+J25|Su carrito está vacío.
+J26|Descubrir la tienda
+J27|{x} la unidad
+J28|Quitar
+J29|Resumen
+J30|Artículos
+J31|Forma de entrega
+J32|Punto de recogida Mondial Relay ({x})
+J33|Entrega a domicilio ({x})
+J34|Entrega en mano en {x} (gratis)
+J35|Envío
+J36|Gratis
+J37|Pagar {x}
+J38|Pago seguro con tarjeta o PayPal, a través de Stripe.
+J39|Redirigiendo al pago…
+J40|El pago no está disponible en este momento.
+J41|Entrega a domicilio
+J42|Punto de recogida Mondial Relay
+J43|Pedido registrado
+J44|Su banco está confirmando el pago. Recibirá un correo cuando se valide.
+J45|Entrega en mano en Perpiñán:
+J46|elija su horario de cita
+J47|Se ha enviado un recibo a
+J48|Última actualización: {x}
+J49|No se pueden cargar las condiciones de venta. Inténtelo de nuevo en un momento.
+J50|Para la entrega en mano de su pedido en Perpiñán: elija un día y un horario. Le confirmaremos el lugar exacto por correo electrónico.
+J51|Le escribiremos para indicarle el lugar.
+J52|¿Una pregunta sobre la tienda, una joya o un pedido? Elija un horario: le llamaremos al número indicado.
+J53|Número al que llamarle
+J54|Su pregunta en pocas palabras (opcional)
+J55|Le llamaremos al número indicado.
+J56|Entrega en mano: elija su horario
+J57|No se pueden cargar los horarios. Inténtelo de nuevo en un momento.
+J58|Elegir un horario (Calendly)
+J59|La reserva se hace en Calendly: elija un horario y recibirá una confirmación por correo electrónico.
+J60|{d} a las {h}
+J61|No se ha podido reservar, inténtelo de nuevo.
+J62|Cita confirmada: {x}.
+J63|No se ha podido enviar, inténtelo de nuevo.
+J64|Demasiadas reservas. Inténtelo más tarde.
+J65|Demasiados mensajes enviados. Inténtelo más tarde.
+J66|Indique su nombre y su mensaje.
+J67|Dirección de correo no válida.
+J68|Su mensaje es demasiado corto.
+J69|Carrito no válido.
+J70|«{x}» está agotado.
+J71|«{x}»: la cantidad pedida supera el stock ({n}).
+J72|No se ha podido iniciar el pago. Inténtelo de nuevo en un momento.
+J73|Este horario ya no está disponible. Elija otro.
+J74|Indique su nombre.
+J75|Indique el número de teléfono al que llamarle.
+J76|La entrega en mano se reserva desde la página de confirmación de su pedido.
+J77|Entrega en mano en {x}: nos pondremos en contacto con usted para fijar la cita.
+J78|Punto de recogida deseado (nombre y código postal)
+J79|Traducción ofrecida a título informativo: en caso de diferencia, prevalece la versión francesa.
+J80|Idioma
+K0|Pulseras
+K1|Collares
+K2|Pendientes
+K3|Niños
+K4|Hombre
+K5|Llaveros
+K6|Anillos
+K7|Accesorios
+K8|Estuches
+K9|Collares largos
+K10|Varios
+H0|Bisutería y más a precios rebajados
+H1|Pulseras, collares, pendientes, llaveros, anillos, piercings, joyas infantiles, joyas para hombre, accesorios para el pelo y complementos de moda.
+C0|## 1. Vendedor
+C1|El sitio bijoux-de-bois.com está gestionado por Stéphane Petitcuenot, empresario individual (nombre comercial: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpiñán. Contacto: [formulario de contacto](/contact.html).
+C2|## 2. Productos
+C3|Las joyas ofrecidas son las que se muestran en el sitio, hasta agotar existencias. Son de madera o contienen madera: cada pieza es única y las vetas, tonos y matices varían de una a otra. Las fotografías son orientativas. Si un producto deja de estar disponible después de su pedido, le informaremos rápidamente y le reembolsaremos.
+C4|## 3. Precios
+C5|Los precios se indican en euros, impuestos incluidos, sin gastos de envío. Los gastos de envío se muestran antes del pago. El precio aplicable es el vigente en el momento del pedido.
+C6|## 4. Pedido
+C7|Añada los productos al carrito, elija la forma de entrega y pague en la página de pago. El pedido es firme desde la confirmación del pago. Nuestro proveedor de pagos le envía después un correo de confirmación.
+C8|## 5. Pago
+C9|El pago se realiza en línea, con tarjeta o PayPal, en la página segura de nuestro proveedor Stripe. Sus datos de pago nunca pasan por nuestro sitio y no los conservamos.
+C10|## 6. Entrega
+C11|Los pedidos se envían en 2 a 3 días laborables tras el pago. Hay tres opciones:
+C12|- punto de recogida Mondial Relay: 4,90 €;\n- entrega a domicilio: 5,90 €;\n- entrega en mano en Perpiñán: gratis, tras concertar una cita con nosotros.
+C13|El plazo de transporte depende del transportista y se suma al plazo de preparación. Si el paquete llega dañado, comuníquelo al transportista al recibirlo y escríbanos con fotografías en un plazo de 2 días laborables.
+C14|## 7. Derecho de desistimiento
+C15|Dispone de 14 días desde la recepción de su pedido para desistir, sin necesidad de indicar el motivo. Escríbanos mediante el [formulario de contacto](/contact.html) indicando su número de pedido y devuelva los artículos, sin usar y en su estado original, en los 14 días siguientes a su solicitud. Los gastos de devolución corren a cargo del comprador.
+C16|Le reembolsaremos el precio de los artículos y los gastos de envío estándar como máximo 14 días después de recibir la devolución, por el mismo medio de pago utilizado. Un artículo claramente usado, dañado o incompleto puede dar lugar a una reducción del reembolso.
+C17|El derecho de desistimiento no se aplica a los artículos personalizados o hechos por encargo.
+C18|## 8. Garantías
+C19|Seguimos obligados por la garantía legal de conformidad (artículos L.217-3 y siguientes del Código de Consumo francés) y la garantía por vicios ocultos (artículos 1641 y siguientes del Código Civil francés). Si un artículo recibido no corresponde a su pedido o es defectuoso, contáctenos: lo sustituiremos o lo reembolsaremos.
+C20|## 9. Datos personales
+C21|Los datos facilitados al hacer el pedido (nombre, dirección, correo electrónico) solo sirven para tramitarlo y entregarlo. No se revenden. Puede solicitar su consulta, rectificación o supresión escribiéndonos.
+C22|## 10. Litigios
+C23|Estas condiciones se rigen por el derecho francés. En caso de problema, contáctenos primero para buscar una solución amistosa. También puede recurrir gratuitamente a un mediador de consumo o a la plataforma europea de resolución de litigios en línea: [ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr).
+P0|Pulsera de fantasía con calavera
+P1|Pulsera de fantasía con calavera montada en hilo elástico. Cuentas de madera, calavera de plástico.
+P2|Pulsera de madera
+P3|Pulsera rígida de madera. Para deslizar en la muñeca. Pintada en verde claro
+P4|Pulsera de fantasía
+P5|Pulsera con cuentas redondas de madera pintadas y cuentas planas marrón oscuro. Montada en hilo elástico
+P6|Pulsera unisex
+P7|Pulsera toda de madera. De 4 vueltas. Montada en hilos elásticos. Tanto para mujer como para hombre
+P8|Pulsera ancha
+P9|Pulsera de fantasía con flores
+P10|Pulsera de fantasía con cuentas de madera en forma de flor y minicuentas de madera multicolores. Montada en hilo elástico
+P11|Pulsera de flores
+P12|Pulseras de cuentas de madera, con una de plástico (la rosa). Montada en hilo elástico
+P13|Collar largo pastel
+P14|Collar largo de cuentas de madera variadas, con cuentas de coco para las más pequeñas. Sin cierre
+P15|Collar largo en rosa
+P16|Collar largo todo de madera. Con distintos tonos de rosa y madera natural. Sin cierre
+P17|Collar largo rojo y negro
+P18|Collar largo de cuentas de madera de formas y colores distintos. Cuentas grandes. Sin cierre
+P19|Collar de madera natural
+P20|Collar de madera en colores naturales. Montado en hilo elástico, sin cierre.
+P21|Collar de estilo étnico
+P22|Collar largo de cuentas de madera. Sin cierre
+P23|Pulsera de fantasía
+P24|Pulsera de fantasía de cuentas variadas: mostacillas, madera, sintéticas y vidrio. Talla de muñeca ajustable
+P25|Pulsera de fantasía verde
+P26|Pulsera de fantasía de madera
+P27|Pulsera de cuentas grandes de madera. Rosa. Montada en hilo elástico
+P28|Pulsera de cuentas grandes de madera. Violeta. Montada en hilo elástico
+P29|Collar de fantasía de madera
+P30|Collar de fantasía de cuentas de madera y acrílico. Rojo. Talla ajustable.
+P31|Collar de fantasía de cuentas de madera burdeos violáceo y cuentas sintéticas marrones transparentes. Talla ajustable.
+P32|Collar de fantasía
+P33|Collar de fantasía rosa y naranja de cuentas de madera de varias formas. Talla ajustable
+P34|Collar de fantasía de cuentas de madera. Contorno de cuello: aprox. 45 cm
+P35|Llavero muñeco diablo amuleto
+P36|Llavero muñeco diablo, amuleto, de tela. Fabricado en Tailandia. Medidas: aprox. 13 cm x 8 cm
+P37|Collar de fantasía para niña
+P38|Collar de fantasía. Este collar infantil está hecho de cuentas de plástico de todos los colores y formas. No apto para menores de 3 años. Montado en hilo scoubidou.
+P39|Collar Léa
+P40|Collar de fantasía Léa. Este collar infantil está hecho de cuentas de plástico de todos los colores y formas. No apto para menores de 3 años. Montado en hilo scoubidou.
+P41|Collar de fantasía. Este collar infantil está hecho de cuentas de plástico azules. No apto para menores de 3 años. Montado en hilo elástico.
+P42|Collar de fantasía infantil
+P43|Collar de fantasía. Este collar infantil está hecho de cuentas de plástico. No apto para menores de 3 años. Montado en hilo elástico.
+P44|Collar de fantasía. Este collar infantil está hecho de cuentas de plástico de todos los colores y formas. No apto para menores de 3 años. Montado en hilo scoubidou.
+P45|Collar de fantasía. Este collar infantil está hecho de cuentas de plástico de todos los colores y formas. No apto para menores de 3 años. Montado en hilo de plástico extensible.
+P46|Pendientes de fantasía
+P47|Bisutería. Pendientes de plata tibetana con pequeños dijes de nácar. Inscripción «just for you» en el dije de estrella. Largo total: aprox. 5 cm
+P48|Bisutería. Pendientes de metal en forma de corazón, labrado y en relieve, efecto bronce envejecido. Anchos y de 6 cm de largo.
+P49|Bisutería. Pendientes de metal en forma de corazón, labrado y en relieve, efecto cobre envejecido. Anchos y de 6 cm de largo.
+P50|Bisutería. Pendientes de nácar naranja. Largo: aprox. 4 cm
+P51|Bisutería. Pendientes de nácar rosa. Largo: aprox. 4 cm
+P52|Bisutería. Pendientes de nácar verde. Largo: aprox. 4 cm
+P53|Bisutería. Pendientes de nácar marrón ocre en forma de flor. Largo: aprox. 4 cm
+P54|Bisutería. Pendientes de nácar verde. Largo: aprox. 4 cm
+P55|Bisutería. Pendientes de piedras semipreciosas. Largo: aprox. 3 cm
+P56|Bisutería. Pendientes de aro para orejas perforadas. Revestimiento plastificado. Medidas: 5 cm x 5 cm. Azul y plateado
+P57|Bisutería. Pendientes de aro para orejas perforadas. Medidas: 5 cm x 5 cm. Color: chocolate con purpurina
+P58|Bisutería. Pendientes de aro para orejas perforadas. Revestimiento plastificado. Medidas: 5 cm x 5 cm. Colores: marrón oscuro y plateado
+P59|Bisutería. Pendientes de aro para orejas perforadas. Revestimiento de tela. Medidas: 5 cm x 5 cm.
+P60|Bisutería. Pendientes de aro para orejas perforadas. Revestimiento plastificado. Medidas: 5 cm x 5 cm.
+P61|Bisutería. Pendientes de aro para orejas perforadas. Revestimiento plastificado. Medidas: 5 cm x 5 cm. Color: amarillo con purpurina
+P62|Bisutería. Pendientes de aro para orejas perforadas. Revestimiento de plástico. Medidas: 5 cm x 5 cm.
+P63|Bisutería. Pendientes de aro para orejas perforadas. Revestimiento de tela, piel sintética. Medidas: 5 cm x 5 cm.
+P64|Bisutería. Pendientes de aro para orejas perforadas. Los dijes de «lazo» se pueden quitar. Largo: aprox. 4,50 cm. Diámetro: 3 cm.
+P65|Bisutería. Pendientes de aro para orejas perforadas. De metal plateado forrado de tela. Diámetro: aprox. 5 cm.
+P66|Bisutería. Pendientes de plata tibetana con botón en forma de rosa. Adornados con dos bonitas flores de nácar natural y dos pequeñas lentejuelas de nácar malva, y dos pequeños dijes de flor de plata tibetana. Largo total: aprox. 4 cm
+P67|Pendientes Escorpión
+P68|Pendientes de botón (8 mm) de acero inoxidable. Logotipo de escorpión. Unisex.
+P69|Pendientes
+P70|Bisutería. Pendientes de cuentas de metal, cristal de Bohemia y vidrio. Los botones en forma de rosa son de plata tibetana.
+P71|Pulsera de fantasía con cuentas de acrílico blanco opaco de 14 mm y rosa transparente de 12 mm. Montada en doble hilo elástico.
+P72|Pulsera de fantasía con cuentas de acrílico blanco opaco de 14 mm y violeta transparente de 12 mm. Montada en doble hilo elástico.
+P73|Pulsera de fantasía con cuentas de acrílico negro opaco de 14 mm y transparentes de 12 mm. Montada en doble hilo elástico.
+P74|Pulsera de fantasía con cuentas de acrílico transparentes y de varios colores. Montada en doble hilo elástico.
+P75|Pulsera amuleto de cuentas de ojo de vidrio y perlas sintéticas nacaradas. Montada en doble hilo elástico.
+P76|Pulsera de fantasía de nácar
+P77|Pulsera de fantasía con colgantes de nácar y mostacillas. Talla ajustable
+P78|Pulsera de fantasía de strass y cadenas doradas. Talla ajustable
+P79|Pulsera de fantasía semipreciosa
+P80|Pulsera de fantasía de chips semipreciosos y cuentas acrílicas amarillas degradadas hacia el blanco.
+P81|Pulsera amuleto semipreciosa
+P82|Pulsera amuleto de chips semipreciosos y cuentas de resina de ojo. Montada en hilo elástico.
+P83|Pulsera de fantasía de cuentas de vidrio y acrílico. Cada pulsera es única porque las cuentas se han pintado una a una. Otras cuentas están decoradas con flores de colores sobre fondo blanco. Adornada con un lazo de cinta de satén amarillo. Montada en doble hilo elástico. Se vende por unidad
+P84|Se vende por unidad
+P85|Pulsera de fantasía de cuentas de vidrio ojo de gato color café y cuentas acrílicas. Cada pulsera es única porque las cuentas se han pintado una a una. Adornada con tres lazos de cinta de satén amarillo. Montada en doble hilo elástico. Se vende por unidad
+P86|Pulsera de fantasía de cuentas de nácar azul oscuro y cuentas «corazón» de plástico. Montada en cable. Contorno de muñeca: aprox. 18 cm.
+P87|Pulsera de fantasía con dijes
+P88|Pulsera de fantasía de plata tibetana. Contorno de muñeca: aprox. 18 cm.
+P89|Pulsera de fantasía de cuentas de resina, plástico, madera y plata tibetana. Montada en doble hilo elástico.
+P90|Pulsera de fantasía de cuentas de plástico. Montada en hilo elástico.
+P91|Pulsera de fantasía de cuentas de plástico. Cierre de plata tibetana. Montada en cable. Contorno de muñeca: 18 cm.
+P92|Pulsera de fantasía de cuentas de vidrio y resina. Montada en cable resistente. Contorno de muñeca: aprox. 19 cm
+P93|Pulsera de fantasía de cuentas sintéticas azules grandes y pequeñas perlas nacaradas de un azul más claro. Montada en hilo elástico.
+P94|Pulsera de dijes con cuentas de vidrio, resina y metal y una gran cuenta de cerámica. Sus dos anillas azules son de plástico y las cuentas irregulares azules son de coral. Dijes de plata tibetana. Montada en cable muy resistente. Contorno de muñeca: aprox. 18 cm
+P95|Collar de fantasía multicolor de cuentas de madera de varias formas. Talla ajustable
+P96|Collar de fantasía de cuentas de madera de varias formas y colores. Talla ajustable
+P97|Collar de fantasía de cuentas de madera de varias formas. Tonos rosa y blanco. Talla ajustable
+P98|Collar de fantasía de cuentas de madera de varias formas. Contorno de cuello: aprox. 45 cm
+P99|Pulsera de fantasía con cuentas de acrílico negro opaco de 14 mm y azul transparente de 12 mm. Montada en doble hilo elástico.
+P100|Collar muñeca japonesa
+P101|Collar de cuentas de madera con colgante de muñeca también de madera. Pintado y barnizado con delicadeza. Montado en hilo elástico
+P102|Collar muñeca japonesa
+P103|collar muñeca japonesa
+P104|Pulsera de fantasía. Esta pulsera infantil está hecha de cuentas de plástico de todos los colores y formas. No apta para menores de 3 años. Montada en hilo scoubidou.
+P105|Pulsera de fantasía. Esta pulsera infantil está hecha de cuentas de plástico de todas las formas. No apta para menores de 3 años. Montada en hilo elástico.
+P106|Lote de 3 pulseras
+P107|Lote de 3 pulseras de plástico rígido. La rosa lleva dijes que pueden soltarse de la pulsera. No apto para menores de 3 años.
+P108|Lote de 3 pulseras de plástico rígido. La roja lleva dijes que pueden soltarse de la pulsera. No apto para menores de 3 años.
+P109|Lote de 3 pulseras de plástico rígido. La roja lleva dijes que pueden soltarse de la pulsera. No apto para menores de 3 años.
+P110|Lote de 3 pulseras de plástico rígido. No apto para menores de 3 años.
+P111|Lote de 3 pulseras de plástico rígido. La violeta lleva dijes que pueden soltarse de la pulsera. No apto para menores de 3 años.
+P112|Lote de 4 pulseras
+P113|Lote de 4 pulseras de plástico rígido. No apto para menores de 3 años.
+P114|Lote de 3 pulseras de plástico rígido. La amarilla lleva dijes que pueden soltarse de la pulsera. No apto para menores de 3 años.
+P115|Lote de 3 pulseras de plástico rígido. La azul lisa lleva dijes que pueden soltarse de la pulsera. No apto para menores de 3 años.
+P116|Chapa smiley
+P117|Chapa redonda de metal amarilla con smiley guiñando un ojo, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+P118|Chapa redonda de metal rosa con smiley y estrella rosa, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+P119|Chapa redonda de metal naranja con smiley y estrella rosa, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+P120|Chapa redonda de metal naranja y amarilla con smiley, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+P121|Chapa redonda de metal amarilla con smiley «I love you», acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+P122|Chapa
+P123|Chapa redonda de metal azul con luna amarilla, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+P124|Chapa redonda de metal amarilla con smiley, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+P125|Chapa redonda de metal verde con smiley y estrella amarilla, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.

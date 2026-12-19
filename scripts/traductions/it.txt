@@ -1,0 +1,313 @@
+U0|Pagamento annullato · Bijoux de Bois
+U1|Bijoux de Bois
+U2|Negozio
+U3|Carrello
+U4|Pagamento annullato
+U5|Non è stato addebitato alcun importo. Il carrello è stato conservato: può riprendere l'ordine quando vuole.
+U6|Torna al carrello
+U7|Torna al negozio
+U8|© 2026 Bijoux de Bois. Tutti i diritti riservati. ·
+U9|Condizioni di vendita
+U10|Note legali
+U11|Contatti
+U12|Appuntamento telefonico
+U13|Pagamento sicuro con
+U14|Stripe
+U15|Carrello · Bijoux de Bois
+U16|Il suo carrello
+U17|Condizioni generali di vendita · Bijoux de Bois
+U18|Condizioni generali di vendita
+U19|Caricamento…
+U20|Contatti · Bijoux de Bois
+U21|Contattateci
+U22|Una domanda su un gioiello, un ordine o una consegna? Ci scriva, risponderemo via e-mail il prima possibile. Preferisce parlare?
+U23|Prenda un appuntamento telefonico
+U24|Il suo nome
+U25|Il suo indirizzo e-mail
+U26|Il suo messaggio
+U27|Non compilare
+U28|Invia
+U29|Grazie, il messaggio è stato inviato. Le risponderemo presto.
+U30|Bijoux de Bois · Gioielli in legno fatti a mano
+U31|Gioielli in legno fatti a mano: bracciali, collane, orecchini e anelli intagliati in legni pregiati. Pagamento sicuro con carta.
+U32|Filtra per categoria
+U33|Gioielli in legno,
+U34|fatti a mano.
+U35|Bracciali, collane, orecchini e anelli intagliati in legni pregiati: ogni pezzo è unico. Consegna in Francia e in Europa, pagamento sicuro con carta bancaria.
+U36|Note legali · Bijoux de Bois
+U37|Ultimo aggiornamento: 17 dicembre 2026
+U38|Editore del sito
+U39|Il sito bijoux-de-bois.com è edito da Stéphane Petitcuenot, imprenditore individuale (nome commerciale: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, Francia.
+U40|Contatto:
+U41|modulo di contatto
+U42|Direttore della pubblicazione: Stéphane Petitcuenot.
+U43|Hosting
+U44|Il sito è ospitato da OVH SAS, 2 rue Kellermann, 59100 Roubaix, Francia.
+U45|Pagamento
+U46|I pagamenti sono gestiti da Stripe (Stripe Payments Europe Ltd, Irlanda) e, a sua scelta, da PayPal. Nessun dato bancario viene registrato su questo sito.
+U47|Proprietà intellettuale
+U48|Le fotografie, i testi e i loghi presenti sul sito sono di proprietà dell'editore, salvo diversa indicazione. È vietata ogni riproduzione senza autorizzazione scritta.
+U49|Dati personali e cookie
+U50|Le informazioni inserite al momento dell'ordine (nome, indirizzo, e-mail) servono esclusivamente a gestire e consegnare l'ordine. Non vengono rivendute. Può chiederne l'accesso, la rettifica o la cancellazione scrivendo all'indirizzo di contatto indicato sopra. Può inoltre presentare reclamo alla CNIL (cnil.fr).
+U51|Il sito non utilizza cookie pubblicitari né strumenti di misurazione del pubblico. Il contenuto del carrello è conservato solo nel suo browser per il corretto funzionamento del negozio.
+U52|Le condizioni di vendita sono consultabili alla pagina
+U53|Prodotto · Bijoux de Bois
+U54|Appuntamento · Bijoux de Bois
+U55|Prenota un appuntamento
+U56|Caricamento degli orari…
+U57|Nessun orario disponibile al momento. Ci scriva tramite il
+U58|1. Scelga un giorno
+U59|2. Scelga un'ora
+U60|Selezioni prima un giorno.
+U61|3. I suoi dati
+U62|Telefono (facoltativo)
+U63|Numero d'ordine o precisazione (facoltativo)
+U64|Conferma l'appuntamento
+U65|Grazie per il suo ordine · Bijoux de Bois
+U66|Grazie per il suo ordine!
+U67|Il pagamento è stato ricevuto. Riceverà un'e-mail di conferma con i dettagli dell'ordine.
+U68|Continua gli acquisti
+J0|Impossibile caricare il catalogo.
+J1|Aggiunto al carrello
+J2|Vedi il carrello
+J3|Quantità massima già nel carrello
+J4|Esaurito
+J5|Aggiungi
+J6|Totale
+J7|Tutti
+J8|Tutti i prezzi
+J9|Meno di 5 €
+J10|Da 5 a 10 €
+J11|Da 10 a 20 €
+J12|20 € e oltre
+J13|Filtra per prezzo
+J14|Nessun prodotto per questa scelta.
+J15|Prodotto non trovato.
+J16|Foto {x}
+J17|Percorso di navigazione
+J18|Disponibile
+J19|Quantità
+J20|Diminuisci
+J21|Aumenta
+J22|Aggiungi al carrello
+J23|Chiudi
+J24|Il carrello è stato adeguato alla disponibilità.
+J25|Il carrello è vuoto.
+J26|Scopri il negozio
+J27|{x} cad.
+J28|Rimuovi
+J29|Riepilogo
+J30|Articoli
+J31|Modalità di consegna
+J32|Punto di ritiro Mondial Relay ({x})
+J33|Consegna a domicilio ({x})
+J34|Consegna a mano a {x} (gratuita)
+J35|Consegna
+J36|Gratuita
+J37|Paga {x}
+J38|Pagamento sicuro con carta o PayPal, tramite Stripe.
+J39|Reindirizzamento al pagamento…
+J40|Il pagamento non è al momento disponibile.
+J41|Consegna a domicilio
+J42|Punto di ritiro Mondial Relay
+J43|Ordine registrato
+J44|La sua banca sta confermando il pagamento. Riceverà un'e-mail quando sarà approvato.
+J45|Consegna a mano a Perpignan:
+J46|scelga l'orario dell'appuntamento
+J47|Una ricevuta è stata inviata a
+J48|Ultimo aggiornamento: {x}
+J49|Impossibile caricare le condizioni di vendita. Riprovi tra un momento.
+J50|Per la consegna a mano del suo ordine a Perpignan: scelga un giorno e un orario. Le confermeremo il luogo preciso via e-mail.
+J51|Le scriveremo per indicare il luogo.
+J52|Una domanda sul negozio, un gioiello o un ordine? Scelga un orario: la chiameremo al numero indicato.
+J53|Numero a cui richiamarla
+J54|La sua domanda in poche parole (facoltativo)
+J55|La chiameremo al numero indicato.
+J56|Consegna a mano: scelga l'orario
+J57|Impossibile caricare gli orari. Riprovi tra un momento.
+J58|Scegli un orario (Calendly)
+J59|La prenotazione avviene su Calendly: scelga un orario e riceverà una conferma via e-mail.
+J60|{d} alle {h}
+J61|Prenotazione non riuscita, riprovi.
+J62|Appuntamento confermato: {x}.
+J63|Invio non riuscito, riprovi.
+J64|Troppe prenotazioni. Riprovi più tardi.
+J65|Troppi messaggi inviati. Riprovi più tardi.
+J66|Indichi il suo nome e il messaggio.
+J67|Indirizzo e-mail non valido.
+J68|Il messaggio è troppo corto.
+J69|Carrello non valido.
+J70|«{x}» è esaurito.
+J71|«{x}»: la quantità richiesta supera la disponibilità ({n}).
+J72|Impossibile avviare il pagamento. Riprovi tra un momento.
+J73|Questo orario non è più disponibile. Ne scelga un altro.
+J74|Indichi il suo nome.
+J75|Indichi il numero di telefono a cui richiamarla.
+J76|La consegna a mano si prenota dalla pagina di conferma dell'ordine.
+J77|Consegna a mano a {x}: la contatteremo per fissare l'appuntamento.
+J78|Punto di ritiro desiderato (nome e CAP)
+J79|Traduzione fornita a titolo informativo: in caso di differenze fa fede la versione francese.
+J80|Lingua
+K0|Bracciali
+K1|Collane
+K2|Orecchini
+K3|Bambini
+K4|Uomo
+K5|Portachiavi
+K6|Anelli
+K7|Accessori
+K8|Cofanetti
+K9|Collane lunghe
+K10|Varie
+H0|Bigiotteria e altro a prezzi stracciati
+H1|Bracciali, collane, orecchini, portachiavi, anelli, piercing, gioielli per bambini, gioielli da uomo, accessori per capelli, accessori moda.
+C0|## 1. Venditore
+C1|Il sito bijoux-de-bois.com è gestito da Stéphane Petitcuenot, imprenditore individuale (nome commerciale: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan. Contatto: [modulo di contatto](/contact.html).
+C2|## 2. Prodotti
+C3|I gioielli proposti sono quelli presentati sul sito, nei limiti delle scorte disponibili. Sono in legno o contengono legno: ogni pezzo è unico e venature, tinte e sfumature variano da un esemplare all'altro. Le fotografie sono indicative. Se un prodotto diventa indisponibile dopo l'ordine, la informeremo rapidamente e la rimborseremo.
+C4|## 3. Prezzi
+C5|I prezzi sono indicati in euro, imposte incluse, spese di consegna escluse. Le spese di consegna sono visualizzate prima del pagamento. Si applica il prezzo in vigore al momento dell'ordine.
+C6|## 4. Ordine
+C7|Aggiunga i prodotti al carrello, scelga la modalità di consegna e paghi nella pagina di pagamento. L'ordine è definitivo alla conferma del pagamento. Il nostro fornitore di pagamenti le invia poi un'e-mail di conferma.
+C8|## 5. Pagamento
+C9|Il pagamento avviene online, con carta o PayPal, sulla pagina sicura del nostro fornitore Stripe. I dati di pagamento non transitano mai dal nostro sito e non li conserviamo.
+C10|## 6. Consegna
+C11|Gli ordini vengono spediti entro 2-3 giorni lavorativi dal pagamento. Sono previste tre modalità:
+C12|- punto di ritiro Mondial Relay: 4,90 €;\n- consegna a domicilio: 5,90 €;\n- consegna a mano a Perpignan: gratuita, previo appuntamento con noi.
+C13|I tempi di trasporto dipendono dal corriere e si aggiungono a quelli di spedizione. In caso di pacco danneggiato, lo segnali al corriere alla consegna e ci scriva allegando fotografie entro 2 giorni lavorativi.
+C14|## 7. Diritto di recesso
+C15|Ha 14 giorni dal ricevimento dell'ordine per recedere, senza indicare il motivo. Ci scriva tramite il [modulo di contatto](/contact.html) indicando il numero d'ordine, poi restituisca gli articoli, non indossati e nel loro stato originale, entro 14 giorni dalla richiesta. Le spese di restituzione sono a carico dell'acquirente.
+C16|Rimborsiamo il prezzo degli articoli e le spese di consegna standard entro 14 giorni dal ricevimento del reso, con lo stesso mezzo di pagamento usato per l'ordine. Un articolo chiaramente indossato, danneggiato o incompleto può comportare una riduzione del rimborso.
+C17|Il diritto di recesso non si applica agli articoli personalizzati o realizzati su richiesta.
+C18|## 8. Garanzie
+C19|Restiamo tenuti alla garanzia legale di conformità (articoli L.217-3 e seguenti del Codice del consumo francese) e alla garanzia per vizi occulti (articoli 1641 e seguenti del Codice civile francese). Se un articolo ricevuto non corrisponde all'ordine o è difettoso, ci contatti: lo sostituiremo o lo rimborseremo.
+C20|## 9. Dati personali
+C21|Le informazioni fornite al momento dell'ordine (nome, indirizzo, e-mail) servono esclusivamente a gestire e consegnare l'ordine. Non vengono rivendute. Può chiederne la consultazione, la rettifica o la cancellazione scrivendoci.
+C22|## 10. Controversie
+C23|Le presenti condizioni sono soggette al diritto francese. In caso di difficoltà, ci contatti prima per trovare una soluzione amichevole. Può anche ricorrere gratuitamente a un mediatore dei consumatori o alla piattaforma europea di risoluzione delle controversie online: [ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr).
+P0|Bracciale bigiotteria con teschio
+P1|Bracciale con teschio montato su filo elastico. Perle di legno, teschio di plastica.
+P2|Bracciale in legno
+P3|Bracciale rigido in legno. Da infilare. Dipinto di verde chiaro
+P4|Bracciale bigiotteria
+P5|Bracciale con perle tonde di legno dipinte e perle a rondella marrone scuro. Montato su filo elastico
+P6|Bracciale unisex
+P7|Bracciale tutto in legno. A 4 file. Montato su fili elastici. Sia da donna che da uomo
+P8|Bracciale a fascia
+P9|Bracciale bigiotteria con fiori
+P10|Bracciale con perle di legno a forma di fiore e mini perle di legno multicolori. Montato su filo elastico
+P11|Bracciale a fiori
+P12|Bracciali di perle di legno, di cui una in plastica (la rosa). Montato su filo elastico
+P13|Collana lunga pastello
+P14|Collana lunga di perle di legno assortite, con perle di cocco per le più piccole. Senza chiusura
+P15|Collana lunga tutta rosa
+P16|Collana lunga tutta in legno. Con diverse tonalità di rosa e legno naturale. Senza chiusura
+P17|Collana lunga rossa e nera
+P18|Collana lunga di perle di legno di forme e colori diversi. Perle grandi. Senza chiusura
+P19|Collana in legno naturale
+P20|Collana in legno dai colori naturali. Montata su filo elastico, senza chiusura.
+P21|Collana in stile etnico
+P22|Collana lunga di perle di legno. Senza chiusura
+P23|Bracciale Bigiotteria
+P24|Bracciale con perle varie: perline rocailles, di legno, sintetiche e di vetro. Misura regolabile
+P25|Bracciale bigiotteria verde
+P26|Bracciale Bigiotteria in Legno
+P27|Bracciale di grosse perle di legno. Rosa. Montato su filo elastico
+P28|Bracciale di grosse perle di legno. Viola. Montato su filo elastico
+P29|Collana Bigiotteria in Legno
+P30|Collana di perle di legno e acrilico. Rossa. Lunghezza regolabile.
+P31|Collana di perle di legno bordeaux violaceo e perle sintetiche marroni trasparenti. Lunghezza regolabile.
+P32|Collana Bigiotteria
+P33|Collana rosa e arancione di perle di legno di varie forme. Lunghezza regolabile
+P34|Collana di perle di legno. Girocollo: circa 45 cm
+P35|Portachiavi bambola diavoletto portafortuna
+P36|Portachiavi bambola diavoletto, portafortuna, in stoffa. Fabbricato in Thailandia. Dimensioni: circa 13 cm x 8 cm
+P37|Collana Bigiotteria da bambina
+P38|Collana bigiotteria. Questa collana per bambini è composta da perle di plastica di tutti i colori e forme. Non adatta ai bambini sotto i 3 anni. Montata su filo scoubidou.
+P39|Collana Léa
+P40|Collana bigiotteria Léa. Questa collana per bambini è composta da perle di plastica di tutti i colori e forme. Non adatta ai bambini sotto i 3 anni. Montata su filo scoubidou.
+P41|Collana bigiotteria. Questa collana per bambini è composta da perle di plastica blu. Non adatta ai bambini sotto i 3 anni. Montata su filo elastico.
+P42|Collana bigiotteria per bambini
+P43|Collana bigiotteria. Questa collana per bambini è composta da perle di plastica. Non adatta ai bambini sotto i 3 anni. Montata su filo elastico.
+P44|Collana bigiotteria. Questa collana per bambini è composta da perle di plastica di tutti i colori e forme. Non adatta ai bambini sotto i 3 anni. Montata su filo scoubidou.
+P45|Collana bigiotteria. Questa collana per bambini è composta da perle di plastica di tutti i colori e forme. Non adatta ai bambini sotto i 3 anni. Montata su filo di plastica estensibile.
+P46|Orecchini bigiotteria
+P47|Bigiotteria. Orecchini in argento tibetano con piccoli ciondoli di madreperla. Scritta «just for you» sul ciondolo a stella. Lunghezza totale: circa 5 cm
+P48|Bigiotteria. Orecchini in metallo a forma di cuore, lavorato a rilievo, effetto bronzo anticato. Larghi e lunghi 6 cm.
+P49|Bigiotteria. Orecchini in metallo a forma di cuore, lavorato a rilievo, effetto rame anticato. Larghi e lunghi 6 cm.
+P50|Bigiotteria. Orecchini in madreperla arancione. Lunghezza: circa 4 cm
+P51|Bigiotteria. Orecchini in madreperla rosa. Lunghezza: circa 4 cm
+P52|Bigiotteria. Orecchini in madreperla verde. Lunghezza: circa 4 cm
+P53|Bigiotteria. Orecchini in madreperla marrone ocra a forma di fiore. Lunghezza: circa 4 cm
+P54|Bigiotteria. Orecchini in madreperla verde. Lunghezza: circa 4 cm
+P55|Bigiotteria. Orecchini di pietre semipreziose. Lunghezza: circa 3 cm
+P56|Bigiotteria. Orecchini a cerchio per lobi forati. Rivestimento plastificato. Dimensioni: 5 cm x 5 cm. Blu e argento
+P57|Bigiotteria. Orecchini a cerchio per lobi forati. Dimensioni: 5 cm x 5 cm. Colore: cioccolato glitterato
+P58|Bigiotteria. Orecchini a cerchio per lobi forati. Rivestimento plastificato. Dimensioni: 5 cm x 5 cm. Colori: marrone scuro e argento
+P59|Bigiotteria. Orecchini a cerchio per lobi forati. Rivestimento in stoffa. Dimensioni: 5 cm x 5 cm.
+P60|Bigiotteria. Orecchini a cerchio per lobi forati. Rivestimento plastificato. Dimensioni: 5 cm x 5 cm.
+P61|Bigiotteria. Orecchini a cerchio per lobi forati. Rivestimento plastificato. Dimensioni: 5 cm x 5 cm. Colore: giallo glitterato
+P62|Bigiotteria. Orecchini a cerchio per lobi forati. Rivestimento in plastica. Dimensioni: 5 cm x 5 cm.
+P63|Bigiotteria. Orecchini a cerchio per lobi forati. Rivestimento in stoffa, pelliccia sintetica. Dimensioni: 5 cm x 5 cm.
+P64|Bigiotteria. Orecchini a cerchio per lobi forati. I ciondoli a «fiocco» sono removibili. Lunghezza: circa 4,50 cm. Diametro: 3 cm.
+P65|Bigiotteria. Orecchini a cerchio per lobi forati. In metallo argentato rivestito di stoffa. Diametro: circa 5 cm.
+P66|Bigiotteria. Orecchini in argento tibetano con perno a forma di rosa. Ornati da due bei fiori di madreperla naturale, due piccole paillette di madreperla malva e due piccoli ciondoli a fiore in argento tibetano. Lunghezza totale: circa 4 cm
+P67|Orecchini Scorpione
+P68|Orecchini a perno (8 mm) in acciaio inossidabile. Logo scorpione. Unisex.
+P69|Orecchini
+P70|Bigiotteria. Orecchini di perle di metallo, cristallo di Boemia e vetro. I perni a forma di rosa sono in argento tibetano.
+P71|Bracciale con perle in acrilico bianco opaco da 14 mm e rosa trasparente da 12 mm. Montato su doppio filo elastico.
+P72|Bracciale con perle in acrilico bianco opaco da 14 mm e viola trasparente da 12 mm. Montato su doppio filo elastico.
+P73|Bracciale con perle in acrilico nero opaco da 14 mm e trasparenti da 12 mm. Montato su doppio filo elastico.
+P74|Bracciale con perle in acrilico trasparenti e di vari colori. Montato su doppio filo elastico.
+P75|Bracciale portafortuna di perle occhio in vetro e perle sintetiche madreperlate. Montato su doppio filo elastico.
+P76|Bracciale bigiotteria in madreperla
+P77|Bracciale con pendenti di madreperla e perline rocailles. Misura regolabile
+P78|Bracciale con strass e catene dorate. Misura regolabile
+P79|Bracciale Bigiotteria Semiprezioso
+P80|Bracciale di scaglie semipreziose e perle acriliche gialle sfumate verso il bianco.
+P81|Bracciale Portafortuna Semiprezioso
+P82|Bracciale portafortuna di scaglie semipreziose e perle occhio in resina. Montato su filo elastico.
+P83|Bracciale di perle di vetro e acrilico. Ogni bracciale è unico perché le perle sono dipinte una per una. Altre perle sono decorate con fiori colorati su fondo bianco. Ornato da un fiocco di nastro di raso giallo. Montato su doppio filo elastico. Venduto singolarmente
+P84|Venduto singolarmente
+P85|Bracciale di perle di vetro occhio di gatto color caffè e perle acriliche. Ogni bracciale è unico perché le perle sono dipinte una per una. Ornato da tre fiocchi di nastro di raso giallo. Montato su doppio filo elastico. Venduto singolarmente
+P86|Bracciale di perle di madreperla blu scuro e perle «cuore» di plastica. Montato su cavetto. Polso: circa 18 cm.
+P87|Bracciale Bigiotteria con Ciondoli
+P88|Bracciale in argento tibetano. Polso: circa 18 cm.
+P89|Bracciale di perle di resina, plastica, legno e argento tibetano. Montato su doppio filo elastico.
+P90|Bracciale di perle di plastica. Montato su filo elastico.
+P91|Bracciale di perle di plastica. Chiusura in argento tibetano. Montato su cavetto. Polso: 18 cm.
+P92|Bracciale di perle di vetro e resina. Montato su cavetto resistente. Polso: circa 19 cm
+P93|Bracciale di grosse perle sintetiche blu e piccole perle madreperlate di un blu più chiaro. Montato su filo elastico.
+P94|Bracciale con ciondoli, perle di vetro, resina e metallo e una grande perla di ceramica. I due anelli blu sono di plastica e le perle blu irregolari sono di corallo. Ciondoli in argento tibetano. Montato su cavetto molto resistente. Polso: circa 18 cm
+P95|Collana multicolore di perle di legno di varie forme. Lunghezza regolabile
+P96|Collana di perle di legno di varie forme e colori. Lunghezza regolabile
+P97|Collana di perle di legno di varie forme. Sfumature di rosa e bianco. Lunghezza regolabile
+P98|Collana di perle di legno di varie forme. Girocollo: circa 45 cm
+P99|Bracciale con perle in acrilico nero opaco da 14 mm e blu trasparente da 12 mm. Montato su doppio filo elastico.
+P100|Collana Bambola giapponese
+P101|Collana di perle di legno con ciondolo a bambola, anch'esso in legno. Dipinta e verniciata con cura. Montata su filo elastico
+P102|Collana bambola giapponese
+P103|collana bambola giapponese
+P104|Bracciale bigiotteria. Questo bracciale per bambini è composto da perle di plastica di tutti i colori e forme. Non adatto ai bambini sotto i 3 anni. Montato su filo scoubidou.
+P105|Bracciale bigiotteria. Questo bracciale per bambini è composto da perle di plastica di tutte le forme. Non adatto ai bambini sotto i 3 anni. Montato su filo elastico.
+P106|Set di 3 bracciali
+P107|Set di 3 bracciali in plastica rigida. Quello rosa ha ciondoli che possono staccarsi dal bracciale. Non adatto ai bambini sotto i 3 anni.
+P108|Set di 3 bracciali in plastica rigida. Quello rosso ha ciondoli che possono staccarsi dal bracciale. Non adatto ai bambini sotto i 3 anni.
+P109|Set di 3 bracciali in plastica rigida. Quello rosso ha ciondoli che possono staccarsi dal bracciale. Non adatto ai bambini sotto i 3 anni.
+P110|Set di 3 bracciali in plastica rigida. Non adatto ai bambini sotto i 3 anni.
+P111|Set di 3 bracciali in plastica rigida. Quello viola ha ciondoli che possono staccarsi dal bracciale. Non adatto ai bambini sotto i 3 anni.
+P112|Set di 4 bracciali
+P113|Set di 4 bracciali in plastica rigida. Non adatto ai bambini sotto i 3 anni.
+P114|Set di 3 bracciali in plastica rigida. Quello giallo ha ciondoli che possono staccarsi dal bracciale. Non adatto ai bambini sotto i 3 anni.
+P115|Set di 3 bracciali in plastica rigida. Quello blu tinta unita ha ciondoli che possono staccarsi dal bracciale. Non adatto ai bambini sotto i 3 anni.
+P116|Spilla smiley
+P117|Spilla tonda in metallo gialla con smiley che fa l'occhiolino, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+P118|Spilla tonda in metallo rosa con smiley e stella rosa, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+P119|Spilla tonda in metallo arancione con smiley e stella rosa, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+P120|Spilla tonda in metallo arancione e gialla con smiley, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+P121|Spilla tonda in metallo gialla con smiley «I love you», finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+P122|Spilla
+P123|Spilla tonda in metallo blu con luna gialla, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+P124|Spilla tonda in metallo gialla con smiley, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+P125|Spilla tonda in metallo verde con smiley e stella gialla, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.

@@ -1,0 +1,313 @@
+U0|Paiement annulé · Bijoux de Bois
+U1|Bijoux de Bois
+U2|Boutique
+U3|Panier
+U4|Paiement annulé
+U5|Aucun montant n'a été débité. Votre panier a été conservé, vous pouvez reprendre votre commande quand vous le souhaitez.
+U6|Retour au panier
+U7|Retour à la boutique
+U8|© 2026 Bijoux de Bois. Tous droits réservés. ·
+U9|Conditions de vente
+U10|Mentions légales
+U11|Contact
+U12|Rendez-vous téléphonique
+U13|Paiement sécurisé par
+U14|Stripe
+U15|Panier · Bijoux de Bois
+U16|Votre panier
+U17|Conditions générales de vente · Bijoux de Bois
+U18|Conditions générales de vente
+U19|Chargement…
+U20|Contact · Bijoux de Bois
+U21|Nous contacter
+U22|Une question sur un bijou, une commande ou une livraison ? Écrivez-nous, nous vous répondons par e-mail dès que possible. Vous préférez parler ?
+U23|Prenez un rendez-vous téléphonique
+U24|Votre nom
+U25|Votre adresse e-mail
+U26|Votre message
+U27|Ne pas remplir
+U28|Envoyer
+U29|Merci, votre message est bien envoyé. Nous vous répondons rapidement.
+U30|Bijoux de Bois · Bijoux en bois faits main
+U31|Bijoux en bois faits main : bracelets, colliers, boucles d'oreilles et bagues taillés dans des bois nobles. Paiement sécurisé par carte.
+U32|Filtrer par catégorie
+U33|Des bijoux en bois,
+U34|façonnés à la main.
+U35|Bracelets, colliers, boucles d'oreilles et bagues taillés dans des bois nobles : chaque pièce est unique. Livraison en France et en Europe, paiement sécurisé par carte bancaire.
+U36|Mentions légales · Bijoux de Bois
+U37|Dernière mise à jour : 17 décembre 2026
+U38|Éditeur du site
+U39|Le site bijoux-de-bois.com est édité par Stéphane Petitcuenot, entrepreneur individuel (nom commercial : Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, France.
+U40|Contact :
+U41|formulaire de contact
+U42|Directeur de la publication : Stéphane Petitcuenot.
+U43|Hébergement
+U44|Le site est hébergé par OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.
+U45|Paiement
+U46|Les paiements sont traités par Stripe (Stripe Payments Europe Ltd, Irlande) et, selon votre choix, par PayPal. Aucune donnée bancaire n'est enregistrée sur ce site.
+U47|Propriété intellectuelle
+U48|Les photographies, textes et logos présents sur le site sont la propriété de l'éditeur, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.
+U49|Données personnelles et cookies
+U50|Les informations saisies lors d'une commande (nom, adresse, e-mail) servent uniquement à traiter et livrer la commande. Elles ne sont pas revendues. Vous pouvez demander leur accès, leur rectification ou leur suppression en écrivant à l'adresse de contact ci-dessus. Vous pouvez aussi introduire une réclamation auprès de la CNIL (cnil.fr).
+U51|Le site n'utilise ni cookie publicitaire ni outil de mesure d'audience. Le contenu de votre panier est conservé dans votre navigateur uniquement pour le bon fonctionnement de la boutique.
+U52|Les conditions de vente sont consultables sur la page
+U53|Produit · Bijoux de Bois
+U54|Rendez-vous · Bijoux de Bois
+U55|Prendre rendez-vous
+U56|Chargement des créneaux…
+U57|Aucun créneau disponible pour le moment. Écrivez-nous via le
+U58|1. Choisissez un jour
+U59|2. Choisissez une heure
+U60|Sélectionnez d'abord un jour.
+U61|3. Vos coordonnées
+U62|Téléphone (facultatif)
+U63|Numéro de commande ou précision (facultatif)
+U64|Confirmer le rendez-vous
+U65|Merci pour votre commande · Bijoux de Bois
+U66|Merci pour votre commande !
+U67|Votre paiement a bien été reçu. Vous recevrez un e-mail de confirmation avec le détail de votre commande.
+U68|Continuer mes achats
+J0|Impossible de charger le catalogue.
+J1|Ajouté au panier
+J2|Voir le panier
+J3|Quantité maximale déjà dans le panier
+J4|Épuisé
+J5|Ajouter
+J6|Total
+J7|Tous
+J8|Tous les prix
+J9|Moins de 5 €
+J10|De 5 à 10 €
+J11|De 10 à 20 €
+J12|20 € et plus
+J13|Filtrer par prix
+J14|Aucun produit pour ce choix.
+J15|Ce produit est introuvable.
+J16|Photo {x}
+J17|Fil d'Ariane
+J18|En stock
+J19|Quantité
+J20|Diminuer
+J21|Augmenter
+J22|Ajouter au panier
+J23|Fermer
+J24|Votre panier a été ajusté au stock disponible.
+J25|Votre panier est vide.
+J26|Découvrir la boutique
+J27|{x} l'unité
+J28|Retirer
+J29|Récapitulatif
+J30|Articles
+J31|Mode de livraison
+J32|Point relais Mondial Relay ({x})
+J33|Livraison à domicile ({x})
+J34|Remise en main propre à {x} (gratuite)
+J35|Livraison
+J36|Gratuite
+J37|Payer {x}
+J38|Paiement sécurisé par carte bancaire ou PayPal, via Stripe.
+J39|Redirection vers le paiement…
+J40|Le paiement est indisponible pour le moment.
+J41|Livraison à domicile
+J42|Point relais Mondial Relay
+J43|Commande enregistrée
+J44|Votre paiement est en cours de confirmation par votre banque. Vous recevrez un e-mail dès qu’il sera validé.
+J45|Remise en main propre à Perpignan :
+J46|choisissez votre créneau de rendez-vous
+J47|Un reçu a été envoyé à
+J48|Dernière mise à jour : {x}
+J49|Impossible de charger les conditions de vente. Réessayez dans un instant.
+J50|Pour la remise en main propre de votre commande à Perpignan : choisissez un jour puis un créneau. Nous vous confirmons le lieu précis par e-mail.
+J51|Nous vous écrirons pour préciser le lieu.
+J52|Une question sur la boutique, un bijou, une commande ? Choisissez un créneau : nous vous appelons au numéro indiqué.
+J53|Numéro où vous rappeler
+J54|Votre question en quelques mots (facultatif)
+J55|Nous vous appellerons au numéro indiqué.
+J56|Remise en main propre : choisissez votre créneau
+J57|Impossible de charger les créneaux. Réessayez dans un instant.
+J58|Choisir un créneau (Calendly)
+J59|La réservation se fait sur Calendly : vous choisissez un créneau et vous recevez une confirmation par e-mail.
+J60|{d} à {h}
+J61|Réservation impossible, réessayez.
+J62|Rendez-vous confirmé : {x}.
+J63|Envoi impossible, réessayez.
+J64|Trop de réservations. Réessayez plus tard.
+J65|Trop de messages envoyés. Réessayez plus tard.
+J66|Indiquez votre nom et votre message.
+J67|Adresse e-mail invalide.
+J68|Votre message est trop court.
+J69|Panier invalide.
+J70|« {x} » est épuisé.
+J71|« {x} » : quantité demandée supérieure au stock ({n}).
+J72|Impossible de créer la session de paiement. Réessayez dans un instant.
+J73|Ce créneau n'est plus disponible. Choisissez-en un autre.
+J74|Indiquez votre nom.
+J75|Indiquez le numéro de téléphone où vous rappeler.
+J76|La remise en main propre se réserve depuis la page de confirmation de votre commande.
+J77|Remise en main propre à {x} : nous vous contacterons pour fixer le rendez-vous.
+J78|Point relais souhaité (nom et code postal)
+J79|Traduction fournie à titre informatif : en cas de différence, la version française fait foi.
+J80|Langue
+K0|Bracelets
+K1|Colliers
+K2|Boucles d'oreilles
+K3|Enfants
+K4|Hommes
+K5|porte-clés
+K6|Bagues
+K7|Accessoires
+K8|Coffrets
+K9|Sautoirs
+K10|Divers
+H0|Bijoux fantaisie et autres à prix cassés
+H1|Bracelets, colliers, boucles d'oreilles, porte-clés, bagues, piercings, bijoux pour enfant, bijoux pour homme, accessoires de coiffure, accessoires de mode.
+C0|## 1. Vendeur
+C1|Le site bijoux-de-bois.com est exploité par Stéphane Petitcuenot, entrepreneur individuel (nom commercial : Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan. Contact : [formulaire de contact](/contact.html).
+C2|## 2. Produits
+C3|Les bijoux proposés sont ceux présentés sur le site, dans la limite des stocks disponibles. Ils sont en bois ou comportent du bois : chaque pièce est unique et les veines, teintes et nuances varient d'un exemplaire à l'autre. Les photographies sont données à titre indicatif. Si un produit devient indisponible après votre commande, nous vous en informons rapidement et vous remboursons.
+C4|## 3. Prix
+C5|Les prix sont indiqués en euros, toutes taxes comprises, hors frais de livraison. Les frais de livraison sont affichés avant le paiement. Le prix applicable est celui en vigueur au moment de la commande.
+C6|## 4. Commande
+C7|Vous ajoutez les produits au panier, choisissez le mode de livraison puis réglez sur la page de paiement. La commande est ferme dès la confirmation du paiement. Un e-mail de confirmation vous est ensuite envoyé par notre prestataire de paiement.
+C8|## 5. Paiement
+C9|Le paiement s'effectue en ligne, par carte bancaire ou par PayPal, sur la page sécurisée de notre prestataire Stripe. Vos données de paiement ne transitent jamais par notre site et ne sont pas conservées par nous.
+C10|## 6. Livraison
+C11|Les commandes sont expédiées sous 2 à 3 jours ouvrés après le paiement. Trois modes sont proposés :
+C12|- point relais Mondial Relay : 4,90 € ;\n        - livraison à domicile : 5,90 € ;\n        - remise en main propre à Perpignan : gratuite, après prise de rendez-vous avec nous.
+C13|Le délai de transport dépend du transporteur et s'ajoute au délai d'expédition. En cas de colis abîmé, merci de le signaler au transporteur à la réception et de nous écrire avec des photographies dans les 2 jours ouvrés.
+C14|## 7. Droit de rétractation
+C15|Vous disposez de 14 jours à compter de la réception de votre commande pour vous rétracter, sans avoir à donner de motif. Pour cela, écrivez-nous via le [formulaire de contact](/contact.html) en indiquant votre numéro de commande, puis renvoyez les articles, non portés et dans leur état d'origine, dans les 14 jours suivant votre demande. Les frais de retour sont à la charge de l'acheteur.
+C16|Nous vous remboursons le prix des articles, ainsi que les frais de livraison standard, au plus tard 14 jours après réception du retour, par le moyen de paiement utilisé pour la commande. Un article manifestement porté, abîmé ou incomplet peut donner lieu à une réduction du remboursement.
+C17|Le droit de rétractation ne s'applique pas aux articles personnalisés ou réalisés à votre demande.
+C18|## 8. Garanties
+C19|Nous restons tenus de la garantie légale de conformité (articles L.217-3 et suivants du Code de la consommation) et de la garantie des vices cachés (articles 1641 et suivants du Code civil). Si un article reçu n'est pas conforme à votre commande ou est défectueux, contactez-nous : nous le remplaçons ou le remboursons.
+C20|## 9. Données personnelles
+C21|Les informations fournies lors de la commande (nom, adresse, e-mail) servent uniquement à traiter et livrer votre commande. Elles ne sont pas revendues. Vous pouvez demander leur consultation, rectification ou suppression en nous écrivant.
+C22|## 10. Litiges
+C23|Ces conditions sont soumises au droit français. En cas de difficulté, contactez-nous d'abord pour trouver une solution amiable. Vous pouvez aussi recourir gratuitement à un médiateur de la consommation ou à la plateforme européenne de règlement en ligne des litiges : [ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr).
+P0|Bracelet fantaisie tête de mort
+P1|Bracelet fantaisie tête de mort monté sur fil élastique. Perles en bois, tête de mort en plastique.
+P2|Bracelet en bois
+P3|Bracelet en bois rigide. A enfiler. Peint en vert clair
+P4|Bracelet fantaisie
+P5|Bracelet avec perles rondes en bois, peintes. Et perles rondelles en marron foncé. Montage sur fil élastique
+P6|Bracelet mixte
+P7|Bracelet tout en bois. Sur 4 rangs. Montage sur des fils élastiques. Aussi bien pour femme que pour homme
+P8|Bracelet manchette
+P9|Bracelet fantaisie fleurs
+P10|Bracelet fantaisie avec des perles en bois en forme de fleurs et des mini perles en bois multicolores. Montage sur fil élastique
+P11|Bracelet fleurs
+P12|Bracelets en perles de bois, dont une en plastique (la rose). montage sur fil élastique
+P13|Sautoir pastel
+P14|Long sautoir en perles en bois variées dont des perles en coco pour les plus petites. Sans fermoir
+P15|Sautoir tout en rose
+P16|Long sautoir tout en bois. Avec des roses différents et bois naturel pour les autres. Sans fermoir
+P17|Sautoir rouge et noir
+P18|Collier sautoir en perles de bois de formes et couleurs différentes. Grosses perles. Sans fermoir
+P19|Collier bois nature
+P20|Collier en bois de couleurs naturelles. Montée sur un fil élastique, sans fermoir.
+P21|Collier façon ethnique
+P22|Collier sautoir en perles de bois. Sans fermoir
+P23|Bracelet Fantaisie
+P24|Bracelet fantaisie. Bracelet en perles diverses. Perles de rocaille, perles en bois, perles synthétiques et perles en verre. Taille de poignet réglable
+P25|Bracelet fantaisie vert
+P26|Bracelet Fantaisie En Bois
+P27|Bracelet en grosses perles de bois. Rose. Montage sur fil élastique
+P28|Bracelet en grosses perles de bois. violet. Montage sur fil élastique
+P29|Collier Fantaisie En Bois
+P30|Collier fantaisie. Collier en perles de bois et acrylique. Rouge. Taille de tour de cou réglable.
+P31|Collier fantaisie. Collier en perles de bois bordeaux violacé et perles synthétiques brunes transparentes. Taille de tour de cou réglable.
+P32|Collier Fantaisie
+P33|Collier fantaisie. Collier rose et orange en perles de bois de diverses formes. Tour de cou réglable
+P34|Collier fantaisie. Collier en perles de bois. Tour de cou : +/- 45cm
+P35|Porte-clés Poupée Diable Grigri
+P36|Porte-clés poupée diable, grigri, en tissu. Fabriquée en Thaïlande. Dimensions : +/- 13cm x 8cm
+P37|Collier Fantaisie Girly
+P38|Collier fantaisie. Ce collier pour enfant est composé de perles en plastique de toutes les couleurs et de toutes les formes. Ne convient pas aux enfants de moins de 3ans. Montage sur fil de scoubidou.
+P39|Collier Léa
+P40|Collier fantaisie. Collier Léa. Ce collier pour enfant est composé de perles en plastique de toutes les couleurs et de toutes les formes. Ne convient pas aux enfants de moins de 3ans. Montage sur fil de scoubidou.
+P41|Collier fantaisie. Ce collier pour enfant est composé de perles en plastique bleues. Ne convient pas aux enfants de moins de 3 ans. Montage sur fil élastique.
+P42|Collier fantaisie pour enfant
+P43|Collier fantaisie. Ce collier pour enfant est composé de perles en plastique. Ne convient pas aux enfants de moins de 3 ans. Montage sur fil élastique.
+P44|Collier fantaisie. Ce collier pour enfant est composé de perles en plastique de toutes les couleurs et de toutes les formes. Ne convient pas aux enfants de moins de 3ans. Montage sur fil descoubidou.
+P45|Collier fantaisie. Ce collier pour enfant est composé de perles en plastique de toutes les couleurs et de toutes les formes. Ne convient pas aux enfants de moins de 3ans. Montage sur fil en plastique extensible.
+P46|Boucles d'oreilles fantaisie
+P47|Bijou fantaisie. Boucles d'oreilles en argent tibétain composées de petites breloques en nacre. Inscription *just for you* sur la breloque étoile. Longueur totale : +/- 5cm
+P48|Bijou fantaisie. Boucles d'oreilles fantaisie en métal. Boucles d'oreilles en forme de coeur en métal travaillé et en relief, effet bronze vieilli. Larges et longues de 6 cm.
+P49|Bijou fantaisie. Boucles d'oreilles fantaisie en métal. Boucles d'oreilles en forme de coeur en métal travaillé et en relief, effet cuivre vieilli. Larges et longues de 6 cm.
+P50|Bijou fantaisie. Boucles d'oreilles en nacre orange. Longueur : +/- 4 cm
+P51|Bijou fantaisie. Boucles d'oreilles en nacre rose Longueur : +/- 4 cm
+P52|Bijou fantaisie. Boucles d'oreilles en nacre vert Longueur : +/- 4 cm
+P53|Bijou fantaisie. Boucles d'oreilles en nacre brun ocre en forme de fleur. Longueur : +/- 4 cm
+P54|Bijou fantaisie. Boucles d'oreilles en nacre vert. Longueur : +/- 4 cm
+P55|Bijou fantaisie. Boucles d'oreilles en perles semi-précieuses. Longueur : +/- 3 cm
+P56|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Revêtement fantaisie plastifié. Dimensions : 5cm x 5cm. Bleu et argenté
+P57|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Dimensions : 5cm x 5cm. Couleur : chocolat à paillettes
+P58|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Revêtement fantaisie plastifié. Dimensions : 5cm x 5cm. Couleurs : brun foncé et argenté
+P59|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Revêtement fantaisie en tissu. Dimensions : 5cm x 5cm.
+P60|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Revêtement fantaisie plastifié. Dimensions : 5cm x 5cm.
+P61|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Revêtement fantaisie plastifié. Dimensions : 5cm x 5cm. Couleurs : jaune à paillettes
+P62|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Revêtement plastique. Dimensions : 5cm x 5cm.
+P63|Bijou fantaisie. Boucles d'oreilles, créoles. Pour oreilles percées. Revêtement tissu, fausse fourrure. Dimensions : 5cm x 5cm.
+P64|Bijou fantaisie. Boucles d'oreilles créoles pour oreilles percées. Les breloques &quot;noeud&quot; est retirable. Longueur : +/- 4,50 cm. Diamètre : 3 cm.
+P65|Bijou fantaisie. Boucles d'oreilles créoles pour oreilles percées. En métal argenté recouvertes de tissu. Diamètre : +/- 5 cm.
+P66|Bijou fantaisie. Boucles d'oreilles en argent tibétain, clou en forme de rose. Orné par deux belles fleur en nacre naturel et par deux petits sequins en nacre mauve. Deux petites breloques fleurs en argent tibétain viennent agrémenter le tout. Longueur totale : +/- 4cm
+P67|Boucles d'oreilles Scorpion
+P68|Puce d'oreille Puces d'oreille (8mm) En acier inoxydable. Logo scorpion. Unisexe.
+P69|Boucles d'oreilles
+P70|Bijou fantaisie. Boucles d'oreilles composé de perles de métal, de perles en cristal de bohème et de perles en verre. Les clous en forme de roses sont en argent tibétain.
+P71|Bracelet fantaisie. Bracelet composé avec des perles de 14mm en acrylique blanche opaque et de perles de 12mm rose transparent. Montage sur double fils élastique.
+P72|Bracelet fantaisie. Bracelet composé avec des perles de 14mm en acrylique blanche opaque et de perles de 12mm violet transparent. Montage sur double fils élastique.
+P73|Bracelet fantaisie. Bracelet composé avec des perles de 14mm en acrylique noire opaque et de perles de 12mm transparentes. Montage sur double fils élastique.
+P74|Bracelet fantaisie. Bracelet composé avec des perles en acrylique transparentes et de diverses couleurs. Montage sur double fils élastique.
+P75|Bracelet fantaisie. Bracelet grigri de perles oeil en verre et de perles synthétiques nacrées. Montage sur double fil élastique.
+P76|Bracelet Fantaisie nacre
+P77|Bracelet fantaisie. Bracelet en pampilles de nacre et perles de rocaille. Taille de poignet réglable
+P78|Bracelet fantaisie. Bracelet en strass et chaines dorées. Taille de poignet réglable
+P79|Bracelet Fantaisie Semi-Précieux
+P80|Bracelet fantaisie. Bracelet en perles de chips semi-précieuses et en perles acrylique jaunes dégradées vers le blanc.
+P81|Bracelet Fantaisie Grigri Semi-Précieux
+P82|Bracelet fantaisie. Bracelet grigri en perles de chips semi-précieuses et en perles de résine oeil. Montage sur fil élastique.
+P83|Bracelet fantaisie. Bracelet composé de perles en verre et de perles en acryliquee. Chaque bracelet est unique étant donné que les perles ont été peintes individuellement. D'autres perles sont décorées de fleurs colorées sur fond blanc. Ce bracelet est orné par un noeud en ruban de satin jaune. Montage sur un double fil élastique. Vendu à l'unité
+P84|Vendu à l'unité
+P85|Bracelet fantaisie. Bracelet composé de perles en verre oeil de chat, couleur café, et de perles en acrylique. Chaque bracelet est unique étant donné que les perles ont été peintes individuellement. Ce bracelet est orné par trois noeuds en ruban de satin jaune. Montage sur un double fil élastique. Vendu à l'unité
+P86|Bracelet fantaisie. Bracelet composé de perles en nacre bleu foncé et de perles &quot;coeurs&quot; en plastique. Montage sur fil câblé. Tour de poignet : +/- 18 cm.
+P87|Bracelet Fantaisie A Breloques
+P88|Bracelet fantaisie. Bracelet composé en argent tibétain. Tour de poignet : +/- 18 cm.
+P89|Bracelet fantaisie. Bracelet composé de perles en résine, plastique, bois, argent tibétain. Montage sur double fil élastique.
+P90|Bracelet fantaisie. Bracelet composé de perles en plastique. Montage sur fil élastique.
+P91|Bracelet fantaisie. Bracelet composé de perles en plastique. Fermoir en argent tibétain. Montage sur fil câblé. Tour de poignet : 18 cm.
+P92|Bracelet fantaisie. Ce bracelet est composé de perles en verre et de perles en résine. Montage sur fil câblé résistant. Tour de poignet : +/- 19 cm
+P93|Bracelet fantaisie. Bracelet composé de grosses perles synthétiques bleues de petites perles nacrées d'un bleu plus clair. Montage sur fil élastique.
+P94|Bracelet fantaisie. Ce bracelet à breloques est composé de perles en verre, de perles en résine, de perles en métal et d'une grosse perle en céramique. Ses deux anneaux bleus sont en plastique et les perles irrégulières bleues sont en corail. Breloques en argent tibétain. Montage sur fil câblé très résistant. Tour de poignet : +/- 18 cm
+P95|Collier fantaisie. Collier multicolore en perles de bois de diverses formes. Tour de cou réglable
+P96|Collier fantaisie. Collier en perles de bois de diverses formes et couleurs. Tour de cou réglable
+P97|Collier fantaisie. Collier en perles de bois de diverses formes. Nuances de rose et de blanc. Tour de cou réglable
+P98|Collier fantaisie. Collier en perles de bois de formes diverses. Tour de cou : +/- 45cm
+P99|Bracelet fantaisie. Bracelet composé avec des perles de 14mm en acrylique noires opaque et de perles de 12mm bleu transparent. Montage sur double fils élastique.
+P100|Collier Poupée japonaise
+P101|Collier en perles de bois et pendentif poupée en bois également. Peint et verni délicatement. Montage sur fil élastique
+P102|Collier poupée japonaise
+P103|collier poupée japonaise
+P104|Bracelet fantaisie. Ce bracelet pour enfant est composé de perles en plastique de toutes les couleurs et de toutes les formes. Ne convient pas aux enfants de moins de 3ans. Montage sur fil de scoubidou.
+P105|Bracelet fantaisie. Ce bracelet pour enfant est composé de perles en plastique de toutes les formes. Ne convient pas aux enfants de moins de 3ans. Montage sur fil élastique.
+P106|Lot de 3 bracelets
+P107|Lot de 3 bracelets en plastique rigide. Le rose contient des breloques amovibles pouvant se détacher du bracelet. Ne convient pas aux enfants de moins de 3 ans.
+P108|Lot de 3 bracelets en plastique rigide. Le rouge contient des breloques amovibles pouvant se détacher du bracelet. Ne convient pas aux enfants de moins de 3 ans.
+P109|Lot de 3 bracelets en plastique rigide. Le rougee contient des breloques amovibles pouvant se détacher du bracelet. Ne convient pas aux enfants de moins de 3 ans.
+P110|Lot de 3 bracelets en plastique rigide. Ne convient pas aux enfants de moins de 3 ans.
+P111|Lot de 3 bracelets en plastique rigide. Le violet contient des breloques amovibles pouvant se détacher du bracelet. Ne convient pas aux enfants de moins de 3 ans.
+P112|Lot de 4 bracelets
+P113|Lot de 4 bracelets en plastique rigide. Ne convient pas aux enfants de moins de 3 ans.
+P114|Lot de 3 bracelets en plastique rigide. Le jaune contient des breloques amovibles pouvant se détacher du bracelet. Ne convient pas aux enfants de moins de 3 ans.
+P115|Lot de 3 bracelets en plastique rigide. Le bleu uni contient des breloques amovibles pouvant se détacher du bracelet. Ne convient pas aux enfants de moins de 3 ans.
+P116|Badge smiley
+P117|Badge en métal rond jaune smiley clin d'œil, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+P118|Badge en métal rond rose et étoile rose smiley, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+P119|Badge en métal rond orange et étoile rose smiley, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+P120|Badge en métal rond orange et jaune smiley, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+P121|Badge en métal rond jaune smiley "I love you", finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+P122|Badge
+P123|Badge en métal rond bleu et lune jaune, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+P124|Badge en métal rond jaune smiley, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+P125|Badge en métal rond vert et étoile jaune smiley, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.

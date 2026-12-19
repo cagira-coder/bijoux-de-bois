@@ -1,0 +1,313 @@
+U0|Zahlung abgebrochen · Bijoux de Bois
+U1|Bijoux de Bois
+U2|Shop
+U3|Warenkorb
+U4|Zahlung abgebrochen
+U5|Es wurde nichts abgebucht. Ihr Warenkorb wurde gespeichert, Sie können Ihre Bestellung jederzeit fortsetzen.
+U6|Zurück zum Warenkorb
+U7|Zurück zum Shop
+U8|© 2026 Bijoux de Bois. Alle Rechte vorbehalten. ·
+U9|Verkaufsbedingungen
+U10|Impressum
+U11|Kontakt
+U12|Telefontermin
+U13|Sichere Zahlung über
+U14|Stripe
+U15|Warenkorb · Bijoux de Bois
+U16|Ihr Warenkorb
+U17|Allgemeine Verkaufsbedingungen · Bijoux de Bois
+U18|Allgemeine Verkaufsbedingungen
+U19|Wird geladen…
+U20|Kontakt · Bijoux de Bois
+U21|Kontaktieren Sie uns
+U22|Eine Frage zu einem Schmuckstück, einer Bestellung oder einer Lieferung? Schreiben Sie uns, wir antworten so bald wie möglich per E-Mail. Möchten Sie lieber sprechen?
+U23|Vereinbaren Sie einen Telefontermin
+U24|Ihr Name
+U25|Ihre E-Mail-Adresse
+U26|Ihre Nachricht
+U27|Nicht ausfüllen
+U28|Senden
+U29|Vielen Dank, Ihre Nachricht wurde gesendet. Wir antworten Ihnen in Kürze.
+U30|Bijoux de Bois · Handgefertigter Holzschmuck
+U31|Handgefertigter Holzschmuck: Armbänder, Halsketten, Ohrringe und Ringe aus Edelhölzern. Sichere Kartenzahlung.
+U32|Nach Kategorie filtern
+U33|Schmuck aus Holz,
+U34|von Hand gefertigt.
+U35|Armbänder, Halsketten, Ohrringe und Ringe aus Edelhölzern: Jedes Stück ist ein Unikat. Lieferung nach Frankreich und Europa, sichere Kartenzahlung.
+U36|Impressum · Bijoux de Bois
+U37|Letzte Aktualisierung: 17. Dezember 2026
+U38|Herausgeber der Website
+U39|Die Website bijoux-de-bois.com wird herausgegeben von Stéphane Petitcuenot, Einzelunternehmer (Geschäftsname: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, Frankreich.
+U40|Kontakt:
+U41|Kontaktformular
+U42|Verantwortlich für den Inhalt: Stéphane Petitcuenot.
+U43|Hosting
+U44|Die Website wird gehostet von OVH SAS, 2 rue Kellermann, 59100 Roubaix, Frankreich.
+U45|Zahlung
+U46|Die Zahlungen werden von Stripe (Stripe Payments Europe Ltd, Irland) und auf Wunsch von PayPal abgewickelt. Auf dieser Website werden keine Bankdaten gespeichert.
+U47|Geistiges Eigentum
+U48|Die Fotos, Texte und Logos auf dieser Website sind, sofern nicht anders angegeben, Eigentum des Herausgebers. Jede Vervielfältigung ohne schriftliche Genehmigung ist untersagt.
+U49|Personenbezogene Daten und Cookies
+U50|Die bei einer Bestellung eingegebenen Daten (Name, Adresse, E-Mail) dienen ausschließlich der Bearbeitung und Lieferung der Bestellung. Sie werden nicht weiterverkauft. Sie können Auskunft, Berichtigung oder Löschung verlangen, indem Sie an die oben genannte Kontaktadresse schreiben. Sie können auch Beschwerde bei der CNIL (cnil.fr) einlegen.
+U51|Die Website verwendet weder Werbe-Cookies noch Werkzeuge zur Reichweitenmessung. Der Inhalt Ihres Warenkorbs wird nur in Ihrem Browser gespeichert, damit der Shop funktioniert.
+U52|Die Verkaufsbedingungen finden Sie auf der Seite
+U53|Produkt · Bijoux de Bois
+U54|Termin · Bijoux de Bois
+U55|Termin vereinbaren
+U56|Zeitfenster werden geladen…
+U57|Derzeit sind keine Zeitfenster verfügbar. Schreiben Sie uns über das
+U58|1. Wählen Sie einen Tag
+U59|2. Wählen Sie eine Uhrzeit
+U60|Wählen Sie zuerst einen Tag.
+U61|3. Ihre Angaben
+U62|Telefon (freiwillig)
+U63|Bestellnummer oder Hinweis (freiwillig)
+U64|Termin bestätigen
+U65|Danke für Ihre Bestellung · Bijoux de Bois
+U66|Vielen Dank für Ihre Bestellung!
+U67|Ihre Zahlung ist eingegangen. Sie erhalten eine Bestätigungs-E-Mail mit den Einzelheiten Ihrer Bestellung.
+U68|Weiter einkaufen
+J0|Der Katalog konnte nicht geladen werden.
+J1|In den Warenkorb gelegt
+J2|Warenkorb ansehen
+J3|Höchstmenge bereits im Warenkorb
+J4|Ausverkauft
+J5|Hinzufügen
+J6|Gesamt
+J7|Alle
+J8|Alle Preise
+J9|Unter 5 €
+J10|5 bis 10 €
+J11|10 bis 20 €
+J12|20 € und mehr
+J13|Nach Preis filtern
+J14|Keine Produkte für diese Auswahl.
+J15|Dieses Produkt wurde nicht gefunden.
+J16|Foto {x}
+J17|Navigationspfad
+J18|Auf Lager
+J19|Menge
+J20|Weniger
+J21|Mehr
+J22|In den Warenkorb
+J23|Schließen
+J24|Ihr Warenkorb wurde an den Lagerbestand angepasst.
+J25|Ihr Warenkorb ist leer.
+J26|Zum Shop
+J27|{x} pro Stück
+J28|Entfernen
+J29|Übersicht
+J30|Artikel
+J31|Versandart
+J32|Mondial-Relay-Abholpunkt ({x})
+J33|Lieferung nach Hause ({x})
+J34|Persönliche Abholung in {x} (kostenlos)
+J35|Versand
+J36|Kostenlos
+J37|{x} bezahlen
+J38|Sichere Zahlung per Karte oder PayPal über Stripe.
+J39|Weiterleitung zur Zahlung…
+J40|Die Zahlung ist derzeit nicht verfügbar.
+J41|Lieferung nach Hause
+J42|Mondial-Relay-Abholpunkt
+J43|Bestellung erfasst
+J44|Ihre Bank bestätigt die Zahlung noch. Sie erhalten eine E-Mail, sobald sie freigegeben ist.
+J45|Persönliche Abholung in Perpignan:
+J46|wählen Sie Ihren Termin
+J47|Ein Beleg wurde gesendet an
+J48|Letzte Aktualisierung: {x}
+J49|Die Verkaufsbedingungen konnten nicht geladen werden. Bitte versuchen Sie es gleich noch einmal.
+J50|Zur persönlichen Abholung Ihrer Bestellung in Perpignan: Wählen Sie einen Tag und eine Uhrzeit. Den genauen Ort bestätigen wir per E-Mail.
+J51|Wir schreiben Ihnen, um den Ort mitzuteilen.
+J52|Eine Frage zum Shop, zu einem Schmuckstück oder einer Bestellung? Wählen Sie eine Uhrzeit: Wir rufen Sie unter der angegebenen Nummer an.
+J53|Rückrufnummer
+J54|Ihre Frage in wenigen Worten (freiwillig)
+J55|Wir rufen Sie unter der angegebenen Nummer an.
+J56|Persönliche Abholung: Wählen Sie Ihren Termin
+J57|Die Zeitfenster konnten nicht geladen werden. Bitte versuchen Sie es gleich noch einmal.
+J58|Uhrzeit wählen (Calendly)
+J59|Die Buchung erfolgt über Calendly: Wählen Sie eine Uhrzeit, Sie erhalten eine Bestätigung per E-Mail.
+J60|{d} um {h}
+J61|Buchung nicht möglich, bitte erneut versuchen.
+J62|Termin bestätigt: {x}.
+J63|Senden nicht möglich, bitte erneut versuchen.
+J64|Zu viele Buchungen. Bitte später erneut versuchen.
+J65|Zu viele Nachrichten gesendet. Bitte später erneut versuchen.
+J66|Bitte geben Sie Ihren Namen und Ihre Nachricht an.
+J67|Ungültige E-Mail-Adresse.
+J68|Ihre Nachricht ist zu kurz.
+J69|Ungültiger Warenkorb.
+J70|„{x}“ ist ausverkauft.
+J71|„{x}“: Die gewünschte Menge übersteigt den Lagerbestand ({n}).
+J72|Die Zahlung konnte nicht gestartet werden. Bitte versuchen Sie es gleich noch einmal.
+J73|Diese Uhrzeit ist nicht mehr frei. Bitte wählen Sie eine andere.
+J74|Bitte geben Sie Ihren Namen an.
+J75|Bitte geben Sie Ihre Rückrufnummer an.
+J76|Die persönliche Abholung wird über die Bestätigungsseite Ihrer Bestellung gebucht.
+J77|Persönliche Abholung in {x}: Wir melden uns, um den Termin zu vereinbaren.
+J78|Gewünschter Abholpunkt (Name und Postleitzahl)
+J79|Übersetzung nur zur Information: Bei Abweichungen gilt die französische Fassung.
+J80|Sprache
+K0|Armbänder
+K1|Halsketten
+K2|Ohrringe
+K3|Kinder
+K4|Herren
+K5|Schlüsselanhänger
+K6|Ringe
+K7|Accessoires
+K8|Geschenksets
+K9|Lange Ketten
+K10|Verschiedenes
+H0|Modeschmuck und mehr zu Tiefstpreisen
+H1|Armbänder, Halsketten, Ohrringe, Schlüsselanhänger, Ringe, Piercings, Kinderschmuck, Herrenschmuck, Haarschmuck, Modeaccessoires.
+C0|## 1. Verkäufer
+C1|Die Website bijoux-de-bois.com wird betrieben von Stéphane Petitcuenot, Einzelunternehmer (Geschäftsname: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan. Kontakt: [Kontaktformular](/contact.html).
+C2|## 2. Produkte
+C3|Angeboten wird der auf der Website gezeigte Schmuck, solange der Vorrat reicht. Er ist aus Holz oder enthält Holz: Jedes Stück ist ein Unikat, Maserung und Farbtöne sind von Stück zu Stück verschieden. Die Fotos dienen nur zur Veranschaulichung. Ist ein Produkt nach Ihrer Bestellung nicht mehr verfügbar, informieren wir Sie umgehend und erstatten den Betrag.
+C4|## 3. Preise
+C5|Die Preise sind in Euro inklusive aller Steuern und ohne Versandkosten angegeben. Die Versandkosten werden vor der Zahlung angezeigt. Es gilt der Preis zum Zeitpunkt der Bestellung.
+C6|## 4. Bestellung
+C7|Legen Sie die Produkte in den Warenkorb, wählen Sie die Versandart und bezahlen Sie auf der Zahlungsseite. Die Bestellung ist mit der Zahlungsbestätigung verbindlich. Unser Zahlungsdienstleister sendet Ihnen anschließend eine Bestätigungs-E-Mail.
+C8|## 5. Zahlung
+C9|Die Zahlung erfolgt online per Karte oder PayPal auf der sicheren Seite unseres Dienstleisters Stripe. Ihre Zahlungsdaten laufen nie über unsere Website und werden von uns nicht gespeichert.
+C10|## 6. Lieferung
+C11|Die Bestellungen werden innerhalb von 2 bis 3 Werktagen nach Zahlung versendet. Drei Möglichkeiten stehen zur Wahl:
+C12|- Mondial-Relay-Abholpunkt: 4,90 €;\n- Lieferung nach Hause: 5,90 €;\n- persönliche Abholung in Perpignan: kostenlos, nach Terminvereinbarung mit uns.
+C13|Die Transportdauer hängt vom Versanddienst ab und kommt zur Versandvorbereitung hinzu. Bei beschädigtem Paket melden Sie dies bitte bei Erhalt dem Zusteller und schreiben Sie uns mit Fotos innerhalb von 2 Werktagen.
+C14|## 7. Widerrufsrecht
+C15|Sie können Ihre Bestellung innerhalb von 14 Tagen nach Erhalt ohne Angabe von Gründen widerrufen. Schreiben Sie uns dazu über das [Kontaktformular](/contact.html) mit Ihrer Bestellnummer und senden Sie die Artikel ungetragen und im Originalzustand innerhalb von 14 Tagen nach Ihrer Mitteilung zurück. Die Rücksendekosten trägt der Käufer.
+C16|Wir erstatten den Preis der Artikel und die Standardversandkosten spätestens 14 Tage nach Erhalt der Rücksendung über das bei der Bestellung verwendete Zahlungsmittel. Bei offensichtlich getragenen, beschädigten oder unvollständigen Artikeln kann die Erstattung gekürzt werden.
+C17|Das Widerrufsrecht gilt nicht für personalisierte oder auf Wunsch angefertigte Artikel.
+C18|## 8. Gewährleistung
+C19|Es gelten die gesetzliche Konformitätsgewährleistung (Artikel L.217-3 ff. des französischen Verbrauchergesetzbuchs) und die Haftung für verborgene Mängel (Artikel 1641 ff. des französischen Zivilgesetzbuchs). Entspricht ein Artikel nicht Ihrer Bestellung oder ist er mangelhaft, kontaktieren Sie uns: Wir ersetzen oder erstatten ihn.
+C20|## 9. Personenbezogene Daten
+C21|Die bei der Bestellung angegebenen Daten (Name, Adresse, E-Mail) dienen ausschließlich der Bearbeitung und Lieferung Ihrer Bestellung. Sie werden nicht weiterverkauft. Sie können Auskunft, Berichtigung oder Löschung verlangen, indem Sie uns schreiben.
+C22|## 10. Streitigkeiten
+C23|Diese Bedingungen unterliegen französischem Recht. Bei Problemen kontaktieren Sie uns bitte zuerst, um eine gütliche Lösung zu finden. Sie können sich auch kostenlos an eine Verbraucherschlichtungsstelle oder an die europäische Plattform zur Online-Streitbeilegung wenden: [ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr).
+P0|Modearmband mit Totenkopf
+P1|Modearmband mit Totenkopf auf elastischem Faden. Holzperlen, Totenkopf aus Kunststoff.
+P2|Holzarmband
+P3|Starrer Holzarmreif. Zum Überstreifen. Hellgrün bemalt
+P4|Modearmband
+P5|Armband mit runden bemalten Holzperlen und dunkelbraunen Scheibenperlen. Auf elastischem Faden
+P6|Unisex-Armband
+P7|Armband ganz aus Holz. 4-reihig. Auf elastischen Fäden. Für Damen und Herren
+P8|Breiter Armreif
+P9|Modearmband mit Blumen
+P10|Modearmband mit blumenförmigen Holzperlen und bunten Mini-Holzperlen. Auf elastischem Faden
+P11|Blumenarmband
+P12|Armbänder aus Holzperlen, eine davon aus Kunststoff (die Rose). Auf elastischem Faden
+P13|Lange Kette in Pastelltönen
+P14|Lange Kette aus verschiedenen Holzperlen, die kleinsten aus Kokos. Ohne Verschluss
+P15|Lange Kette ganz in Rosa
+P16|Lange Kette ganz aus Holz. Verschiedene Rosatöne und Naturholz. Ohne Verschluss
+P17|Lange Kette in Rot und Schwarz
+P18|Lange Kette aus Holzperlen in verschiedenen Formen und Farben. Große Perlen. Ohne Verschluss
+P19|Halskette aus Naturholz
+P20|Holzkette in Naturfarben. Auf elastischem Faden, ohne Verschluss.
+P21|Halskette im Ethno-Stil
+P22|Lange Kette aus Holzperlen. Ohne Verschluss
+P23|Modearmband
+P24|Modearmband aus verschiedenen Perlen: Rocailles, Holz-, Kunststoff- und Glasperlen. Verstellbare Handgelenkgröße
+P25|Grünes Modearmband
+P26|Modearmband aus Holz
+P27|Armband aus großen Holzperlen. Rosa. Auf elastischem Faden
+P28|Armband aus großen Holzperlen. Violett. Auf elastischem Faden
+P29|Modekette aus Holz
+P30|Modekette aus Holz- und Acrylperlen. Rot. Verstellbare Länge.
+P31|Modekette aus violett-bordeauxroten Holzperlen und braunen transparenten Kunststoffperlen. Verstellbare Länge.
+P32|Modekette
+P33|Modekette in Rosa und Orange aus Holzperlen in verschiedenen Formen. Verstellbare Länge
+P34|Modekette aus Holzperlen. Halsumfang: ca. 45 cm
+P35|Schlüsselanhänger Teufelspuppe Glücksbringer
+P36|Schlüsselanhänger Teufelspuppe, Glücksbringer, aus Stoff. Hergestellt in Thailand. Maße: ca. 13 cm x 8 cm
+P37|Modekette für Mädchen
+P38|Modekette. Diese Kinderkette besteht aus Kunststoffperlen in allen Farben und Formen. Nicht geeignet für Kinder unter 3 Jahren. Auf Scoubidou-Band.
+P39|Kette Léa
+P40|Modekette Léa. Diese Kinderkette besteht aus Kunststoffperlen in allen Farben und Formen. Nicht geeignet für Kinder unter 3 Jahren. Auf Scoubidou-Band.
+P41|Modekette. Diese Kinderkette besteht aus blauen Kunststoffperlen. Nicht geeignet für Kinder unter 3 Jahren. Auf elastischem Faden.
+P42|Modekette für Kinder
+P43|Modekette. Diese Kinderkette besteht aus Kunststoffperlen. Nicht geeignet für Kinder unter 3 Jahren. Auf elastischem Faden.
+P44|Modekette. Diese Kinderkette besteht aus Kunststoffperlen in allen Farben und Formen. Nicht geeignet für Kinder unter 3 Jahren. Auf Scoubidou-Band.
+P45|Modekette. Diese Kinderkette besteht aus Kunststoffperlen in allen Farben und Formen. Nicht geeignet für Kinder unter 3 Jahren. Auf dehnbarem Kunststoffband.
+P46|Modeohrringe
+P47|Modeschmuck. Ohrringe aus tibetischem Silber mit kleinen Perlmuttanhängern. Aufschrift „just for you“ auf dem Sternanhänger. Gesamtlänge: ca. 5 cm
+P48|Modeschmuck. Herzförmige Metallohrringe mit Reliefarbeit, Antikbronze-Optik. Breit und 6 cm lang.
+P49|Modeschmuck. Herzförmige Metallohrringe mit Reliefarbeit, Antikkupfer-Optik. Breit und 6 cm lang.
+P50|Modeschmuck. Ohrringe aus orangefarbenem Perlmutt. Länge: ca. 4 cm
+P51|Modeschmuck. Ohrringe aus rosa Perlmutt. Länge: ca. 4 cm
+P52|Modeschmuck. Ohrringe aus grünem Perlmutt. Länge: ca. 4 cm
+P53|Modeschmuck. Blumenförmige Ohrringe aus ockerbraunem Perlmutt. Länge: ca. 4 cm
+P54|Modeschmuck. Ohrringe aus grünem Perlmutt. Länge: ca. 4 cm
+P55|Modeschmuck. Ohrringe aus Halbedelsteinperlen. Länge: ca. 3 cm
+P56|Modeschmuck. Creolen für gestochene Ohren. Kunststoffbeschichtet. Maße: 5 cm x 5 cm. Blau und Silber
+P57|Modeschmuck. Creolen für gestochene Ohren. Maße: 5 cm x 5 cm. Farbe: Schokobraun mit Glitzer
+P58|Modeschmuck. Creolen für gestochene Ohren. Kunststoffbeschichtet. Maße: 5 cm x 5 cm. Farben: Dunkelbraun und Silber
+P59|Modeschmuck. Creolen für gestochene Ohren. Stoffbezug. Maße: 5 cm x 5 cm.
+P60|Modeschmuck. Creolen für gestochene Ohren. Kunststoffbeschichtet. Maße: 5 cm x 5 cm.
+P61|Modeschmuck. Creolen für gestochene Ohren. Kunststoffbeschichtet. Maße: 5 cm x 5 cm. Farbe: Gelb mit Glitzer
+P62|Modeschmuck. Creolen für gestochene Ohren. Kunststoffbezug. Maße: 5 cm x 5 cm.
+P63|Modeschmuck. Creolen für gestochene Ohren. Stoffbezug, Kunstfell. Maße: 5 cm x 5 cm.
+P64|Modeschmuck. Creolen für gestochene Ohren. Die „Schleifen“-Anhänger sind abnehmbar. Länge: ca. 4,50 cm. Durchmesser: 3 cm.
+P65|Modeschmuck. Creolen für gestochene Ohren. Silberfarbenes Metall mit Stoffbezug. Durchmesser: ca. 5 cm.
+P66|Modeschmuck. Ohrringe aus tibetischem Silber mit rosenförmigem Stecker. Verziert mit zwei schönen Blüten aus Naturperlmutt, zwei kleinen malvenfarbenen Perlmuttpailletten und zwei kleinen Blütenanhängern aus tibetischem Silber. Gesamtlänge: ca. 4 cm
+P67|Ohrringe Skorpion
+P68|Ohrstecker (8 mm) aus Edelstahl. Skorpion-Logo. Unisex.
+P69|Ohrringe
+P70|Modeschmuck. Ohrringe aus Metallperlen, böhmischem Kristall und Glasperlen. Die rosenförmigen Stecker sind aus tibetischem Silber.
+P71|Modearmband aus 14-mm-Acrylperlen in deckendem Weiß und 12-mm-Perlen in transparentem Rosa. Auf doppeltem elastischem Faden.
+P72|Modearmband aus 14-mm-Acrylperlen in deckendem Weiß und 12-mm-Perlen in transparentem Violett. Auf doppeltem elastischem Faden.
+P73|Modearmband aus 14-mm-Acrylperlen in deckendem Schwarz und transparenten 12-mm-Perlen. Auf doppeltem elastischem Faden.
+P74|Modearmband aus transparenten Acrylperlen in verschiedenen Farben. Auf doppeltem elastischem Faden.
+P75|Glücksarmband aus Glas-Augenperlen und perlmuttschimmernden Kunstperlen. Auf doppeltem elastischem Faden.
+P76|Modearmband aus Perlmutt
+P77|Modearmband mit Perlmuttanhängern und Rocailles. Verstellbare Größe
+P78|Modearmband mit Strass und goldfarbenen Ketten. Verstellbare Größe
+P79|Modearmband mit Halbedelsteinen
+P80|Modearmband aus Halbedelstein-Splittern und Acrylperlen mit Farbverlauf von Gelb nach Weiß.
+P81|Glücksarmband mit Halbedelsteinen
+P82|Glücksarmband aus Halbedelstein-Splittern und Augenperlen aus Harz. Auf elastischem Faden.
+P83|Modearmband aus Glas- und Acrylperlen. Jedes Armband ist ein Unikat, da die Perlen einzeln bemalt wurden. Weitere Perlen sind mit bunten Blumen auf weißem Grund verziert. Mit einer Schleife aus gelbem Satinband. Auf doppeltem elastischem Faden. Einzelverkauf
+P84|Einzelverkauf
+P85|Modearmband aus kaffeefarbenen Katzenaugen-Glasperlen und Acrylperlen. Jedes Armband ist ein Unikat, da die Perlen einzeln bemalt wurden. Mit drei Schleifen aus gelbem Satinband. Auf doppeltem elastischem Faden. Einzelverkauf
+P86|Modearmband aus dunkelblauen Perlmuttperlen und Herzperlen aus Kunststoff. Auf Schmuckdraht. Handgelenkumfang: ca. 18 cm.
+P87|Modearmband mit Anhängern
+P88|Modearmband aus tibetischem Silber. Handgelenkumfang: ca. 18 cm.
+P89|Modearmband aus Harz-, Kunststoff-, Holz- und tibetischen Silberperlen. Auf doppeltem elastischem Faden.
+P90|Modearmband aus Kunststoffperlen. Auf elastischem Faden.
+P91|Modearmband aus Kunststoffperlen. Verschluss aus tibetischem Silber. Auf Schmuckdraht. Handgelenkumfang: 18 cm.
+P92|Modearmband aus Glas- und Harzperlen. Auf robustem Schmuckdraht. Handgelenkumfang: ca. 19 cm
+P93|Modearmband aus großen blauen Kunststoffperlen und kleinen Perlmuttperlen in helleren Blau. Auf elastischem Faden.
+P94|Bettelarmband mit Glas-, Harz- und Metallperlen und einer großen Keramikperle. Die beiden blauen Ringe sind aus Kunststoff, die unregelmäßigen blauen Perlen aus Koralle. Anhänger aus tibetischem Silber. Auf sehr robustem Schmuckdraht. Handgelenkumfang: ca. 18 cm
+P95|Bunte Modekette aus Holzperlen in verschiedenen Formen. Verstellbare Länge
+P96|Modekette aus Holzperlen in verschiedenen Formen und Farben. Verstellbare Länge
+P97|Modekette aus Holzperlen in verschiedenen Formen. Rosa- und Weißtöne. Verstellbare Länge
+P98|Modekette aus Holzperlen in verschiedenen Formen. Halsumfang: ca. 45 cm
+P99|Modearmband aus 14-mm-Acrylperlen in deckendem Schwarz und 12-mm-Perlen in transparentem Blau. Auf doppeltem elastischem Faden.
+P100|Halskette Japanische Puppe
+P101|Halskette aus Holzperlen mit Puppenanhänger, ebenfalls aus Holz. Fein bemalt und lackiert. Auf elastischem Faden
+P102|Halskette japanische Puppe
+P103|Halskette japanische Puppe
+P104|Modearmband. Dieses Kinderarmband besteht aus Kunststoffperlen in allen Farben und Formen. Nicht geeignet für Kinder unter 3 Jahren. Auf Scoubidou-Band.
+P105|Modearmband. Dieses Kinderarmband besteht aus Kunststoffperlen in allen Formen. Nicht geeignet für Kinder unter 3 Jahren. Auf elastischem Faden.
+P106|3er-Set Armbänder
+P107|3 starre Kunststoffarmreife. Am rosafarbenen hängen Anhänger, die sich lösen können. Nicht geeignet für Kinder unter 3 Jahren.
+P108|3 starre Kunststoffarmreife. Am roten hängen Anhänger, die sich lösen können. Nicht geeignet für Kinder unter 3 Jahren.
+P109|3 starre Kunststoffarmreife. Am roten hängen Anhänger, die sich lösen können. Nicht geeignet für Kinder unter 3 Jahren.
+P110|3 starre Kunststoffarmreife. Nicht geeignet für Kinder unter 3 Jahren.
+P111|3 starre Kunststoffarmreife. Am violetten hängen Anhänger, die sich lösen können. Nicht geeignet für Kinder unter 3 Jahren.
+P112|4er-Set Armbänder
+P113|4 starre Kunststoffarmreife. Nicht geeignet für Kinder unter 3 Jahren.
+P114|3 starre Kunststoffarmreife. Am gelben hängen Anhänger, die sich lösen können. Nicht geeignet für Kinder unter 3 Jahren.
+P115|3 starre Kunststoffarmreife. Am einfarbig blauen hängen Anhänger, die sich lösen können. Nicht geeignet für Kinder unter 3 Jahren.
+P116|Smiley-Button
+P117|Runder gelber Metallbutton mit zwinkerndem Smiley, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+P118|Runder rosa Metallbutton mit Smiley und rosa Stern, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+P119|Runder orangefarbener Metallbutton mit Smiley und rosa Stern, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+P120|Runder orange-gelber Metallbutton mit Smiley, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+P121|Runder gelber Metallbutton mit Smiley „I love you“, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+P122|Button
+P123|Runder blauer Metallbutton mit gelbem Mond, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+P124|Runder gelber Metallbutton mit Smiley, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+P125|Runder grüner Metallbutton mit Smiley und gelbem Stern, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.

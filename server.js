@@ -105,6 +105,20 @@ const SHIPPING_FEE = 5.9; // frais de port pour la livraison à domicile
 const RELAY_FEE = 4.9; // point relais Mondial Relay (étiquette créée par le vendeur)
 const PICKUP_CITY = 'Perpignan'; // remise en main propre, gratuite
 
+// Langues de la page de paiement : mêmes traductions que le site (public/i18n, voir scripts/traduire.js).
+const LANGS = ['fr', 'es', 'ca', 'en', 'de', 'it'];
+function translator(lang) {
+  let dict = {};
+  if (lang !== 'fr') {
+    try {
+      dict = JSON.parse(fs.readFileSync(path.join(__dirname, 'public', 'i18n', `${lang}.json`), 'utf8'));
+    } catch {
+      // Sans fichier de traduction, le texte reste en français.
+    }
+  }
+  return (source) => dict[source] ?? source;
+}
+
 // --- Application -----------------------------------------------------------
 
 const app = express();
@@ -360,10 +374,12 @@ app.post('/api/checkout', async (req, res) => {
   // Remise en main propre : pas d'adresse, mais un téléphone pour fixer le rendez-vous.
   // Point relais : adresse, téléphone et relais souhaité, nécessaires pour l'étiquette Mondial Relay.
   const delivery = ['pickup', 'relay'].includes(req.body?.delivery) ? req.body.delivery : 'home';
+  const lang = LANGS.includes(req.body?.lang) ? req.body.lang : 'fr';
+  const t = translator(lang);
   const shippingRate = (name, fee) => [{
     shipping_rate_data: {
       type: 'fixed_amount',
-      display_name: name,
+      display_name: t(name),
       fixed_amount: { amount: Math.round(fee * 100), currency: CURRENCY },
     },
   }];
@@ -372,7 +388,7 @@ app.post('/api/checkout', async (req, res) => {
     deliveryOptions = {
       phone_number_collection: { enabled: true },
       custom_text: {
-        submit: { message: `Remise en main propre à ${PICKUP_CITY} : nous vous contacterons pour fixer le rendez-vous.` },
+        submit: { message: t('Remise en main propre à {x} : nous vous contacterons pour fixer le rendez-vous.').replace('{x}', PICKUP_CITY) },
       },
     };
   } else if (delivery === 'relay') {
@@ -382,7 +398,7 @@ app.post('/api/checkout', async (req, res) => {
       shipping_options: shippingRate('Point relais Mondial Relay', RELAY_FEE),
       custom_fields: [{
         key: 'relais',
-        label: { type: 'custom', custom: 'Point relais souhaité (nom et code postal)' },
+        label: { type: 'custom', custom: t('Point relais souhaité (nom et code postal)').slice(0, 50) },
         type: 'text',
       }],
     };
@@ -398,7 +414,8 @@ app.post('/api/checkout', async (req, res) => {
   try {
     const session = await stripe.checkout.sessions.create({
       mode: 'payment',
-      locale: 'fr',
+      // Stripe ne propose pas le catalan : page de paiement en espagnol dans ce cas.
+      locale: lang === 'ca' ? 'es' : lang,
       line_items: lineItems,
       ...deliveryOptions,
       // Nom et icône de la boutique sur la page de paiement, sans toucher aux réglages du compte Stripe.

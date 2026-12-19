@@ -1,0 +1,313 @@
+U0|Payment cancelled · Bijoux de Bois
+U1|Bijoux de Bois
+U2|Shop
+U3|Basket
+U4|Payment cancelled
+U5|You have not been charged. Your basket has been kept, so you can resume your order whenever you like.
+U6|Back to basket
+U7|Back to the shop
+U8|© 2026 Bijoux de Bois. All rights reserved. ·
+U9|Terms of sale
+U10|Legal notice
+U11|Contact
+U12|Phone appointment
+U13|Secure payment by
+U14|Stripe
+U15|Basket · Bijoux de Bois
+U16|Your basket
+U17|General terms of sale · Bijoux de Bois
+U18|General terms of sale
+U19|Loading…
+U20|Contact · Bijoux de Bois
+U21|Contact us
+U22|A question about a piece of jewellery, an order or a delivery? Write to us and we will reply by e-mail as soon as possible. Would you rather talk?
+U23|Book a phone appointment
+U24|Your name
+U25|Your e-mail address
+U26|Your message
+U27|Leave empty
+U28|Send
+U29|Thank you, your message has been sent. We will reply shortly.
+U30|Bijoux de Bois · Handmade wooden jewellery
+U31|Handmade wooden jewellery: bracelets, necklaces, earrings and rings carved from fine woods. Secure card payment.
+U32|Filter by category
+U33|Wooden jewellery,
+U34|crafted by hand.
+U35|Bracelets, necklaces, earrings and rings carved from fine woods: every piece is unique. Delivery in France and Europe, secure card payment.
+U36|Legal notice · Bijoux de Bois
+U37|Last updated: 17 December 2026
+U38|Website publisher
+U39|The website bijoux-de-bois.com is published by Stéphane Petitcuenot, sole trader (trading name: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, France.
+U40|Contact:
+U41|contact form
+U42|Publication director: Stéphane Petitcuenot.
+U43|Hosting
+U44|The website is hosted by OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.
+U45|Payment
+U46|Payments are processed by Stripe (Stripe Payments Europe Ltd, Ireland) and, if you choose it, by PayPal. No bank details are stored on this website.
+U47|Intellectual property
+U48|The photographs, texts and logos on this website belong to the publisher unless stated otherwise. Any reproduction without written permission is prohibited.
+U49|Personal data and cookies
+U50|The information entered when ordering (name, address, e-mail) is used only to process and deliver the order. It is not sold. You may ask to access, correct or delete it by writing to the contact address above. You may also lodge a complaint with the CNIL (cnil.fr).
+U51|The website uses no advertising cookies and no audience measurement tools. The contents of your basket are kept in your browser only, so that the shop works properly.
+U52|The terms of sale can be read on the page
+U53|Product · Bijoux de Bois
+U54|Appointment · Bijoux de Bois
+U55|Book an appointment
+U56|Loading time slots…
+U57|No time slots available at the moment. Write to us using the
+U58|1. Choose a day
+U59|2. Choose a time
+U60|Select a day first.
+U61|3. Your details
+U62|Phone (optional)
+U63|Order number or details (optional)
+U64|Confirm the appointment
+U65|Thank you for your order · Bijoux de Bois
+U66|Thank you for your order!
+U67|Your payment has been received. You will get a confirmation e-mail with your order details.
+U68|Continue shopping
+J0|The catalogue could not be loaded.
+J1|Added to basket
+J2|View basket
+J3|Maximum quantity already in your basket
+J4|Sold out
+J5|Add
+J6|Total
+J7|All
+J8|All prices
+J9|Under €5
+J10|€5 to €10
+J11|€10 to €20
+J12|€20 and over
+J13|Filter by price
+J14|No products match this choice.
+J15|This product could not be found.
+J16|Photo {x}
+J17|Breadcrumb
+J18|In stock
+J19|Quantity
+J20|Decrease
+J21|Increase
+J22|Add to basket
+J23|Close
+J24|Your basket has been adjusted to the available stock.
+J25|Your basket is empty.
+J26|Browse the shop
+J27|{x} each
+J28|Remove
+J29|Summary
+J30|Items
+J31|Delivery method
+J32|Mondial Relay pick-up point ({x})
+J33|Home delivery ({x})
+J34|Collect in person in {x} (free)
+J35|Delivery
+J36|Free
+J37|Pay {x}
+J38|Secure payment by card or PayPal, via Stripe.
+J39|Redirecting to payment…
+J40|Payment is unavailable at the moment.
+J41|Home delivery
+J42|Mondial Relay pick-up point
+J43|Order recorded
+J44|Your bank is still confirming your payment. You will receive an e-mail once it is approved.
+J45|Collection in person in Perpignan:
+J46|choose your appointment time
+J47|A receipt has been sent to
+J48|Last updated: {x}
+J49|The terms of sale could not be loaded. Please try again in a moment.
+J50|To collect your order in person in Perpignan: choose a day, then a time. We will confirm the exact place by e-mail.
+J51|We will write to you with the exact place.
+J52|A question about the shop, a piece or an order? Choose a time and we will call you on the number given.
+J53|Number to call you on
+J54|Your question in a few words (optional)
+J55|We will call you on the number given.
+J56|Collection in person: choose your time
+J57|The time slots could not be loaded. Please try again in a moment.
+J58|Choose a time (Calendly)
+J59|Booking is done on Calendly: choose a time and you will receive a confirmation by e-mail.
+J60|{d} at {h}
+J61|Booking failed, please try again.
+J62|Appointment confirmed: {x}.
+J63|Sending failed, please try again.
+J64|Too many bookings. Please try again later.
+J65|Too many messages sent. Please try again later.
+J66|Please enter your name and message.
+J67|Invalid e-mail address.
+J68|Your message is too short.
+J69|Invalid basket.
+J70|“{x}” is sold out.
+J71|“{x}”: the quantity requested exceeds the stock ({n}).
+J72|The payment session could not be created. Please try again in a moment.
+J73|This time is no longer available. Please choose another.
+J74|Please enter your name.
+J75|Please enter the phone number to call you on.
+J76|Collection in person is booked from your order confirmation page.
+J77|Collection in person in {x}: we will contact you to arrange the appointment.
+J78|Preferred pick-up point (name and postcode)
+J79|Translation provided for information only: if there is any difference, the French version prevails.
+J80|Language
+K0|Bracelets
+K1|Necklaces
+K2|Earrings
+K3|Children
+K4|Men
+K5|Key rings
+K6|Rings
+K7|Accessories
+K8|Gift sets
+K9|Long necklaces
+K10|Miscellaneous
+H0|Costume jewellery and more at knock-down prices
+H1|Bracelets, necklaces, earrings, key rings, rings, piercings, children's jewellery, men's jewellery, hair accessories, fashion accessories.
+C0|## 1. Seller
+C1|The website bijoux-de-bois.com is run by Stéphane Petitcuenot, sole trader (trading name: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan. Contact: [contact form](/contact.html).
+C2|## 2. Products
+C3|The jewellery on offer is that shown on the website, subject to availability. It is made of wood or includes wood: every piece is unique and grain, colour and shade vary from one to another. Photographs are for guidance only. If a product becomes unavailable after you order it, we will tell you promptly and refund you.
+C4|## 3. Prices
+C5|Prices are shown in euros, including all taxes, excluding delivery. Delivery costs are shown before payment. The applicable price is the one in force when the order is placed.
+C6|## 4. Ordering
+C7|Add products to your basket, choose a delivery method and pay on the payment page. The order is binding once payment is confirmed. Our payment provider then sends you a confirmation e-mail.
+C8|## 5. Payment
+C9|Payment is made online, by card or PayPal, on the secure page of our provider Stripe. Your payment details never pass through our website and we do not keep them.
+C10|## 6. Delivery
+C11|Orders are dispatched within 2 to 3 working days of payment. Three options are available:
+C12|- Mondial Relay pick-up point: €4.90;\n- home delivery: €5.90;\n- collection in person in Perpignan: free, by appointment with us.
+C13|Transit time depends on the carrier and is added to the dispatch time. If a parcel arrives damaged, please report it to the carrier on receipt and write to us with photographs within 2 working days.
+C14|## 7. Right of withdrawal
+C15|You have 14 days from receiving your order to withdraw, without giving a reason. Write to us using the [contact form](/contact.html) with your order number, then return the items, unworn and in their original condition, within 14 days of your request. Return costs are paid by the buyer.
+C16|We refund the price of the items and standard delivery costs no later than 14 days after receiving the return, using the payment method used for the order. An item that has clearly been worn, damaged or is incomplete may lead to a reduced refund.
+C17|The right of withdrawal does not apply to items personalised or made to order.
+C18|## 8. Guarantees
+C19|We remain bound by the legal guarantee of conformity (articles L.217-3 and following of the French Consumer Code) and the guarantee against hidden defects (articles 1641 and following of the French Civil Code). If an item does not match your order or is faulty, contact us: we will replace or refund it.
+C20|## 9. Personal data
+C21|The information given when ordering (name, address, e-mail) is used only to process and deliver your order. It is not sold. You may ask to see, correct or delete it by writing to us.
+C22|## 10. Disputes
+C23|These terms are governed by French law. If there is a problem, contact us first so we can find an amicable solution. You may also use a consumer mediator free of charge, or the European online dispute resolution platform: [ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr).
+P0|Skull fashion bracelet
+P1|Skull fashion bracelet on elastic thread. Wooden beads, plastic skull.
+P2|Wooden bracelet
+P3|Rigid wooden bangle. Slips on. Painted light green
+P4|Fashion bracelet
+P5|Bracelet with round painted wooden beads and dark brown disc beads. On elastic thread
+P6|Unisex bracelet
+P7|All-wood bracelet. 4 rows. On elastic threads. Suitable for women and men
+P8|Cuff bracelet
+P9|Flower fashion bracelet
+P10|Fashion bracelet with flower-shaped wooden beads and multicoloured mini wooden beads. On elastic thread
+P11|Flower bracelet
+P12|Wooden bead bracelets, with one plastic bead (the rose). On elastic thread
+P13|Pastel long necklace
+P14|Long necklace of assorted wooden beads, with coconut beads for the smallest ones. No clasp
+P15|All-pink long necklace
+P16|All-wood long necklace. Different shades of pink and natural wood. No clasp
+P17|Red and black long necklace
+P18|Long necklace of wooden beads in different shapes and colours. Large beads. No clasp
+P19|Natural wood necklace
+P20|Wooden necklace in natural colours. On elastic thread, no clasp.
+P21|Ethnic-style necklace
+P22|Long wooden bead necklace. No clasp
+P23|Fashion Bracelet
+P24|Fashion bracelet with assorted beads: seed beads, wooden, synthetic and glass beads. Adjustable wrist size
+P25|Green fashion bracelet
+P26|Wooden Fashion Bracelet
+P27|Bracelet of large wooden beads. Pink. On elastic thread
+P28|Bracelet of large wooden beads. Purple. On elastic thread
+P29|Wooden Fashion Necklace
+P30|Fashion necklace of wooden and acrylic beads. Red. Adjustable length.
+P31|Fashion necklace of purplish burgundy wooden beads and transparent brown synthetic beads. Adjustable length.
+P32|Fashion Necklace
+P33|Pink and orange fashion necklace of wooden beads in various shapes. Adjustable length
+P34|Fashion necklace of wooden beads. Neck size: approx. 45 cm
+P35|Devil doll lucky charm key ring
+P36|Devil doll lucky charm key ring in fabric. Made in Thailand. Size: approx. 13 cm x 8 cm
+P37|Girly Fashion Necklace
+P38|Fashion necklace. This children's necklace is made of plastic beads in all colours and shapes. Not suitable for children under 3. On scoubidou cord.
+P39|Léa necklace
+P40|Léa fashion necklace. This children's necklace is made of plastic beads in all colours and shapes. Not suitable for children under 3. On scoubidou cord.
+P41|Fashion necklace. This children's necklace is made of blue plastic beads. Not suitable for children under 3. On elastic thread.
+P42|Children's fashion necklace
+P43|Fashion necklace. This children's necklace is made of plastic beads. Not suitable for children under 3. On elastic thread.
+P44|Fashion necklace. This children's necklace is made of plastic beads in all colours and shapes. Not suitable for children under 3. On scoubidou cord.
+P45|Fashion necklace. This children's necklace is made of plastic beads in all colours and shapes. Not suitable for children under 3. On stretchy plastic cord.
+P46|Fashion earrings
+P47|Costume jewellery. Tibetan silver earrings with small mother-of-pearl charms. “Just for you” inscribed on the star charm. Total length: approx. 5 cm
+P48|Costume jewellery. Metal heart-shaped earrings, worked in relief, antique bronze effect. Wide and 6 cm long.
+P49|Costume jewellery. Metal heart-shaped earrings, worked in relief, antique copper effect. Wide and 6 cm long.
+P50|Costume jewellery. Orange mother-of-pearl earrings. Length: approx. 4 cm
+P51|Costume jewellery. Pink mother-of-pearl earrings. Length: approx. 4 cm
+P52|Costume jewellery. Green mother-of-pearl earrings. Length: approx. 4 cm
+P53|Costume jewellery. Flower-shaped earrings in ochre brown mother-of-pearl. Length: approx. 4 cm
+P54|Costume jewellery. Green mother-of-pearl earrings. Length: approx. 4 cm
+P55|Costume jewellery. Semi-precious bead earrings. Length: approx. 3 cm
+P56|Costume jewellery. Hoop earrings for pierced ears. Plastic-coated finish. Size: 5 cm x 5 cm. Blue and silver
+P57|Costume jewellery. Hoop earrings for pierced ears. Size: 5 cm x 5 cm. Colour: chocolate glitter
+P58|Costume jewellery. Hoop earrings for pierced ears. Plastic-coated finish. Size: 5 cm x 5 cm. Colours: dark brown and silver
+P59|Costume jewellery. Hoop earrings for pierced ears. Fabric covering. Size: 5 cm x 5 cm.
+P60|Costume jewellery. Hoop earrings for pierced ears. Plastic-coated finish. Size: 5 cm x 5 cm.
+P61|Costume jewellery. Hoop earrings for pierced ears. Plastic-coated finish. Size: 5 cm x 5 cm. Colour: yellow glitter
+P62|Costume jewellery. Hoop earrings for pierced ears. Plastic covering. Size: 5 cm x 5 cm.
+P63|Costume jewellery. Hoop earrings for pierced ears. Fabric covering, faux fur. Size: 5 cm x 5 cm.
+P64|Costume jewellery. Hoop earrings for pierced ears. The “bow” charms are removable. Length: approx. 4.50 cm. Diameter: 3 cm.
+P65|Costume jewellery. Hoop earrings for pierced ears. Silver-tone metal covered in fabric. Diameter: approx. 5 cm.
+P66|Costume jewellery. Tibetan silver earrings with rose-shaped studs. Decorated with two lovely natural mother-of-pearl flowers, two small mauve mother-of-pearl sequins and two small Tibetan silver flower charms. Total length: approx. 4 cm
+P67|Scorpion earrings
+P68|Stud earrings (8 mm) in stainless steel. Scorpion logo. Unisex.
+P69|Earrings
+P70|Costume jewellery. Earrings of metal, Bohemian crystal and glass beads. The rose-shaped studs are Tibetan silver.
+P71|Fashion bracelet of 14 mm opaque white acrylic beads and 12 mm transparent pink beads. On double elastic thread.
+P72|Fashion bracelet of 14 mm opaque white acrylic beads and 12 mm transparent purple beads. On double elastic thread.
+P73|Fashion bracelet of 14 mm opaque black acrylic beads and 12 mm transparent beads. On double elastic thread.
+P74|Fashion bracelet of transparent acrylic beads in various colours. On double elastic thread.
+P75|Lucky charm bracelet of glass eye beads and synthetic pearly beads. On double elastic thread.
+P76|Mother-of-pearl fashion bracelet
+P77|Fashion bracelet with mother-of-pearl drops and seed beads. Adjustable wrist size
+P78|Fashion bracelet with rhinestones and gold-tone chains. Adjustable wrist size
+P79|Semi-precious fashion bracelet
+P80|Fashion bracelet of semi-precious chip beads and acrylic beads shading from yellow to white.
+P81|Semi-precious lucky charm bracelet
+P82|Lucky charm bracelet of semi-precious chip beads and resin eye beads. On elastic thread.
+P83|Fashion bracelet of glass and acrylic beads. Each bracelet is unique because the beads are painted one by one. Other beads are decorated with colourful flowers on a white background. Finished with a yellow satin ribbon bow. On double elastic thread. Sold individually
+P84|Sold individually
+P85|Fashion bracelet of coffee-coloured cat's eye glass beads and acrylic beads. Each bracelet is unique because the beads are painted one by one. Finished with three yellow satin ribbon bows. On double elastic thread. Sold individually
+P86|Fashion bracelet of dark blue mother-of-pearl beads and plastic “heart” beads. On jewellery wire. Wrist size: approx. 18 cm.
+P87|Charm fashion bracelet
+P88|Fashion bracelet in Tibetan silver. Wrist size: approx. 18 cm.
+P89|Fashion bracelet of resin, plastic, wood and Tibetan silver beads. On double elastic thread.
+P90|Fashion bracelet of plastic beads. On elastic thread.
+P91|Fashion bracelet of plastic beads. Tibetan silver clasp. On jewellery wire. Wrist size: 18 cm.
+P92|Fashion bracelet of glass and resin beads. On strong jewellery wire. Wrist size: approx. 19 cm
+P93|Fashion bracelet of large blue synthetic beads and small pearly beads in a lighter blue. On elastic thread.
+P94|Charm bracelet with glass, resin and metal beads and one large ceramic bead. Its two blue rings are plastic and the irregular blue beads are coral. Tibetan silver charms. On very strong jewellery wire. Wrist size: approx. 18 cm
+P95|Multicoloured fashion necklace of wooden beads in various shapes. Adjustable length
+P96|Fashion necklace of wooden beads in various shapes and colours. Adjustable length
+P97|Fashion necklace of wooden beads in various shapes. Shades of pink and white. Adjustable length
+P98|Fashion necklace of wooden beads in various shapes. Neck size: approx. 45 cm
+P99|Fashion bracelet of 14 mm opaque black acrylic beads and 12 mm transparent blue beads. On double elastic thread.
+P100|Japanese doll necklace
+P101|Wooden bead necklace with a wooden doll pendant. Delicately painted and varnished. On elastic thread
+P102|Japanese doll necklace
+P103|japanese doll necklace
+P104|Fashion bracelet. This children's bracelet is made of plastic beads in all colours and shapes. Not suitable for children under 3. On scoubidou cord.
+P105|Fashion bracelet. This children's bracelet is made of plastic beads in all shapes. Not suitable for children under 3. On elastic thread.
+P106|Set of 3 bracelets
+P107|Set of 3 rigid plastic bangles. The pink one has charms that can come off the bracelet. Not suitable for children under 3.
+P108|Set of 3 rigid plastic bangles. The red one has charms that can come off the bracelet. Not suitable for children under 3.
+P109|Set of 3 rigid plastic bangles. The red one has charms that can come off the bracelet. Not suitable for children under 3.
+P110|Set of 3 rigid plastic bangles. Not suitable for children under 3.
+P111|Set of 3 rigid plastic bangles. The purple one has charms that can come off the bracelet. Not suitable for children under 3.
+P112|Set of 4 bracelets
+P113|Set of 4 rigid plastic bangles. Not suitable for children under 3.
+P114|Set of 3 rigid plastic bangles. The yellow one has charms that can come off the bracelet. Not suitable for children under 3.
+P115|Set of 3 rigid plastic bangles. The plain blue one has charms that can come off the bracelet. Not suitable for children under 3.
+P116|Smiley badge
+P117|Round yellow metal winking smiley badge, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+P118|Round pink metal badge with smiley and pink star, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+P119|Round orange metal badge with smiley and pink star, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+P120|Round orange and yellow metal smiley badge, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+P121|Round yellow metal “I love you” smiley badge, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+P122|Badge
+P123|Round blue metal badge with a yellow moon, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+P124|Round yellow metal smiley badge, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+P125|Round green metal badge with smiley and yellow star, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
