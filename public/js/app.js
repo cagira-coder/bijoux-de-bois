@@ -281,7 +281,7 @@
       return;
     }
 
-    document.title = `${product.name} · Bijoux de Bois`;
+    document.title = `${product.name} · Bijoux`;
     const soldOut = product.stock === 0;
     const thumbs = product.images.length > 1
       ? `<div class="gallery__thumbs">${product.images.map((src, i) => `

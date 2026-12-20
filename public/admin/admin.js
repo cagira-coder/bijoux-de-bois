@@ -721,7 +721,7 @@
             </div>
             <p class="prewrap">${escapeHtml(m.message)}</p>
             <p>
-              <a class="btn btn--primary btn--sm" href="mailto:${escapeHtml(m.email)}?subject=${encodeURIComponent('Bijoux de Bois : votre message')}">Répondre</a>
+              <a class="btn btn--primary btn--sm" href="mailto:${escapeHtml(m.email)}?subject=${encodeURIComponent('Bijoux : votre message')}">Répondre</a>
               <button type="button" class="btn btn--danger btn--sm" data-delete>Supprimer</button>
             </p>
           </article>`).join('') : '<p class="empty">Aucun message pour le moment.</p>'}
@@ -802,7 +802,7 @@
             ${b.order ? `<p>Commande Stripe …${escapeHtml(b.order.slice(-8))}</p>` : ''}
             ${b.note ? `<p>${escapeHtml(b.note)}</p>` : ''}
             <p>
-              <a class="btn btn--ghost btn--sm" href="mailto:${escapeHtml(b.email)}?subject=${encodeURIComponent('Bijoux de Bois : votre rendez-vous')}">Écrire au client</a>
+              <a class="btn btn--ghost btn--sm" href="mailto:${escapeHtml(b.email)}?subject=${encodeURIComponent('Bijoux : votre rendez-vous')}">Écrire au client</a>
               <button type="button" class="btn btn--danger btn--sm" data-cancel>Annuler</button>
             </p>
           </article>`).join('') : '<p class="empty">Aucun rendez-vous à venir.</p>'}

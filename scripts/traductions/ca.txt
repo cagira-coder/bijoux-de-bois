@@ -1,24 +1,24 @@
-U0|Pagament cancel·lat · Bijoux de Bois
-U1|Bijoux de Bois
+U0|Pagament cancel·lat · Bijoux
+U1|Bijoux
 U2|Botiga
 U3|Cistella
 U4|Pagament cancel·lat
 U5|No s'ha cobrat cap import. La cistella s'ha conservat; podeu reprendre la comanda quan vulgueu.
 U6|Tornar a la cistella
 U7|Tornar a la botiga
-U8|© 2026 Bijoux de Bois. Tots els drets reservats. ·
+U8|© 2026 Bijoux. Tots els drets reservats. ·
 U9|Condicions de venda
 U10|Avís legal
 U11|Contacte
 U12|Cita telefònica
 U13|Pagament segur amb
 U14|Stripe
-U15|Cistella · Bijoux de Bois
+U15|Cistella · Bijoux
 U16|La vostra cistella
-U17|Condicions generals de venda · Bijoux de Bois
+U17|Condicions generals de venda · Bijoux
 U18|Condicions generals de venda
 U19|S'està carregant…
-U20|Contacte · Bijoux de Bois
+U20|Contacte · Bijoux
 U21|Contacteu-nos
 U22|Teniu una pregunta sobre una joia, una comanda o un lliurament? Escriviu-nos i us respondrem per correu electrònic tan aviat com puguem. Preferiu parlar-ne?
 U23|Demaneu una cita telefònica
@@ -28,13 +28,13 @@ U26|El vostre missatge
 U27|No ompliu aquest camp
 U28|Enviar
 U29|Gràcies, el missatge s'ha enviat. Us respondrem aviat.
-U30|Bijoux de Bois · Joies de fusta fetes a mà
+U30|Bijoux · Joies de fusta fetes a mà
 U31|Joies de fusta fetes a mà: polseres, collarets, arracades i anells tallats en fustes nobles. Pagament segur amb targeta.
 U32|Filtrar per categoria
 U33|Joies de fusta,
 U34|fetes a mà.
 U35|Polseres, collarets, arracades i anells tallats en fustes nobles: cada peça és única. Enviaments a França i Europa, pagament segur amb targeta bancària.
-U36|Avís legal · Bijoux de Bois
+U36|Avís legal · Bijoux
 U37|Darrera actualització: 17 de desembre de 2026
 U38|Editor del lloc
 U39|El lloc bijoux-de-bois.com és editat per Stéphane Petitcuenot, empresari individual (nom comercial: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpinyà, França.
@@ -51,8 +51,8 @@ U49|Dades personals i galetes
 U50|Les dades introduïdes en fer una comanda (nom, adreça, correu electrònic) només serveixen per tramitar-la i lliurar-la. No es revenen. En podeu demanar l'accés, la rectificació o la supressió escrivint a l'adreça de contacte indicada més amunt. També podeu presentar una reclamació davant la CNIL (cnil.fr).
 U51|El lloc no utilitza galetes publicitàries ni eines de mesura d'audiència. El contingut de la cistella es desa només al vostre navegador per al bon funcionament de la botiga.
 U52|Les condicions de venda es poden consultar a la pàgina
-U53|Producte · Bijoux de Bois
-U54|Cita · Bijoux de Bois
+U53|Producte · Bijoux
+U54|Cita · Bijoux
 U55|Demanar cita
 U56|S'estan carregant les hores…
 U57|Ara mateix no hi ha hores disponibles. Escriviu-nos amb el
@@ -63,7 +63,7 @@ U61|3. Les vostres dades
 U62|Telèfon (opcional)
 U63|Número de comanda o aclariment (opcional)
 U64|Confirmar la cita
-U65|Gràcies per la comanda · Bijoux de Bois
+U65|Gràcies per la comanda · Bijoux
 U66|Gràcies per la vostra comanda!
 U67|Hem rebut el pagament. Rebreu un correu de confirmació amb el detall de la comanda.
 U68|Continuar comprant
@@ -311,3 +311,4 @@ P122|Xapa
 P123|Xapa rodona de metall blava amb lluna groga, acabat brillant, imperdible al darrere. Perfecta per personalitzar una bossa o una jaqueta.
 P124|Xapa rodona de metall groga amb smiley, acabat brillant, imperdible al darrere. Perfecta per personalitzar una bossa o una jaqueta.
 P125|Xapa rodona de metall verda amb smiley i estrella groga, acabat brillant, imperdible al darrere. Perfecta per personalitzar una bossa o una jaqueta.
+J81|Inici

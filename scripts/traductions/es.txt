@@ -1,24 +1,24 @@
-U0|Pago cancelado · Bijoux de Bois
-U1|Bijoux de Bois
+U0|Pago cancelado · Bijoux
+U1|Bijoux
 U2|Tienda
 U3|Carrito
 U4|Pago cancelado
 U5|No se ha cobrado ningún importe. Su carrito se ha conservado; puede retomar el pedido cuando quiera.
 U6|Volver al carrito
 U7|Volver a la tienda
-U8|© 2026 Bijoux de Bois. Todos los derechos reservados. ·
+U8|© 2026 Bijoux. Todos los derechos reservados. ·
 U9|Condiciones de venta
 U10|Aviso legal
 U11|Contacto
 U12|Cita telefónica
 U13|Pago seguro con
 U14|Stripe
-U15|Carrito · Bijoux de Bois
+U15|Carrito · Bijoux
 U16|Su carrito
-U17|Condiciones generales de venta · Bijoux de Bois
+U17|Condiciones generales de venta · Bijoux
 U18|Condiciones generales de venta
 U19|Cargando…
-U20|Contacto · Bijoux de Bois
+U20|Contacto · Bijoux
 U21|Contáctenos
 U22|¿Una pregunta sobre una joya, un pedido o una entrega? Escríbanos y le responderemos por correo electrónico lo antes posible. ¿Prefiere hablar?
 U23|Pida una cita telefónica
@@ -28,13 +28,13 @@ U26|Su mensaje
 U27|No rellenar
 U28|Enviar
 U29|Gracias, su mensaje se ha enviado. Le responderemos pronto.
-U30|Bijoux de Bois · Joyas de madera hechas a mano
+U30|Bijoux · Joyas de madera hechas a mano
 U31|Joyas de madera hechas a mano: pulseras, collares, pendientes y anillos tallados en maderas nobles. Pago seguro con tarjeta.
 U32|Filtrar por categoría
 U33|Joyas de madera,
 U34|hechas a mano.
 U35|Pulseras, collares, pendientes y anillos tallados en maderas nobles: cada pieza es única. Envíos a Francia y Europa, pago seguro con tarjeta bancaria.
-U36|Aviso legal · Bijoux de Bois
+U36|Aviso legal · Bijoux
 U37|Última actualización: 17 de diciembre de 2026
 U38|Editor del sitio
 U39|El sitio bijoux-de-bois.com está editado por Stéphane Petitcuenot, empresario individual (nombre comercial: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpiñán, Francia.
@@ -51,8 +51,8 @@ U49|Datos personales y cookies
 U50|Los datos introducidos al hacer un pedido (nombre, dirección, correo electrónico) solo sirven para tramitarlo y entregarlo. No se revenden. Puede solicitar su acceso, rectificación o supresión escribiendo a la dirección de contacto indicada arriba. También puede presentar una reclamación ante la CNIL (cnil.fr).
 U51|El sitio no utiliza cookies publicitarias ni herramientas de medición de audiencia. El contenido de su carrito se guarda únicamente en su navegador para el buen funcionamiento de la tienda.
 U52|Las condiciones de venta pueden consultarse en la página
-U53|Producto · Bijoux de Bois
-U54|Cita · Bijoux de Bois
+U53|Producto · Bijoux
+U54|Cita · Bijoux
 U55|Pedir cita
 U56|Cargando horarios…
 U57|No hay horarios disponibles por el momento. Escríbanos mediante el
@@ -63,7 +63,7 @@ U61|3. Sus datos
 U62|Teléfono (opcional)
 U63|Número de pedido o aclaración (opcional)
 U64|Confirmar la cita
-U65|Gracias por su pedido · Bijoux de Bois
+U65|Gracias por su pedido · Bijoux
 U66|¡Gracias por su pedido!
 U67|Hemos recibido su pago. Recibirá un correo de confirmación con los detalles de su pedido.
 U68|Seguir comprando
@@ -311,3 +311,4 @@ P122|Chapa
 P123|Chapa redonda de metal azul con luna amarilla, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
 P124|Chapa redonda de metal amarilla con smiley, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
 P125|Chapa redonda de metal verde con smiley y estrella amarilla, acabado brillante, imperdible en el reverso. Perfecta para personalizar un bolso o una chaqueta.
+J81|Inicio

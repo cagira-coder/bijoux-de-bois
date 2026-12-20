@@ -420,7 +420,7 @@ app.post('/api/checkout', async (req, res) => {
       ...deliveryOptions,
       // Nom et icône de la boutique sur la page de paiement, sans toucher aux réglages du compte Stripe.
       branding_settings: {
-        display_name: 'Bijoux de Bois',
+        display_name: 'Bijoux',
         ...(baseUrl(req).startsWith('https://') ? { icon: { type: 'url', url: `${baseUrl(req)}/icone.png` } } : {}),
       },
       metadata: { delivery },

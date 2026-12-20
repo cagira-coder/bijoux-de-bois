@@ -1,24 +1,24 @@
-U0|Payment cancelled · Bijoux de Bois
-U1|Bijoux de Bois
+U0|Payment cancelled · Bijoux
+U1|Bijoux
 U2|Shop
 U3|Basket
 U4|Payment cancelled
 U5|You have not been charged. Your basket has been kept, so you can resume your order whenever you like.
 U6|Back to basket
 U7|Back to the shop
-U8|© 2026 Bijoux de Bois. All rights reserved. ·
+U8|© 2026 Bijoux. All rights reserved. ·
 U9|Terms of sale
 U10|Legal notice
 U11|Contact
 U12|Phone appointment
 U13|Secure payment by
 U14|Stripe
-U15|Basket · Bijoux de Bois
+U15|Basket · Bijoux
 U16|Your basket
-U17|General terms of sale · Bijoux de Bois
+U17|General terms of sale · Bijoux
 U18|General terms of sale
 U19|Loading…
-U20|Contact · Bijoux de Bois
+U20|Contact · Bijoux
 U21|Contact us
 U22|A question about a piece of jewellery, an order or a delivery? Write to us and we will reply by e-mail as soon as possible. Would you rather talk?
 U23|Book a phone appointment
@@ -28,13 +28,13 @@ U26|Your message
 U27|Leave empty
 U28|Send
 U29|Thank you, your message has been sent. We will reply shortly.
-U30|Bijoux de Bois · Handmade wooden jewellery
+U30|Bijoux · Handmade wooden jewellery
 U31|Handmade wooden jewellery: bracelets, necklaces, earrings and rings carved from fine woods. Secure card payment.
 U32|Filter by category
 U33|Wooden jewellery,
 U34|crafted by hand.
 U35|Bracelets, necklaces, earrings and rings carved from fine woods: every piece is unique. Delivery in France and Europe, secure card payment.
-U36|Legal notice · Bijoux de Bois
+U36|Legal notice · Bijoux
 U37|Last updated: 17 December 2026
 U38|Website publisher
 U39|The website bijoux-de-bois.com is published by Stéphane Petitcuenot, sole trader (trading name: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, France.
@@ -51,8 +51,8 @@ U49|Personal data and cookies
 U50|The information entered when ordering (name, address, e-mail) is used only to process and deliver the order. It is not sold. You may ask to access, correct or delete it by writing to the contact address above. You may also lodge a complaint with the CNIL (cnil.fr).
 U51|The website uses no advertising cookies and no audience measurement tools. The contents of your basket are kept in your browser only, so that the shop works properly.
 U52|The terms of sale can be read on the page
-U53|Product · Bijoux de Bois
-U54|Appointment · Bijoux de Bois
+U53|Product · Bijoux
+U54|Appointment · Bijoux
 U55|Book an appointment
 U56|Loading time slots…
 U57|No time slots available at the moment. Write to us using the
@@ -63,7 +63,7 @@ U61|3. Your details
 U62|Phone (optional)
 U63|Order number or details (optional)
 U64|Confirm the appointment
-U65|Thank you for your order · Bijoux de Bois
+U65|Thank you for your order · Bijoux
 U66|Thank you for your order!
 U67|Your payment has been received. You will get a confirmation e-mail with your order details.
 U68|Continue shopping
@@ -311,3 +311,4 @@ P122|Badge
 P123|Round blue metal badge with a yellow moon, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
 P124|Round yellow metal smiley badge, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
 P125|Round green metal badge with smiley and yellow star, glossy finish, safety pin on the back. Perfect for customising a bag or jacket.
+J81|Home

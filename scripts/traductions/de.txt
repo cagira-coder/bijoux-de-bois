@@ -1,24 +1,24 @@
-U0|Zahlung abgebrochen · Bijoux de Bois
-U1|Bijoux de Bois
+U0|Zahlung abgebrochen · Bijoux
+U1|Bijoux
 U2|Shop
 U3|Warenkorb
 U4|Zahlung abgebrochen
 U5|Es wurde nichts abgebucht. Ihr Warenkorb wurde gespeichert, Sie können Ihre Bestellung jederzeit fortsetzen.
 U6|Zurück zum Warenkorb
 U7|Zurück zum Shop
-U8|© 2026 Bijoux de Bois. Alle Rechte vorbehalten. ·
+U8|© 2026 Bijoux. Alle Rechte vorbehalten. ·
 U9|Verkaufsbedingungen
 U10|Impressum
 U11|Kontakt
 U12|Telefontermin
 U13|Sichere Zahlung über
 U14|Stripe
-U15|Warenkorb · Bijoux de Bois
+U15|Warenkorb · Bijoux
 U16|Ihr Warenkorb
-U17|Allgemeine Verkaufsbedingungen · Bijoux de Bois
+U17|Allgemeine Verkaufsbedingungen · Bijoux
 U18|Allgemeine Verkaufsbedingungen
 U19|Wird geladen…
-U20|Kontakt · Bijoux de Bois
+U20|Kontakt · Bijoux
 U21|Kontaktieren Sie uns
 U22|Eine Frage zu einem Schmuckstück, einer Bestellung oder einer Lieferung? Schreiben Sie uns, wir antworten so bald wie möglich per E-Mail. Möchten Sie lieber sprechen?
 U23|Vereinbaren Sie einen Telefontermin
@@ -28,13 +28,13 @@ U26|Ihre Nachricht
 U27|Nicht ausfüllen
 U28|Senden
 U29|Vielen Dank, Ihre Nachricht wurde gesendet. Wir antworten Ihnen in Kürze.
-U30|Bijoux de Bois · Handgefertigter Holzschmuck
+U30|Bijoux · Handgefertigter Holzschmuck
 U31|Handgefertigter Holzschmuck: Armbänder, Halsketten, Ohrringe und Ringe aus Edelhölzern. Sichere Kartenzahlung.
 U32|Nach Kategorie filtern
 U33|Schmuck aus Holz,
 U34|von Hand gefertigt.
 U35|Armbänder, Halsketten, Ohrringe und Ringe aus Edelhölzern: Jedes Stück ist ein Unikat. Lieferung nach Frankreich und Europa, sichere Kartenzahlung.
-U36|Impressum · Bijoux de Bois
+U36|Impressum · Bijoux
 U37|Letzte Aktualisierung: 17. Dezember 2026
 U38|Herausgeber der Website
 U39|Die Website bijoux-de-bois.com wird herausgegeben von Stéphane Petitcuenot, Einzelunternehmer (Geschäftsname: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, Frankreich.
@@ -51,8 +51,8 @@ U49|Personenbezogene Daten und Cookies
 U50|Die bei einer Bestellung eingegebenen Daten (Name, Adresse, E-Mail) dienen ausschließlich der Bearbeitung und Lieferung der Bestellung. Sie werden nicht weiterverkauft. Sie können Auskunft, Berichtigung oder Löschung verlangen, indem Sie an die oben genannte Kontaktadresse schreiben. Sie können auch Beschwerde bei der CNIL (cnil.fr) einlegen.
 U51|Die Website verwendet weder Werbe-Cookies noch Werkzeuge zur Reichweitenmessung. Der Inhalt Ihres Warenkorbs wird nur in Ihrem Browser gespeichert, damit der Shop funktioniert.
 U52|Die Verkaufsbedingungen finden Sie auf der Seite
-U53|Produkt · Bijoux de Bois
-U54|Termin · Bijoux de Bois
+U53|Produkt · Bijoux
+U54|Termin · Bijoux
 U55|Termin vereinbaren
 U56|Zeitfenster werden geladen…
 U57|Derzeit sind keine Zeitfenster verfügbar. Schreiben Sie uns über das
@@ -63,7 +63,7 @@ U61|3. Ihre Angaben
 U62|Telefon (freiwillig)
 U63|Bestellnummer oder Hinweis (freiwillig)
 U64|Termin bestätigen
-U65|Danke für Ihre Bestellung · Bijoux de Bois
+U65|Danke für Ihre Bestellung · Bijoux
 U66|Vielen Dank für Ihre Bestellung!
 U67|Ihre Zahlung ist eingegangen. Sie erhalten eine Bestätigungs-E-Mail mit den Einzelheiten Ihrer Bestellung.
 U68|Weiter einkaufen
@@ -311,3 +311,4 @@ P122|Button
 P123|Runder blauer Metallbutton mit gelbem Mond, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
 P124|Runder gelber Metallbutton mit Smiley, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
 P125|Runder grüner Metallbutton mit Smiley und gelbem Stern, glänzend, Sicherheitsnadel auf der Rückseite. Ideal zum Verschönern von Tasche oder Jacke.
+J81|Startseite

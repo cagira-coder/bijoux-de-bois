@@ -1,24 +1,24 @@
-U0|Paiement annulé · Bijoux de Bois
-U1|Bijoux de Bois
+U0|Paiement annulé · Bijoux
+U1|Bijoux
 U2|Boutique
 U3|Panier
 U4|Paiement annulé
 U5|Aucun montant n'a été débité. Votre panier a été conservé, vous pouvez reprendre votre commande quand vous le souhaitez.
 U6|Retour au panier
 U7|Retour à la boutique
-U8|© 2026 Bijoux de Bois. Tous droits réservés. ·
+U8|© 2026 Bijoux. Tous droits réservés. ·
 U9|Conditions de vente
 U10|Mentions légales
 U11|Contact
 U12|Rendez-vous téléphonique
 U13|Paiement sécurisé par
 U14|Stripe
-U15|Panier · Bijoux de Bois
+U15|Panier · Bijoux
 U16|Votre panier
-U17|Conditions générales de vente · Bijoux de Bois
+U17|Conditions générales de vente · Bijoux
 U18|Conditions générales de vente
 U19|Chargement…
-U20|Contact · Bijoux de Bois
+U20|Contact · Bijoux
 U21|Nous contacter
 U22|Une question sur un bijou, une commande ou une livraison ? Écrivez-nous, nous vous répondons par e-mail dès que possible. Vous préférez parler ?
 U23|Prenez un rendez-vous téléphonique
@@ -28,13 +28,13 @@ U26|Votre message
 U27|Ne pas remplir
 U28|Envoyer
 U29|Merci, votre message est bien envoyé. Nous vous répondons rapidement.
-U30|Bijoux de Bois · Bijoux en bois faits main
+U30|Bijoux · Bijoux en bois faits main
 U31|Bijoux en bois faits main : bracelets, colliers, boucles d'oreilles et bagues taillés dans des bois nobles. Paiement sécurisé par carte.
 U32|Filtrer par catégorie
 U33|Des bijoux en bois,
 U34|façonnés à la main.
 U35|Bracelets, colliers, boucles d'oreilles et bagues taillés dans des bois nobles : chaque pièce est unique. Livraison en France et en Europe, paiement sécurisé par carte bancaire.
-U36|Mentions légales · Bijoux de Bois
+U36|Mentions légales · Bijoux
 U37|Dernière mise à jour : 17 décembre 2026
 U38|Éditeur du site
 U39|Le site bijoux-de-bois.com est édité par Stéphane Petitcuenot, entrepreneur individuel (nom commercial : Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, France.
@@ -51,8 +51,8 @@ U49|Données personnelles et cookies
 U50|Les informations saisies lors d'une commande (nom, adresse, e-mail) servent uniquement à traiter et livrer la commande. Elles ne sont pas revendues. Vous pouvez demander leur accès, leur rectification ou leur suppression en écrivant à l'adresse de contact ci-dessus. Vous pouvez aussi introduire une réclamation auprès de la CNIL (cnil.fr).
 U51|Le site n'utilise ni cookie publicitaire ni outil de mesure d'audience. Le contenu de votre panier est conservé dans votre navigateur uniquement pour le bon fonctionnement de la boutique.
 U52|Les conditions de vente sont consultables sur la page
-U53|Produit · Bijoux de Bois
-U54|Rendez-vous · Bijoux de Bois
+U53|Produit · Bijoux
+U54|Rendez-vous · Bijoux
 U55|Prendre rendez-vous
 U56|Chargement des créneaux…
 U57|Aucun créneau disponible pour le moment. Écrivez-nous via le
@@ -63,7 +63,7 @@ U61|3. Vos coordonnées
 U62|Téléphone (facultatif)
 U63|Numéro de commande ou précision (facultatif)
 U64|Confirmer le rendez-vous
-U65|Merci pour votre commande · Bijoux de Bois
+U65|Merci pour votre commande · Bijoux
 U66|Merci pour votre commande !
 U67|Votre paiement a bien été reçu. Vous recevrez un e-mail de confirmation avec le détail de votre commande.
 U68|Continuer mes achats
@@ -311,3 +311,4 @@ P122|Badge
 P123|Badge en métal rond bleu et lune jaune, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
 P124|Badge en métal rond jaune smiley, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
 P125|Badge en métal rond vert et étoile jaune smiley, finition brillante, attache épingle à nourrice au dos. Parfait pour customiser un sac ou une veste.
+J81|Accueil

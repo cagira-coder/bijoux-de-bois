@@ -1,24 +1,24 @@
-U0|Pagamento annullato · Bijoux de Bois
-U1|Bijoux de Bois
+U0|Pagamento annullato · Bijoux
+U1|Bijoux
 U2|Negozio
 U3|Carrello
 U4|Pagamento annullato
 U5|Non è stato addebitato alcun importo. Il carrello è stato conservato: può riprendere l'ordine quando vuole.
 U6|Torna al carrello
 U7|Torna al negozio
-U8|© 2026 Bijoux de Bois. Tutti i diritti riservati. ·
+U8|© 2026 Bijoux. Tutti i diritti riservati. ·
 U9|Condizioni di vendita
 U10|Note legali
 U11|Contatti
 U12|Appuntamento telefonico
 U13|Pagamento sicuro con
 U14|Stripe
-U15|Carrello · Bijoux de Bois
+U15|Carrello · Bijoux
 U16|Il suo carrello
-U17|Condizioni generali di vendita · Bijoux de Bois
+U17|Condizioni generali di vendita · Bijoux
 U18|Condizioni generali di vendita
 U19|Caricamento…
-U20|Contatti · Bijoux de Bois
+U20|Contatti · Bijoux
 U21|Contattateci
 U22|Una domanda su un gioiello, un ordine o una consegna? Ci scriva, risponderemo via e-mail il prima possibile. Preferisce parlare?
 U23|Prenda un appuntamento telefonico
@@ -28,13 +28,13 @@ U26|Il suo messaggio
 U27|Non compilare
 U28|Invia
 U29|Grazie, il messaggio è stato inviato. Le risponderemo presto.
-U30|Bijoux de Bois · Gioielli in legno fatti a mano
+U30|Bijoux · Gioielli in legno fatti a mano
 U31|Gioielli in legno fatti a mano: bracciali, collane, orecchini e anelli intagliati in legni pregiati. Pagamento sicuro con carta.
 U32|Filtra per categoria
 U33|Gioielli in legno,
 U34|fatti a mano.
 U35|Bracciali, collane, orecchini e anelli intagliati in legni pregiati: ogni pezzo è unico. Consegna in Francia e in Europa, pagamento sicuro con carta bancaria.
-U36|Note legali · Bijoux de Bois
+U36|Note legali · Bijoux
 U37|Ultimo aggiornamento: 17 dicembre 2026
 U38|Editore del sito
 U39|Il sito bijoux-de-bois.com è edito da Stéphane Petitcuenot, imprenditore individuale (nome commerciale: Bijoux de Bois), SIRET 494 020 589 00029, 66100 Perpignan, Francia.
@@ -51,8 +51,8 @@ U49|Dati personali e cookie
 U50|Le informazioni inserite al momento dell'ordine (nome, indirizzo, e-mail) servono esclusivamente a gestire e consegnare l'ordine. Non vengono rivendute. Può chiederne l'accesso, la rettifica o la cancellazione scrivendo all'indirizzo di contatto indicato sopra. Può inoltre presentare reclamo alla CNIL (cnil.fr).
 U51|Il sito non utilizza cookie pubblicitari né strumenti di misurazione del pubblico. Il contenuto del carrello è conservato solo nel suo browser per il corretto funzionamento del negozio.
 U52|Le condizioni di vendita sono consultabili alla pagina
-U53|Prodotto · Bijoux de Bois
-U54|Appuntamento · Bijoux de Bois
+U53|Prodotto · Bijoux
+U54|Appuntamento · Bijoux
 U55|Prenota un appuntamento
 U56|Caricamento degli orari…
 U57|Nessun orario disponibile al momento. Ci scriva tramite il
@@ -63,7 +63,7 @@ U61|3. I suoi dati
 U62|Telefono (facoltativo)
 U63|Numero d'ordine o precisazione (facoltativo)
 U64|Conferma l'appuntamento
-U65|Grazie per il suo ordine · Bijoux de Bois
+U65|Grazie per il suo ordine · Bijoux
 U66|Grazie per il suo ordine!
 U67|Il pagamento è stato ricevuto. Riceverà un'e-mail di conferma con i dettagli dell'ordine.
 U68|Continua gli acquisti
@@ -311,3 +311,4 @@ P122|Spilla
 P123|Spilla tonda in metallo blu con luna gialla, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
 P124|Spilla tonda in metallo gialla con smiley, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
 P125|Spilla tonda in metallo verde con smiley e stella gialla, finitura lucida, spilla da balia sul retro. Perfetta per personalizzare una borsa o una giacca.
+J81|Home
