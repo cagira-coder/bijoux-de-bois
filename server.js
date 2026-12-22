@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const express = require('express');
+const mailer = require('./mailer')();
 
 const PORT = Number(process.env.PORT) || 3000;
 // Adresse publique du site. Si BASE_URL est vide, elle est déduite de l'adresse visitée par le
@@ -165,6 +166,10 @@ app.post('/api/webhook', express.raw({ type: 'application/json' }), async (req, 
       phone: session.customer_details?.phone || null,
       relay: relayPoint(session),
     });
+    if (paid && !order.notified && mailer.enabled) {
+      // Alerte e-mail à la boutique, une seule fois par commande ; un échec ne fait pas rejouer l'événement.
+      if (await mailOrder(session)) upsertOrder({ id: session.id, notified: true });
+    }
     if (paid && !order.stockUpdated) {
       const alert = await decrementStock(session.id);
       upsertOrder({ id: session.id, stockUpdated: true, ...(alert ? { alert } : {}) });
@@ -176,6 +181,40 @@ app.post('/api/webhook', express.raw({ type: 'application/json' }), async (req, 
     res.status(500).send('Erreur de traitement, Stripe réessaiera.');
   }
 });
+
+const euro = (cents) => `${(cents / 100).toFixed(2).replace('.', ',')} €`;
+
+async function mailOrder(session) {
+  try {
+    const lines = await stripe.checkout.sessions.listLineItems(session.id, { limit: 100 });
+    const delivery = session.metadata?.delivery || 'home';
+    const ship = session.shipping_details || session.collected_information?.shipping_details;
+    const a = ship?.address;
+    const where = {
+      pickup: 'Remise en main propre à Perpignan (le client choisit son rendez-vous)',
+      relay: `Point relais Mondial Relay : ${relayPoint(session) || 'non précisé'}`,
+      home: 'Livraison à domicile',
+    }[delivery];
+    const text = [
+      `Nouvelle commande de ${session.customer_details?.name || 'un client'}`,
+      '',
+      ...lines.data.map((l) => `- ${l.description} × ${l.quantity} : ${euro(l.amount_total)}`),
+      `Total payé : ${euro(session.amount_total)} (livraison comprise : ${euro(session.total_details?.amount_shipping || 0)})`,
+      '',
+      `Livraison : ${where}`,
+      ...(a ? [`Adresse : ${ship.name || ''}, ${[a.line1, a.line2, a.postal_code, a.city, a.country].filter(Boolean).join(', ')}`] : []),
+      `E-mail du client : ${session.customer_details?.email || 'non fourni'}`,
+      `Téléphone : ${session.customer_details?.phone || 'non fourni'}`,
+      '',
+      `Référence : ${session.id}`,
+      'Détail dans l\'administration du site, onglet « Commandes ».',
+    ].join('\n');
+    return await mailer.notify({ subject: `Nouvelle commande : ${euro(session.amount_total)} (${session.customer_details?.name || 'client'})`, text });
+  } catch (err) {
+    console.error('E-mail de commande :', err.message);
+    return false;
+  }
+}
 
 // Retire du stock les articles d'une commande payée. Chaque article Stripe porte l'identifiant
 // du produit dans ses métadonnées (voir /api/checkout). Renvoie un message d'alerte si un
@@ -266,6 +305,12 @@ app.post('/api/rdv', (req, res) => {
   if (result.error) return res.status(409).json({ error: result.error });
   rdvHits.set(req.ip, [...hits, now]);
   console.log(`Nouveau rendez-vous ${result.booking.date} ${result.booking.time} : ${result.booking.name}`);
+  const b = result.booking;
+  mailer.notify({
+    subject: `Rendez-vous ${b.type === 'retrait' ? 'remise en main propre' : 'téléphonique'} : ${b.date} à ${b.time}`,
+    text: [`${b.name} a pris rendez-vous le ${b.date} à ${b.time}.`, '', `E-mail : ${b.email}`, `Téléphone : ${b.phone || 'non fourni'}`, ...(b.order ? [`Commande : ${b.order}`] : []), ...(b.note ? [`Précision : ${b.note}`] : [])].join('\n'),
+    replyTo: b.email,
+  });
   res.status(201).json({ ok: true, date: result.booking.date, time: result.booking.time });
 });
 
@@ -296,6 +341,7 @@ app.post('/api/contact', (req, res) => {
   fs.writeFileSync(tmp, JSON.stringify(list, null, 2));
   fs.renameSync(tmp, MESSAGES_FILE);
   console.log(`Nouveau message de contact de ${name}`);
+  mailer.notify({ subject: `Message de ${name} (formulaire de contact)`, text: `${message}\n\n— ${name}, ${email}\nVous pouvez répondre directement à ce courriel.`, replyTo: email });
   res.status(201).json({ ok: true });
 });
 
