@@ -13,7 +13,7 @@ const express = require('express');
 const multer = require('multer');
 const sharp = require('sharp');
 
-const SESSION_DAYS = 7;
+const SESSION_DAYS = 30;
 const MAX_ATTEMPTS = 5;
 const LOCK_MINUTES = 15;
 const COOKIE = 'admin_session';

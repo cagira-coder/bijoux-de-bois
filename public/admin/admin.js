@@ -70,6 +70,7 @@
           ? 'Choisissez le mot de passe qui protégera l\'administration de votre boutique (8 caractères minimum).'
           : 'Entrez votre mot de passe administrateur.'}</p>
         <div class="form">
+          <input class="sr-only" type="text" name="username" value="admin" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
           <div class="field">
             <label for="pw">Mot de passe</label>
             <input id="pw" type="password" autocomplete="${setup ? 'new-password' : 'current-password'}" required minlength="8" autofocus>
