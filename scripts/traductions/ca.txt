@@ -312,3 +312,5 @@ P123|Xapa rodona de metall blava amb lluna groga, acabat brillant, imperdible al
 P124|Xapa rodona de metall groga amb smiley, acabat brillant, imperdible al darrere. Perfecta per personalitzar una bossa o una jaqueta.
 P125|Xapa rodona de metall verda amb smiley i estrella groga, acabat brillant, imperdible al darrere. Perfecta per personalitzar una bossa o una jaqueta.
 J81|Inici
+J82|Novetats
+J83|Veure'n més

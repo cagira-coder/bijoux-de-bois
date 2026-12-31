@@ -220,7 +220,7 @@
     const categories = ['Tous', ...ordered.filter((c) => fromProducts.includes(c)), ...fromProducts.filter((c) => !ordered.includes(c))];
     const initial = categories.includes(requested) ? requested : 'Tous';
     filters.innerHTML = categories
-      .map((c) => `<button class="chip${c === initial ? ' is-active' : ''}" data-category="${escapeHtml(c)}">${escapeHtml(t(c))}</button>`)
+      .map((c) => `<button class="chip${c === initial ? ' is-active' : ''}" data-category="${escapeHtml(c)}">${escapeHtml(t(c === 'Tous' ? 'Nouveautés' : c))}</button>`)
       .join('');
 
     // Tranches de prix : seules celles qui contiennent des produits sont proposées.
@@ -236,23 +236,40 @@
     const priceBar = document.createElement('div');
     priceBar.className = 'filters filters--price';
     priceBar.setAttribute('aria-label', t('Filtrer par prix'));
-    priceBar.innerHTML = ranges.map((r, i) => `<button type="button" class="chip${i === 0 ? ' is-active' : ''}" data-range="${i}">${escapeHtml(t(r.label))}</button>`).join('');
+    priceBar.innerHTML = ranges.map((r, i) => `<button type="button" class="chip chip--special${i === 0 ? ' is-active' : ''}" data-range="${i}">${escapeHtml(t(r.label))}</button>`).join('');
     filters.after(priceBar);
 
+    // 50 articles à la fois. « Nouveautés » : les derniers ajoutés d'abord, puis l'ordre de la boutique.
+    const PAGE = 50;
+    let shown = PAGE;
     let category = initial;
     let range = ranges[0];
+    const more = document.createElement('div');
+    more.className = 'more';
+    grid.after(more);
     const render = () => {
-      const list = products.filter((p) => (category === 'Tous' || p.category === category) && inRange(p, range));
-      grid.innerHTML = list.length ? list.map(productCard).join('') : `<p class="empty">${t('Aucun produit pour ce choix.')}</p>`;
+      let list = products.filter((p) => (category === 'Tous' || p.category === category) && inRange(p, range));
+      if (category === 'Tous') {
+        const dated = list.filter((p) => p.addedAt).sort((a, b) => b.addedAt.localeCompare(a.addedAt));
+        list = [...dated, ...list.filter((p) => !p.addedAt)];
+      }
+      grid.innerHTML = list.length ? list.slice(0, shown).map(productCard).join('') : `<p class="empty">${t('Aucun produit pour ce choix.')}</p>`;
+      more.innerHTML = list.length > shown ? `<button type="button" class="btn btn--ghost btn--lg" data-more>${t('Voir plus')} (${list.length - shown})</button>` : '';
       applyFocus(grid);
     };
     render();
+    more.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-more]')) return;
+      shown += PAGE;
+      render();
+    });
 
     filters.addEventListener('click', (e) => {
       const chip = e.target.closest('[data-category]');
       if (!chip) return;
       $$('.chip', filters).forEach((c) => c.classList.toggle('is-active', c === chip));
       category = chip.dataset.category;
+      shown = PAGE;
       render();
     });
     priceBar.addEventListener('click', (e) => {
@@ -260,6 +277,7 @@
       if (!chip) return;
       $$('.chip', priceBar).forEach((c) => c.classList.toggle('is-active', c === chip));
       range = ranges[Number(chip.dataset.range)];
+      shown = PAGE;
       render();
     });
   }

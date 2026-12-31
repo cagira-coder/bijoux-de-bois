@@ -250,7 +250,7 @@ module.exports = function createAdminRouter({ catalog, categoryStore, stripe, da
     const list = catalog.all();
     const result = cleanProduct(req.body || {}, {});
     if (result.error) return res.status(400).json({ error: result.error });
-    const product = { id: uniqueId(slugify(result.product.name), new Set(list.map((p) => p.id))), ...result.product };
+    const product = { id: uniqueId(slugify(result.product.name), new Set(list.map((p) => p.id))), ...result.product, addedAt: new Date().toISOString() };
     catalog.save([...list, product]);
     res.status(201).json(product);
   });

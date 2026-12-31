@@ -6,6 +6,7 @@
   const LANGS = { fr: 'Français', es: 'Español', ca: 'Català', en: 'English', de: 'Deutsch', it: 'Italiano' };
   const LOCALES = { fr: 'fr-FR', es: 'es-ES', ca: 'ca-ES', en: 'en-GB', de: 'de-DE', it: 'it-IT' };
   const KEY = 'boutique-lang';
+  const FLAGS = { fr: 'fr', es: 'es', ca: 'ca', en: 'gb', de: 'de', it: 'it' };
   const known = (code) => Object.prototype.hasOwnProperty.call(LANGS, code);
 
   // Choix : ?lang=xx, sinon le choix déjà fait, sinon la langue du navigateur.
@@ -48,22 +49,56 @@
     }
   }
 
+  // Menu des langues avec drapeaux (une liste déroulante classique n'affiche pas d'images).
   function addSelector() {
     const nav = document.querySelector('.nav');
     if (!nav) return;
-    const select = document.createElement('select');
-    select.className = 'lang';
-    select.setAttribute('aria-label', t('Langue'));
-    for (const [code, name] of Object.entries(LANGS)) select.add(new Option(name, code, false, code === lang));
-    select.addEventListener('change', () => {
-      remember(select.value);
+    const flag = (code) => Object.assign(document.createElement('img'), { src: `/images/flags/${FLAGS[code]}.svg`, alt: '', width: 24, height: 16, className: 'lang__flag' });
+    const box = document.createElement('div');
+    box.className = 'lang';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'lang__btn';
+    button.setAttribute('aria-haspopup', 'listbox');
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-label', `${t('Langue')} : ${LANGS[lang]}`);
+    const name = Object.assign(document.createElement('span'), { className: 'lang__name', textContent: LANGS[lang] });
+    button.append(flag(lang), name, Object.assign(document.createElement('span'), { className: 'lang__caret', textContent: '▾' }));
+    const list = document.createElement('ul');
+    list.className = 'lang__list';
+    list.hidden = true;
+    list.setAttribute('role', 'listbox');
+    for (const [code, label] of Object.entries(LANGS)) {
+      const item = document.createElement('li');
+      const option = document.createElement('button');
+      option.type = 'button';
+      option.setAttribute('role', 'option');
+      option.setAttribute('aria-selected', String(code === lang));
+      option.dataset.lang = code;
+      option.append(flag(code), document.createTextNode(label));
+      item.append(option);
+      list.append(item);
+    }
+    const close = () => { list.hidden = true; button.setAttribute('aria-expanded', 'false'); };
+    button.addEventListener('click', () => {
+      list.hidden = !list.hidden;
+      button.setAttribute('aria-expanded', String(!list.hidden));
+    });
+    document.addEventListener('click', (e) => { if (!box.contains(e.target)) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { close(); button.focus(); } });
+    list.addEventListener('click', (e) => {
+      const option = e.target.closest('[data-lang]');
+      if (!option) return;
+      const code = option.dataset.lang;
+      remember(code);
       const url = new URL(location.href);
       url.searchParams.delete('lang');
       // Sans stockage local, le choix passe par l'adresse.
-      try { if (localStorage.getItem(KEY) !== select.value) url.searchParams.set('lang', select.value); } catch { url.searchParams.set('lang', select.value); }
+      try { if (localStorage.getItem(KEY) !== code) url.searchParams.set('lang', code); } catch { url.searchParams.set('lang', code); }
       location.replace(url);
     });
-    nav.append(select);
+    box.append(button, list);
+    nav.append(box);
   }
 
   const ready = (async () => {
