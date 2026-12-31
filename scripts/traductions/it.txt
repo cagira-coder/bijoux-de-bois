@@ -314,3 +314,267 @@ P125|Spilla tonda in metallo verde con smiley e stella gialla, finitura lucida, 
 J81|Home
 J82|Novità
 J83|Mostra altri
+K11|Portachiavi
+K12|Accessori capelli adulti
+K13|Accessori capelli bambini
+K14|Pride
+K15|Portamonete
+K16|Accessori moda
+K17|Piercing
+K18|Creazione di gioielli
+K19|Cucito
+P126|Collana fantasia
+P127|Collana fantasia con ciondoli. Catena in metallo, color bronzo. Ciondoli smaltati e con strass
+P128|Bracciale a più giri. Composto da 3 tubi di plastica riempiti di perline che danno un effetto brillante. Chiusura magnetica
+P129|Collana fantasia. Collana viola con rondelle di perline in legno e cubi a cuore in plastica. Girocollo: circa 45 cm
+P130|Sautoir fantasia
+P131|Sautoir fantasia. Perline in legno. Senza chiusura. Cordoncini in cotone cerato. Lunghezza: circa 31 cm
+P132|Portachiavi farfalla
+P133|Portachiavi farfalla in legno, con catenella e anello in metallo inossidabile.
+P134|Portachiavi topolino
+P135|Portachiavi topolino in legno, con moschettone e anello in metallo inossidabile.
+P136|Portachiavi o ciondolo per borsa
+P137|Grande portachiavi unicorno tutto in strass e tessuto. Catenella e anello in metallo dorato.
+P138|Portachiavi
+P139|Portachiavi con ciondoli in metallo colorato
+P140|Portamonete
+P141|Piccolo portamonete in tessuto morbido. Pratico grazie al manico che permette di portarlo al polso. Blu a pois multicolori. Dimensioni: 12,7 cm x 6,3 cm.
+P142|Piccolo portamonete in tessuto morbido. Pratico grazie al manico che permette di portarlo al polso. Colore fucsia a pois multicolori. Dimensioni: 12,7 cm x 6,3 cm.
+P143|Portamonete
+P144|Portamonete. Piccolo portamonete in tessuto morbido. Pratico grazie al manico che permette di portarlo al polso. Colore nero a pois multicolori. Dimensioni: 12,7 cm x 6,3 cm.
+P145|Piccolo portamonete in tessuto plastificato. Dimensioni: circa 12 cm x 9 cm. Dorato
+P146|Piccolo portamonete in tessuto plastificato. Dimensioni: circa 12 cm x 9 cm. Rosa chiaro
+P147|Piccolo portamonete in tessuto plastificato. Dimensioni: circa 12 cm x 9 cm. Blu
+P148|Piccolo portamonete in tessuto plastificato. Effetto satinato. Colore nero. Dimensioni: circa 12 cm x 9 cm.
+P149|Piccolo portamonete in tessuto plastificato. Effetto satinato. Colore bronzo. Dimensioni: circa 12 cm x 9 cm.
+P150|Portamonete in tessuto plastificato. Effetto satinato, motivi di rose in rilievo. Colore blu e argento. Dimensioni: circa 12 cm x 9 cm.
+P151|Portamonete in tessuto plastificato. Effetto satinato, motivi di rose in rilievo. Colore dorato. Dimensioni: circa 12 cm x 9 cm.
+P152|Portamonete in tessuto plastificato. Effetto satinato, motivi di rose in rilievo. Colore rosa chiaro e dorato. Dimensioni: circa 12 cm x 9 cm.
+P153|Portamonete. Piccolo portamonete in tessuto plastificato. Effetto satinato, motivi di rose in rilievo. Colore rosa scuro e dorato. Dimensioni: circa 12 cm x 9 cm.
+P154|Portamonete in tessuto plastificato. Effetto satinato, motivi di rose in rilievo. Colore argento. Dimensioni: circa 12 cm x 9 cm.
+P155|Portamonete in tessuto plastificato. Effetto satinato, motivi di rose in rilievo. Colore nero e argento. Dimensioni: circa 12 cm x 9 cm.
+P156|Orecchini composti da due ciondoli a stella in madreperla abalone.
+P157|Orecchini composti da due stelle in madreperla e due piccoli ciondoli in argento tibetano. Colore: arancione. Lunghezza totale: circa 3 cm
+P158|Bigiotteria. Orecchini composti da due perle ondulate in vetro e due leggeri ciondoli in resina color rame. Monachelle in metallo color rame.
+P159|Orecchini in metallo color rame. Ornati con due perle in vetro e due ciondoli in metallo color rame.
+P160|Bigiotteria. Orecchini in metallo color rame. Ornati con due perle in vetro e due ciondoli in metallo color rame.
+P161|Collana fantasia. Collana realizzata interamente con perline in legno di forme diverse e legno di cocco. Girocollo: circa 45 cm. Anche la chiusura è in legno
+P162|Collana fantasia. Collana realizzata interamente con perline in legno di forme diverse e perline di cocco. Girocollo: circa 45 cm. Anche la chiusura è in legno
+P163|Collana fantasia. Collana realizzata interamente con perline in legno di forme diverse. Girocollo: circa 45 cm. Anche la chiusura è in legno
+P164|Collana in metallo e legno. Modello unico.
+P165|Bella collana di sottili pendenti in madreperla e legno di cocco
+P166|Lunga collana di perline in legno e perline in vetro. Colori nero e dorato
+P167|collana fantasia
+P168|Lunga collana di perline in legno e perline in vetro. Colori naturali e dorato
+P169|Lunga collana di perline in legno e perline in vetro. Colori blu e dorato
+P170|Lunga collana di perline in legno e perline in vetro. Colori rosa e dorato
+P171|Lunga collana di perline in legno e perline in vetro. Colori viola e dorato
+P172|Collana fantasia
+P173|Lunga collana senza chiusura. Perline in legno, ciondolo in plastica e fili di cotone cerato. Lunghezza regolabile.
+P174|Collana, sautoir fantasia
+P175|Lungo sautoir di circa 1 metro. Tutto in perline in legno, di colori e dimensioni diversi
+P176|Collana di perline in legno e perline in acrilico. Misura del girocollo regolabile.
+P177|Collana realizzata interamente con perline in legno di varie dimensioni. Chiusura in metallo regolabile.
+P178|Lunga collana fantasia a più giri di perline in legno e legno di cocco
+P179|Collana fantasia. Collana di perline sintetiche. Senza chiusura. Cordoncini in cotone cerato. Lunghezza della collana: circa 32 cm.
+P180|Collana fantasia. Collana di perline sintetiche. Senza chiusura. Cordoncini in cotone cerato. Lunghezza della collana: circa 31 cm.
+P181|Piercing all'ombelico
+P182|Piercing all'ombelico con strass di cristallo. Barra curva (banana) in acciaio chirurgico 316L\n\n. Diametro della barra: 1,6 cm\n. Lunghezza della barra: 10 mm
+P183|Piercing all'ombelico UV. Acciaio chirurgico 316L. Stella. - Diametro della barra: 1,6 mm - Lunghezza della barra: 10 mm
+P184|Piercing all'ombelico. Barra curva (banana) in acciaio chirurgico 316L.\n\n. Diametro della barra: 1,6 cm\n. Lunghezza della barra: 10 mm
+P185|Piercing Rock attitude. Piercing all'ombelico. Barra curva (banana) in acciaio chirurgico 316L.\n\n. Diametro della barra: 1,6 cm\n. Lunghezza della barra: 10 mm
+P186|Piercing Rock attitude. Piercing all'ombelico. Barra curva (banana) in acciaio chirurgico 316L.\n\n. Diametro della barra: 1,6 cm\n. Lunghezza della barra: 10 mm
+P187|Piercing. Piercing all'ombelico. Acciaio chirurgico 316L. Rock attitude.
+P188|Piercing all'ombelico. Barra in acciaio chirurgico 316L.\n. Diametro della barra: 1,6 cm\n. Lunghezza della barra: 10 mm
+P189|Piercing all'ombelico. Acciaio chirurgico 316L. Logo e perla in acrilico. - Diametro della barra: 1,6 mm - Lunghezza della barra: 12 mm - Diametro della sfera: 5 mm - Diametro del logo: 10 mm
+P190|Lunga collana fantasia
+P191|Collana, sautoir di perline sintetiche nere. Si allaccia davanti con un nodo
+P192|Collana fantasia in metallo. Colore bronzo. Raffigura un polpo.
+P193|Collana farfalla in metallo invecchiato e strass. Raffigura una farfalla
+P194|Collana ornata da un ciondolo in pasta polimerica, lavorato a mano. Cordoncino in finta pelle scamosciata.
+P195|Collana in metallo dorato con ciondolo di strass
+P196|Collana a più fili. Perline sintetiche, cordoncini in finta pelle scamosciata e cotone cerato.
+P197|Graziosi orecchini pendenti in metallo color rame e strass, a forma di farfalla.
+P198|Orecchini a cerchio in metallo con borchie argentate.
+P199|Orecchini a forma di cuore. Metallo color rame e strass
+P200|Orecchini ornati da finte piume viola
+P201|Orecchini per orecchie forate. In metallo
+P202|Orecchini per orecchie forate. Iscrizione cinese che significa «amico». In metallo
+P203|Orecchini a forma di cuore. In metallo sottile inciso.
+P204|Fascia per capelli
+P205|Fascia in tessuto blu marino con motivi di uccelli. Stile vintage
+P206|Set accessori per capelli
+P207|Set di elastici, uno chouchou e due fermagli.
+P208|Cerchietto
+P209|Cerchietto rosso. Materiale morbido al tatto come il velluto. Per adolescenti e/o adulte
+P210|Cerchietto nero. Materiale morbido al tatto come il velluto. Per adolescenti e/o adulte
+P211|Set di fermagli
+P212|Set di due paia di fermagli neri ornati di strass
+P213|Fascia elastica in tessuto ornata da un grande fiocco molto femminile
+P214|Set di elastici
+P215|Set di elastici spessi in colori discreti tra nero, marrone e grigio.
+P216|Set di elastici chouchou
+P217|Set di elastici chouchou in colori discreti nelle sfumature del marrone
+P218|Elastico gioiello
+P219|Elastico gioiello, grazioso anche portato come bracciale.
+P220|Fascia elastica per capelli. Più file di perline
+P221|Fascia elastica per capelli in similpelle e catenella dorata.
+P222|Fascia rosa
+P223|Fascia per capelli. Banda di plastica colorata in rosa e nero. Con dentini per una migliore tenuta.
+P224|Fascia rossa
+P225|Fascia per capelli. Banda di plastica colorata in rosso e nero. Con dentini per una migliore tenuta.
+P226|Fascia verde
+P227|Fascia per capelli. Banda di plastica colorata in verde e nero. Con dentini per una migliore tenuta.
+P228|Fascia blu
+P229|Fascia per capelli. Banda di plastica colorata in blu e nero. Con dentini per una migliore tenuta.
+P230|Fascia viola
+P231|Fascia gialla
+P232|Fascia per capelli. Banda di plastica colorata in giallo e nero. Con dentini per una migliore tenuta.
+P233|Set di elastici fantasia
+P234|Set di elastici in colori pastello, alcuni ornati con fiocchi
+P235|Set di elastici spessi multicolori e fantasia
+P236|Set di chouchou
+P237|Set di elastici e chouchou in colori tenui
+P238|Set di elastici fantasia con fiori di plastica dai colori vivaci
+P239|Fascia elastica in tessuto a fiori ornata da un grazioso fiocco
+P240|Fascia in tessuto rosa chiaro ornata da un grazioso fiocco
+P241|Fascia elastica in tessuto rosso ornata da un grazioso fiocco rosso a pois bianchi
+P242|Set di chouchou fantasia
+P243|Set di 12 chouchou fantasia, nastri e orsetti
+P244|Set di elastici che si possono portare graziosamente anche al polso
+P245|Fermaglio
+P246|Grande fermaglio in metallo smaltato e strass
+P247|Portachiavi con pompon
+P248|Portachiavi con pompon unicorno. Finta pelliccia rosa pastello. Ciondolo, catenella e anello in metallo dorato
+P249|Portachiavi con pompon gatto. Finta pelliccia e tessuto in similpelle. Catenella e anello in metallo.
+P250|Portachiavi con pompon ballerina di danza classica. Finta pelliccia, strass di varie dimensioni.
+P251|Portachiavi gatto
+P252|Portachiavi gatto in tessuto ricoperto di glitter
+P253|Portachiavi kawaii
+P254|Portachiavi molto carino raffigurante un'anatra superkawaii
+P255|Portachiavi carino. Bambolina unicorno superkawaii
+P256|Portachiavi carino. Bambolina ape superkawaii
+P257|Portachiavi carino. Bambolina fatina dei denti superkawaii
+P258|Portachiavi carino. Bambolina meteo e arcobaleno superkawaii
+P259|Portachiavi carino. Bambolina astronauta superkawaii
+P260|Portachiavi specchio
+P261|Portachiavi magnetico che si apre. Con specchio all'interno. Ornato di strass. Venduto nella sua scatola. In acciaio inossidabile.
+P262|Portachiavi bambolina carina nelle sfumature del blu
+P263|Set di bracciali gummy
+P264|Set di 6 bracciali gummy. 2 viola, 2 neri e 2 rosa. Per adolescenti o polsi adulti piccoli. In gomma
+P265|Set di 6 bracciali gummy. Per adolescenti o polsi adulti piccoli. In plastica
+P266|Set di bracciali gummy
+P267|Set di 4 bracciali gummy. 2 bianchi, 2 neri. Per adolescenti o polsi adulti piccoli. In gomma
+P268|Set di 6 bracciali gummy. 3 blu, 3 bianchi. Per adolescenti o polsi adulti piccoli. In gomma
+P269|Set bracciali Italia
+P270|Set di 6 bracciali gummy nei colori dell'Italia. 2 verdi, 2 bianchi, 2 rossi. Per adolescenti o polsi adulti piccoli. In gomma
+P271|Set di bracciali gummy
+P272|Set di 6 bracciali gummy. 3 viola e 3 rosa. Per adolescenti o polsi adulti piccoli. In gomma
+P273|Set di 6 bracciali gummy arcobaleno. 1 rosso, 1 arancione, 1 giallo, 1 verde, 1 blu, 1 viola. Per adolescenti o polsi adulti piccoli. In gomma
+P274|Set bracciali rasta
+P275|Set di 3 bracciali gummy nei colori rasta. 1 verde, 1 giallo, 1 rosso. Per adolescenti o polsi adulti piccoli. In gomma
+P276|Bracciale asiatico
+P277|Bracciale a misura regolabile. Perline in porcellana e vetro.
+P278|Bracciale con ciondoli in metallo e resina argentata.
+P279|Bracciale con ciondoli in metallo e perline in vetro.
+P280|Bracciale a più giri. Di perline in vetro e fili all'uncinetto.
+P281|Bracciale di perline sintetiche. Montato su filo elastico
+P282|Bracciale a fascia di perline in plastica. Montato su filo elastico
+P283|Un bracciale a fascia di perline in plastica. Montato su filo elastico
+P284|Bracciale a fascia in similpelle
+P285|Bracciale a fascia in similpelle con glitter
+P286|Set di bracciali
+P287|Set di 2 bracciali rigidi in plastica. Ideale per un'adolescente.
+P288|Set di bracciali. Perline in vetro, plastica e legno. Montati su fili elastici. Rosso e bianco.
+P289|Bracciale di perline in vetro. Chiusura in metallo dorato.
+P290|Bracciale di perline in acrilico e polimero, montato su filo elastico
+P291|Bracciale in metallo invecchiato, finto bronzo. Grande strass rosso racchiuso in un cuore di metallo.
+P292|Collana di perline in legno. Girocollo regolabile.
+P293|Collana in metallo, strass e perline.
+P294|Collana montata su cordoncini di cotone, ornata da grosse perline in acrilico.
+P295|Collana a più fili. Perline in legno e vetro
+P296|Collana con ciondolo in plastica e argentato.
+P297|Girocollo a più fili di perline in vetro e legno, catenella regolabile per la chiusura.
+P298|Collana di rondelle di madreperla e cordoncino di cotone.
+P299|Collana di rondelle di madreperla e cordoncino di cotone.
+P300|Sautoir con catena sottile argentata e ciondolo a capsula in vetro con microsfere all'interno
+P301|Collana di grosse perline acriliche.
+P302|Lunga collana a più fili di perline in legno.
+P303|Lunga collana in legno di cocco.
+P304|Lunga collana in legno di cocco.
+P305|Collana in metallo leggero, perline in legno e acrilico trasparente di alta qualità.
+P306|Lungo sautoir senza chiusura. Modello unico. Di perline in acrilico e vetro.
+P307|Lungo sautoir senza chiusura di perline in legno e trottole in plastica. Modello unico
+P308|Collana di cordoncini di cotone cerato con ciondolo in vetro
+P309|Collana di perline di rocaille (vetro) blu e ciondolo in madreperla
+P310|Collana corta di perline in legno
+P311|Collana montata su cordoncino di cotone con perline in legno.
+P312|Lungo sautoir tutto di perline in legno.
+P313|Lungo sautoir tutto di perline in legno con conchiglia.
+P314|Portamonete combinato
+P315|Portamonete in tessuto con portacarte e taschino con cerniera. Il portamonete si chiude completamente con una cerniera.
+P316|Portamonete in similpelle con portacarte e taschino con cerniera. Il portamonete si chiude completamente con una cerniera.
+P317|Portamonete con apertura in metallo. Rivestimento plastificato.
+P318|Portamonete rotondo da 10 cm in tessuto con motivi di elefanti molto colorati.
+P319|Portamonete con apertura in metallo. Rivestimento plastificato. 10 cm x 8 cm escluso il gancio di apertura.
+P320|Portamonete con apertura in metallo. Rivestimento plastificato. 11 cm x 8,5 cm escluso il gancio di apertura.
+P321|Portamonete. Rivestimento plastificato.
+P322|Foulard
+P323|Foulard leggero sfumato dal giallo all'azzurro, con motivi di farfalle.
+P324|Foulard leggero sfumato dal grigio al rosa chiaro, con motivi di farfalle.
+P325|Foulard leggero con motivi floreali e colori vivaci.
+P326|Piccolo foulard trasparente blu. Con graziosa frangia.
+P327|Cintura 42/46
+P328|Cintura regolabile dalla 42 alla 46.
+P329|Spille per sciarpa
+P330|Set di 4 spille per sciarpa. Due in metallo argentato e due in metallo dorato.
+P331|Paio di mezzi guanti
+P332|Paio di mezzi guanti corti, arancione vivo.
+P333|Paio di mezzi guanti lunghi. Per adolescenti o donne.
+P334|Piercing al sopracciglio
+P335|Piercing al sopracciglio. Barra in acciaio chirurgico 316L. Anello da 1,2 mm. Sfera da 3 mm. Dimensione del cuore 7 mm x 7 mm.
+P336|Piercing al sopracciglio. Barra in acciaio chirurgico 316L. Diametro della barra: 1,2 cm
+P337|Piercing al sopracciglio. In acciaio chirurgico 316L.\n. Diametro della barra: 1,2 cm
+P338|Set di piercing alla lingua
+P339|Set di 2 piercing alla lingua. Barra in acciaio chirurgico 316L
+P340|Piercing all'ombelico. Barre e sfere in plastica
+P341|Piercing alla lingua
+P342|Piercing alla lingua. Acciaio chirurgico 316L.\n- Diametro della barra: 1,6 mm\n- Lunghezza della barra: 16 mm
+P343|Piercing alla lingua. Barra in acciaio chirurgico 316L
+P344|Set di perline in legno
+P345|Set di 60 perline in legno da 10 mm
+P346|Set di 45 perline in legno dipinte d'argento, nuove, da 14 mm
+P347|Set di 300 perline in legno multicolori da 6 mm
+P348|Set di 20 perline a goccia in legno da 1,80 cm x 8 mm
+P349|Set di 39 rondelle in legno da 7 mm a 15 mm
+P350|Set di 125 perline in legno da 5/7 mm
+P351|Set di 6 grosse perline in legno da 22 mm x 20 mm
+P352|Set di chiusure
+P353|Set di 10 chiusure a leva (toggle) in metallo
+P354|Bobina di nylon
+P355|Bobina da 25 metri di filo di nylon.
+P356|Set di 50 ciondoli
+P357|Set di 50 ciondoli a farfalla in metallo da 13 mm x 9 mm.
+P358|Set di grossi ciondoli
+P359|4 ciondoli o pendenti in metallo da 40 mm x 32 mm
+P360|Set di 115 bottoni
+P361|Set di 115 bottoni di dimensioni e colori diversi
+P362|Set di 19 bottoni
+P363|Set di 19 bottoni vintage di dimensioni, forme e colori diversi.
+P364|Set di 9 bottoni
+P365|Set di 9 bottoni vintage da 1 cm
+P366|Set di 20 bottoni
+P367|Set di 20 bottoni in madreperla da 1,5 cm
+P368|Set di 12 bottoni
+P369|Set di 12 bottoni da 1,8 cm
+P370|Set di 35 bottoni
+P371|Set di 35 bottoni da 1,4 cm
+P372|Set di 10 bottoni
+P373|Set di 10 bottoni da 2,5 cm
+P374|Set di 10 bottoni a fiore da 3 cm
+P375|Set di 10 bottoni da 2 cm
+P376|Set di 10 bottoni effetto marmorizzato da 2,50 cm
+P377|Set di 96 bottoni
+P378|Set di 96 bottoni in plastica di dimensioni diverse. Giallo e bianco.
+P379|Set di 123 bottoni
+P380|Set di 123 bottoni in plastica di dimensioni diverse.

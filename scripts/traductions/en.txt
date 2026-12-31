@@ -314,3 +314,267 @@ P125|Round green metal badge with smiley and yellow star, glossy finish, safety 
 J81|Home
 J82|New arrivals
 J83|Show more
+K11|Key rings
+K12|Hair accessories (adult)
+K13|Hair accessories (children)
+K14|Pride
+K15|Coin purses
+K16|Fashion accessories
+K17|Piercings
+K18|Jewellery making
+K19|Sewing
+P126|Fashion necklace
+P127|Fashion charm necklace. Bronze-tone metal chain. Enamelled charms and rhinestones
+P128|Multi-row bracelet. Made of 3 plastic tubes filled with beads for a sparkling effect. Magnetic clasp
+P129|Fashion necklace. Purple necklace of wooden rondelle beads and plastic heart cubes. Neck size: approx. 45 cm
+P130|Fashion long necklace
+P131|Fashion long necklace. Wooden beads. No clasp. Waxed cotton cords. Length: approx. 31 cm
+P132|Butterfly key ring
+P133|Wooden butterfly key ring, with chain and stainless steel ring.
+P134|Mouse key ring
+P135|Wooden mouse key ring, with clip and stainless steel ring.
+P136|Key ring or bag charm
+P137|Large unicorn key ring, all rhinestones and fabric. Gold-tone chain and ring.
+P138|Key ring
+P139|Key ring with coloured metal charms
+P140|Coin purse
+P141|Small coin purse in soft fabric. Handy strap to wear it on your wrist. Blue with multicoloured polka dots. Size: 12.7 cm x 6.3 cm.
+P142|Small coin purse in soft fabric. Handy strap to wear it on your wrist. Fuchsia with multicoloured polka dots. Size: 12.7 cm x 6.3 cm.
+P143|Coin purse
+P144|Coin purse. Small coin purse in soft fabric. Handy strap to wear it on your wrist. Black with multicoloured polka dots. Size: 12.7 cm x 6.3 cm.
+P145|Small coin purse in coated fabric. Size: approx. 12 cm x 9 cm. Gold
+P146|Small coin purse in coated fabric. Size: approx. 12 cm x 9 cm. Light pink
+P147|Small coin purse in coated fabric. Size: approx. 12 cm x 9 cm. Blue
+P148|Small coin purse in coated fabric. Satin effect. Colour: black. Size: approx. 12 cm x 9 cm.
+P149|Small coin purse in coated fabric. Satin effect. Colour: bronze. Size: approx. 12 cm x 9 cm.
+P150|Coin purse in coated fabric. Satin effect, embossed rose pattern. Colour: blue and silver. Size: approx. 12 cm x 9 cm.
+P151|Coin purse in coated fabric. Satin effect, embossed rose pattern. Colour: gold. Size: approx. 12 cm x 9 cm.
+P152|Coin purse in coated fabric. Satin effect, embossed rose pattern. Colour: light pink and gold. Size: approx. 12 cm x 9 cm.
+P153|Coin purse. Small coin purse in coated fabric. Satin effect, embossed rose pattern. Colour: dark pink and gold. Size: approx. 12 cm x 9 cm.
+P154|Coin purse in coated fabric. Satin effect, embossed rose pattern. Colour: silver. Size: approx. 12 cm x 9 cm.
+P155|Coin purse in coated fabric. Satin effect, embossed rose pattern. Colour: black and silver. Size: approx. 12 cm x 9 cm.
+P156|Earrings made of two abalone mother-of-pearl star charms.
+P157|Earrings made of two mother-of-pearl stars and two small Tibetan silver charms. Colour: orange. Total length: approx. 3 cm
+P158|Costume jewellery. Earrings made of two glass wave beads and two light copper-tone resin charms. Copper-tone metal hooks.
+P159|Copper-tone metal earrings. Decorated with two glass beads and two copper-tone metal charms.
+P160|Costume jewellery. Copper-tone metal earrings. Decorated with two glass beads and two copper-tone metal charms.
+P161|Fashion necklace. Made entirely of wooden beads in various shapes and coconut wood. Neck size: approx. 45 cm. Wooden clasp as well
+P162|Fashion necklace. Made entirely of wooden beads in various shapes and coconut beads. Neck size: approx. 45 cm. Wooden clasp as well
+P163|Fashion necklace. Made entirely of wooden beads in various shapes. Neck size: approx. 45 cm. Wooden clasp as well
+P164|Metal and wood necklace. One of a kind.
+P165|Pretty necklace of fine mother-of-pearl drops and coconut wood
+P166|Long necklace of wooden beads and glass beads. Black and gold
+P167|fashion necklace
+P168|Long necklace of wooden beads and glass beads. Natural colours and gold
+P169|Long necklace of wooden beads and glass beads. Blue and gold
+P170|Long necklace of wooden beads and glass beads. Pink and gold
+P171|Long necklace of wooden beads and glass beads. Purple and gold
+P172|Fashion necklace
+P173|Long necklace without clasp. Wooden beads, plastic pendant and waxed cotton cords. Adjustable length.
+P174|Necklace, fashion long necklace
+P175|Long necklace of about 1 metre. All wooden beads, in different colours and sizes
+P176|Necklace of wooden and acrylic beads. Adjustable neck size.
+P177|Necklace made entirely of wooden beads of various sizes. Adjustable metal clasp.
+P178|Long multi-row fashion necklace of wooden beads and coconut wood
+P179|Fashion necklace. Necklace of synthetic beads. No clasp. Waxed cotton cords. Necklace length: approx. 32 cm.
+P180|Fashion necklace. Necklace of synthetic beads. No clasp. Waxed cotton cords. Necklace length: approx. 31 cm.
+P181|Belly button piercing
+P182|Belly button piercing with crystal rhinestones. 316L surgical steel curved barbell\n\n. Bar diameter: 1.6 cm\n. Bar length: 10 mm
+P183|UV belly button piercing. 316L surgical steel. Star. - Bar diameter: 1.6 mm - Bar length: 10 mm
+P184|Belly button piercing. 316L surgical steel curved barbell.\n\n. Bar diameter: 1.6 cm\n. Bar length: 10 mm
+P185|Rock attitude piercings. Belly button piercing. 316L surgical steel curved barbell.\n\n. Bar diameter: 1.6 cm\n. Bar length: 10 mm
+P186|Rock attitude piercing. Belly button piercing. 316L surgical steel curved barbell.\n\n. Bar diameter: 1.6 cm\n. Bar length: 10 mm
+P187|Piercings. Belly button piercing. 316L surgical steel. Rock attitude.
+P188|Belly button piercing. 316L surgical steel bar.\n. Bar diameter: 1.6 cm\n. Bar length: 10 mm
+P189|Belly button piercing. 316L surgical steel. Logo and acrylic bead. - Bar diameter: 1.6 mm - Bar length: 12 mm - Ball diameter: 5 mm - Logo diameter: 10 mm
+P190|Fashion long necklace
+P191|Necklace, long necklace of black synthetic beads. Tied at the front with a knot
+P192|Fashion metal necklace. Bronze colour. Shaped like an octopus.
+P193|Butterfly necklace in antiqued metal and rhinestones. Shaped like a butterfly
+P194|Necklace with a hand-crafted polymer clay pendant. Faux suede cord.
+P195|Gold-tone metal necklace with rhinestone pendant
+P196|Multi-strand necklace. Synthetic beads, faux suede and waxed cotton cords.
+P197|Pretty dangling butterfly earrings in copper-tone metal and rhinestones.
+P198|Hoop earrings in metal with silver-tone studs.
+P199|Heart-shaped earrings. Copper-tone metal and rhinestones
+P200|Earrings decorated with purple faux feathers
+P201|Earrings for pierced ears. Metal
+P202|Earrings for pierced ears. Chinese inscription meaning “friend”. Metal
+P203|Heart-shaped earrings. Fine engraved metal.
+P204|Hair band
+P205|Navy blue fabric headband with bird pattern. Vintage style
+P206|Hair accessories set
+P207|Set of hair ties, a scrunchie and two hair clips.
+P208|Alice band
+P209|Red alice band. Soft velvet-like material. For teens and/or adults
+P210|Black alice band. Soft velvet-like material. For teens and/or adults
+P211|Set of hair clips
+P212|Set of two pairs of black hair clips decorated with rhinestones
+P213|Stretch fabric headband with a big, very girly bow
+P214|Set of hair ties
+P215|Set of thick hair ties in discreet colours: black, brown and grey.
+P216|Set of scrunchies
+P217|Set of scrunchies in discreet colours, in shades of brown
+P218|Jewel hair tie
+P219|Jewel hair tie, also pretty worn as a bracelet.
+P220|Stretch hair band. Multiple rows of beads
+P221|Stretch hair band in faux leather and gold-tone chain.
+P222|Pink headband
+P223|Hair band. Plastic band in pink and black. With teeth for a better hold.
+P224|Red headband
+P225|Hair band. Plastic band in red and black. With teeth for a better hold.
+P226|Green headband
+P227|Hair band. Plastic band in green and black. With teeth for a better hold.
+P228|Blue headband
+P229|Hair band. Plastic band in blue and black. With teeth for a better hold.
+P230|Purple headband
+P231|Yellow headband
+P232|Hair band. Plastic band in yellow and black. With teeth for a better hold.
+P233|Set of fancy hair ties
+P234|Set of pastel-coloured hair ties, some decorated with bows
+P235|Set of thick, multicoloured fancy hair ties
+P236|Set of scrunchies
+P237|Set of hair ties and scrunchies in soft colours
+P238|Set of fancy hair ties with brightly coloured plastic flowers
+P239|Stretch headband in floral fabric decorated with a pretty bow
+P240|Light pink fabric headband decorated with a pretty bow
+P241|Stretch headband in red fabric decorated with a pretty red bow with white polka dots
+P242|Set of fancy scrunchies
+P243|Set of 12 fancy scrunchies, ribbons and teddy bears
+P244|Set of hair ties that can also be worn prettily on the wrist
+P245|Hair clip
+P246|Large hair clip in enamelled metal and rhinestones
+P247|Pom-pom key ring
+P248|Unicorn pom-pom key ring. Pastel pink faux fur. Charm, chain and ring in gold-tone metal
+P249|Cat pom-pom key ring. Faux fur and faux leather fabric. Metal chain and ring.
+P250|Ballerina dancer pom-pom key ring. Faux fur, rhinestones in various sizes.
+P251|Cat key ring
+P252|Cat key ring in fabric covered with glitter
+P253|Kawaii key ring
+P254|Very cute key ring shaped like a super kawaii duck
+P255|Cute key ring. Super kawaii unicorn doll
+P256|Cute key ring. Super kawaii bee doll
+P257|Cute key ring. Super kawaii tooth fairy doll
+P258|Cute key ring. Super kawaii weather and rainbow doll
+P259|Cute key ring. Super kawaii astronaut doll
+P260|Mirror key ring
+P261|Magnetic key ring that opens. With a mirror inside. Decorated with rhinestones. Sold in its gift box. Stainless steel.
+P262|Cute doll key ring in shades of blue
+P263|Set of gummy bracelets
+P264|Set of 6 gummy bracelets. 2 purple, 2 black and 2 pink. For teens or small adult wrists. Rubber
+P265|Set of 6 gummy bracelets. For teens or small adult wrists. Plastic
+P266|Set of gummy bracelets
+P267|Set of 4 gummy bracelets. 2 white, 2 black. For teens or small adult wrists. Rubber
+P268|Set of 6 gummy bracelets. 3 blue, 3 white. For teens or small adult wrists. Rubber
+P269|Italy bracelet set
+P270|Set of 6 gummy bracelets in the colours of Italy. 2 green, 2 white, 2 red. For teens or small adult wrists. Rubber
+P271|Set of gummy bracelets
+P272|Set of 6 gummy bracelets. 3 purple and 3 pink. For teens or small adult wrists. Rubber
+P273|Set of 6 rainbow gummy bracelets. 1 red, 1 orange, 1 yellow, 1 green, 1 blue, 1 purple. For teens or small adult wrists. Rubber
+P274|Rasta bracelet set
+P275|Set of 3 gummy bracelets in rasta colours. 1 green, 1 yellow, 1 red. For teens or small adult wrists. Rubber
+P276|Asian-style bracelet
+P277|Adjustable bracelet. Porcelain and glass beads.
+P278|Charm bracelet in metal and silver-tone resin.
+P279|Metal charm bracelet with glass beads.
+P280|Multi-row bracelet. Glass beads and crocheted threads.
+P281|Bracelet of synthetic beads. On elastic thread
+P282|Cuff bracelet of plastic beads. On elastic thread
+P283|A cuff bracelet of plastic beads. On elastic thread
+P284|Faux leather cuff bracelet
+P285|Faux leather cuff bracelet with glitter
+P286|Set of bracelets
+P287|Set of 2 rigid plastic bangles. Ideal for a teenager.
+P288|Set of bracelets. Glass, plastic and wooden beads. On elastic threads. Red and white.
+P289|Glass bead bracelet. Gold-tone metal clasp.
+P290|Bracelet of acrylic and polymer beads, on elastic thread
+P291|Bracelet in antiqued metal, imitation bronze. Large red rhinestone set in a metal heart.
+P292|Necklace of wooden beads. Adjustable neck size.
+P293|Necklace of metal, rhinestones and beads.
+P294|Necklace on cotton cords, decorated with large acrylic beads.
+P295|Multi-strand necklace. Wooden and glass beads
+P296|Necklace with plastic and silver-tone pendant.
+P297|Multi-strand choker of glass and wooden beads, adjustable chain for the clasp.
+P298|Necklace of mother-of-pearl rondelles and cotton cord.
+P299|Necklace of mother-of-pearl rondelles and cotton cord.
+P300|Long necklace with fine silver-tone chain and a glass capsule pendant filled with micro beads
+P301|Necklace of large acrylic beads.
+P302|Long multi-strand necklace of wooden beads.
+P303|Long coconut wood necklace.
+P304|Long coconut wood necklace.
+P305|Necklace in lightweight metal, wooden beads and high-quality transparent acrylic.
+P306|Long necklace without clasp. One of a kind. Acrylic and glass beads.
+P307|Long necklace without clasp of wooden beads and plastic spinning-top beads. One of a kind
+P308|Necklace of waxed cotton cords with a glass pendant
+P309|Necklace of blue glass seed beads and a mother-of-pearl pendant
+P310|Short necklace of wooden beads
+P311|Necklace on cotton cord with wooden beads.
+P312|Long necklace, all wooden beads.
+P313|Long necklace, all wooden beads with a shell.
+P314|Combination purse
+P315|Fabric purse with card holder and a zipped pocket. The purse closes fully with a zip.
+P316|Faux leather purse with card holder and a zipped pocket. The purse closes fully with a zip.
+P317|Coin purse with metal clasp opening. Coated finish.
+P318|Round 10 cm fabric coin purse with very colourful elephant pattern.
+P319|Coin purse with metal clasp opening. Coated finish. 10 cm x 8 cm excluding clasp.
+P320|Coin purse with metal clasp opening. Coated finish. 11 cm x 8.5 cm excluding clasp.
+P321|Coin purse. Coated finish.
+P322|Scarf
+P323|Light scarf shading from yellow to light blue, with butterfly pattern.
+P324|Light scarf shading from grey to light pink, with butterfly pattern.
+P325|Light scarf with floral pattern in bright colours.
+P326|Small sheer blue scarf. With pretty fringe.
+P327|Belt 42/46
+P328|Adjustable belt from size 42 to 46.
+P329|Scarf pins
+P330|Set of 4 scarf pins. Two in silver-tone metal and two in gold-tone metal.
+P331|Pair of fingerless gloves
+P332|Pair of short fingerless gloves, bright orange.
+P333|Pair of long fingerless gloves. For teens or women.
+P334|Eyebrow piercing
+P335|Eyebrow piercing. 316L surgical steel bar. 1.2 mm ring. 3 mm ball. Heart size 7 mm x 7 mm.
+P336|Eyebrow piercing. 316L surgical steel bar. Bar diameter: 1.2 cm
+P337|Eyebrow piercing. 316L surgical steel.\n. Bar diameter: 1.2 cm
+P338|Set of tongue piercings
+P339|Set of 2 tongue piercings. 316L surgical steel bar
+P340|Belly button piercing. Plastic bars and balls
+P341|Tongue piercing
+P342|Tongue piercing. 316L surgical steel.\n- Bar diameter: 1.6 mm\n- Bar length: 16 mm
+P343|Tongue piercing. 316L surgical steel bar
+P344|Set of wooden beads
+P345|Set of 60 wooden beads, 10 mm
+P346|Set of 45 new silver-painted wooden beads, 14 mm
+P347|Set of 300 multicoloured wooden beads, 6 mm
+P348|Set of 20 wooden teardrop beads, 1.80 cm x 8 mm
+P349|Set of 39 wooden rondelle beads, 7 mm to 15 mm
+P350|Set of 125 wooden beads, 5/7 mm
+P351|Set of 6 large wooden beads, 22 mm x 20 mm
+P352|Set of clasps
+P353|Set of 10 metal toggle clasps
+P354|Reel of nylon
+P355|Reel of 25 metres of nylon thread.
+P356|Set of 50 charms
+P357|Set of 50 metal butterfly charms, 13 mm x 9 mm.
+P358|Set of large charms
+P359|4 metal charms or pendants, 40 mm x 32 mm
+P360|Set of 115 buttons
+P361|Set of 115 buttons in assorted sizes and colours
+P362|Set of 19 buttons
+P363|Set of 19 vintage buttons in assorted sizes, shapes and colours.
+P364|Set of 9 buttons
+P365|Set of 9 vintage buttons, 1 cm
+P366|Set of 20 buttons
+P367|Set of 20 mother-of-pearl buttons, 1.5 cm
+P368|Set of 12 buttons
+P369|Set of 12 buttons, 1.8 cm
+P370|Set of 35 buttons
+P371|Set of 35 buttons, 1.4 cm
+P372|Set of 10 buttons
+P373|Set of 10 buttons, 2.5 cm
+P374|Set of 10 flower buttons, 3 cm
+P375|Set of 10 buttons, 2 cm
+P376|Set of 10 marbled-effect buttons, 2.50 cm
+P377|Set of 96 buttons
+P378|Set of 96 plastic buttons in different sizes. Yellow and white.
+P379|Set of 123 buttons
+P380|Set of 123 plastic buttons in different sizes.

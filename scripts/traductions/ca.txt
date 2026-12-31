@@ -314,3 +314,267 @@ P125|Xapa rodona de metall verda amb smiley i estrella groga, acabat brillant, i
 J81|Inici
 J82|Novetats
 J83|Veure'n més
+K11|Clauers
+K12|Pentinat adults
+K13|Pentinat infants
+K14|Pride
+K15|Monederos
+K16|Accessoris de moda
+K17|Pírcings
+K18|Creació de joies
+K19|Costura
+P126|Collaret de fantasia
+P127|Collaret de fantasia amb penjolls. Cadena de metall, bronze. Penjolls esmaltats i amb estràs
+P128|Polsera de diverses voltes. Formada per 3 tubs de plàstic farcits de comptes que donen un efecte brillant. Tancament magnètic
+P129|Collaret de fantasia. Collaret violeta de comptes plans de fusta i cubs amb forma de cor de plàstic. Contorn de coll: aprox. 45 cm
+P130|Collaret llarg de fantasia
+P131|Collaret llarg de fantasia. Comptes de fusta. Sense tancament. Cordons de cotó encerat. Llargada: aprox. 31 cm
+P132|Clauer papallona
+P133|Clauer de papallona de fusta, cadeneta i anella de metall inoxidable.
+P134|Clauer ratolí
+P135|Clauer de ratolí de fusta, mosquetó i anella de metall inoxidable.
+P136|Clauer o penjoll per a bossa
+P137|Clauer gran d'unicorn, tot d'estràs i tela. Cadeneta i anella de metall daurat.
+P138|Clauer
+P139|Clauer amb penjolls de metall de colors
+P140|Monedero
+P141|Monedero petit de tela suau. Pràctic gràcies a l'ansa per portar-lo al canell. Blau amb llunars multicolors. Mides: 12,7 cm x 6,3 cm.
+P142|Monedero petit de tela suau. Pràctic gràcies a l'ansa per portar-lo al canell. Color fúcsia amb llunars multicolors. Mides: 12,7 cm x 6,3 cm.
+P143|Monedero
+P144|Monedero. Monedero petit de tela suau. Pràctic gràcies a l'ansa per portar-lo al canell. Color negre amb llunars multicolors. Mides: 12,7 cm x 6,3 cm.
+P145|Monedero petit de tela plastificada. Mides: aprox. 12 cm x 9 cm. Daurat
+P146|Monedero petit de tela plastificada. Mides: aprox. 12 cm x 9 cm. Rosa clar
+P147|Monedero petit de tela plastificada. Mides: aprox. 12 cm x 9 cm. Blau
+P148|Monedero petit de tela plastificada. Efecte setinat. Color negre. Mides: aprox. 12 cm x 9 cm.
+P149|Monedero petit de tela plastificada. Efecte setinat. Color bronze. Mides: aprox. 12 cm x 9 cm.
+P150|Monedero de tela plastificada. Efecte setinat, motius de roses en relleu. Color blau i platejat. Mides: aprox. 12 cm x 9 cm.
+P151|Monedero de tela plastificada. Efecte setinat, motius de roses en relleu. Color daurat. Mides: aprox. 12 cm x 9 cm.
+P152|Monedero de tela plastificada. Efecte setinat, motius de roses en relleu. Color rosa clar i daurat. Mides: aprox. 12 cm x 9 cm.
+P153|Monedero. Monedero petit de tela plastificada. Efecte setinat, motius de roses en relleu. Color rosa fosc i daurat. Mides: aprox. 12 cm x 9 cm.
+P154|Monedero de tela plastificada. Efecte setinat, motius de roses en relleu. Color platejat. Mides: aprox. 12 cm x 9 cm.
+P155|Monedero de tela plastificada. Efecte setinat, motius de roses en relleu. Color negre i platejat. Mides: aprox. 12 cm x 9 cm.
+P156|Arracades formades per dos penjolls d'estrella de nacre d'orella de mar.
+P157|Arracades formades per dues estrelles de nacre i dos petits penjolls de plata tibetana. Color: taronja. Llargada total: aprox. 3 cm
+P158|Bijuteria. Arracades formades per dos comptes de vidre ondulat i dos lleugers penjolls de resina coure. Ganxos de metall coure.
+P159|Arracades de metall coure. Ornades amb dos comptes de vidre i dos penjolls de metall coure.
+P160|Bijuteria. Arracades de metall coure. Ornades amb dos comptes de vidre i dos penjolls de metall coure.
+P161|Collaret de fantasia. Collaret fet totalment amb comptes de fusta de formes diverses i fusta de coco. Contorn de coll: aprox. 45 cm. Tancament també de fusta
+P162|Collaret de fantasia. Collaret fet totalment amb comptes de fusta de formes diverses i comptes de coco. Contorn de coll: aprox. 45 cm. Tancament també de fusta
+P163|Collaret de fantasia. Collaret fet totalment amb comptes de fusta de formes diverses. Contorn de coll: aprox. 45 cm. Tancament també de fusta
+P164|Collaret de metall i fusta. Model únic.
+P165|Bonic collaret de fins penjolls de nacre i fusta de coco
+P166|Collaret llarg de comptes de fusta i de vidre. Colors negre i daurat
+P167|collaret de fantasia
+P168|Collaret llarg de comptes de fusta i de vidre. Colors naturals i daurat
+P169|Collaret llarg de comptes de fusta i de vidre. Colors blau i daurat
+P170|Collaret llarg de comptes de fusta i de vidre. Colors rosa i daurat
+P171|Collaret llarg de comptes de fusta i de vidre. Colors violeta i daurat
+P172|Collaret de fantasia
+P173|Collaret llarg sense tancament. Comptes de fusta, penjoll de plàstic i fils de cotó encerat. Llargada ajustable.
+P174|Collaret, collaret llarg de fantasia
+P175|Collaret llarg d'aproximadament 1 metre. Tot de comptes de fusta, de colors i mides diferents
+P176|Collaret de comptes de fusta i acrílic. Talla de coll ajustable.
+P177|Collaret fet enterament amb comptes de fusta de diverses mides. Tancament de metall ajustable.
+P178|Collaret llarg de fantasia de diverses voltes amb comptes de fusta i fusta de coco
+P179|Collaret de fantasia. Collaret de comptes sintètics. Sense tancament. Cordons de cotó encerat. Llargada del collaret: aprox. 32 cm.
+P180|Collaret de fantasia. Collaret de comptes sintètics. Sense tancament. Cordons de cotó encerat. Llargada del collaret: aprox. 31 cm.
+P181|Pírcing de melic
+P182|Pírcing de melic amb estràs de cristall. Barra corba (banana) d'acer quirúrgic 316L\n\n. Diàmetre de la barra: 1,6 cm\n. Llargada de la barra: 10 mm
+P183|Pírcing de melic UV. Acer quirúrgic 316L. Estrella. - Diàmetre de la barra: 1,6 mm - Llargada de la barra: 10 mm
+P184|Pírcing de melic. Barra corba (banana) d'acer quirúrgic 316L.\n\n. Diàmetre de la barra: 1,6 cm\n. Llargada de la barra: 10 mm
+P185|Pírcings Rock attitude. Pírcing de melic. Barra corba (banana) d'acer quirúrgic 316L.\n\n. Diàmetre de la barra: 1,6 cm\n. Llargada de la barra: 10 mm
+P186|Pírcing Rock attitude. Pírcing de melic. Barra corba (banana) d'acer quirúrgic 316L.\n\n. Diàmetre de la barra: 1,6 cm\n. Llargada de la barra: 10 mm
+P187|Pírcings. Pírcing de melic. Acer quirúrgic 316L. Rock attitude.
+P188|Pírcing de melic. Barra d'acer quirúrgic 316L.\n. Diàmetre de la barra: 1,6 cm\n. Llargada de la barra: 10 mm
+P189|Pírcing de melic. Acer quirúrgic 316L. Logotip i bola d'acrílic. - Diàmetre de la barra: 1,6 mm - Llargada de la barra: 12 mm - Diàmetre de la bola: 5 mm - Diàmetre del logotip: 10 mm
+P190|Collaret llarg de fantasia
+P191|Collaret llarg de comptes sintètics negres. Es lliga al davant amb un nus
+P192|Collaret de fantasia de metall. Color bronze. Representa un pop.
+P193|Collaret de papallona de metall envellit i estràs. Representa una papallona
+P194|Collaret ornat amb un penjoll de pasta polimèrica, treballat a mà. Cordó de fals antelina.
+P195|Collaret de metall daurat amb penjoll d'estràs
+P196|Collaret de diverses voltes. Comptes sintètics, cordons de fals antelina i cotó encerat.
+P197|Boniques arracades penjants de metall coure i estràs, en forma de papallona.
+P198|Arracades de cèrcol de metall amb punxes platejades.
+P199|Arracades en forma de cor. Metall coure i estràs
+P200|Arracades ornades amb plomes falses violeta
+P201|Arracades per a orelles foradades. De metall
+P202|Arracades per a orelles foradades. Inscripció xinesa que vol dir «amic». De metall
+P203|Arracades en forma de cor. De metall fi gravat.
+P204|Cinta per als cabells
+P205|Cinta de tela blau marí amb motius d'ocells. Estil vintage
+P206|Lot d'accessoris per als cabells
+P207|Conjunt de gomes elàstiques, una cuaire de tela i dues passadores.
+P208|Diadema
+P209|Diadema vermella. Material suau al tacte, com el vellut. Per a adolescents i/o adultes
+P210|Diadema negra. Material suau al tacte, com el vellut. Per a adolescents i/o adultes
+P211|Lot de passadores
+P212|Lot de dos parells de passadores negres ornades amb estràs
+P213|Cinta elàstica de tela ornada amb un gran llaç molt femení
+P214|Lot de gomes elàstiques
+P215|Lot de gomes elàstiques gruixudes de colors discrets entre negre, marró i gris.
+P216|Lot de cuaires de tela
+P217|Lot de cuaires de tela de colors discrets en tons marrons
+P218|Goma joia
+P219|Goma joia, també bonica portada com a polsera.
+P220|Cinta elàstica per als cabells. Diverses voltes de comptes
+P221|Cinta elàstica per als cabells de pell sintètica i cadeneta daurada.
+P222|Cinta rosa
+P223|Cinta per als cabells. Banda de plàstic de color rosa i negre. Amb punxes per sostenir millor.
+P224|Cinta vermella
+P225|Cinta per als cabells. Banda de plàstic de color vermell i negre. Amb punxes per sostenir millor.
+P226|Cinta verda
+P227|Cinta per als cabells. Banda de plàstic de color verd i negre. Amb punxes per sostenir millor.
+P228|Cinta blava
+P229|Cinta per als cabells. Banda de plàstic de color blau i negre. Amb punxes per sostenir millor.
+P230|Cinta violeta
+P231|Cinta groga
+P232|Cinta per als cabells. Banda de plàstic de color groc i negre. Amb punxes per sostenir millor.
+P233|Lot de gomes de fantasia
+P234|Lot de gomes de colors pastel, algunes ornades amb llaços
+P235|Lot de gomes gruixudes multicolors i de fantasia
+P236|Lot de cuaires de tela
+P237|Lot de gomes i cuaires de tela de colors suaus
+P238|Lot de gomes de fantasia amb flors de plàstic de colors vius
+P239|Cinta elàstica de tela de flors ornada amb un bonic llaç
+P240|Cinta de tela rosa clar ornada amb un bonic llaç
+P241|Cinta elàstica de tela vermella ornada amb un bonic llaç vermell de llunars blancs
+P242|Lot de cuaires de tela de fantasia
+P243|Lot de 12 cuaires de tela de fantasia, cintes i ossets
+P244|Lot de gomes que també es poden portar al canell
+P245|Passadora
+P246|Passadora gran de metall esmaltat i estràs
+P247|Clauer de borla
+P248|Clauer de borla d'unicorn. Pell sintètica rosa pastel. Penjoll, cadeneta i anella de metall daurat
+P249|Clauer de borla de gat. Pell sintètica i tela de pell sintètica. Cadeneta i anella de metall.
+P250|Clauer de borla de ballarina de ballet. Pell sintètica, estràs de diverses mides.
+P251|Clauer gat
+P252|Clauer de gat de tela cobert de purpurina
+P253|Clauer kawaii
+P254|Clauer molt mono que representa un ànec superkawaii
+P255|Clauer mono. Nina unicorn superkawaii
+P256|Clauer mono. Nina abella superkawaii
+P257|Clauer mono. Nina Ratolí Pérez superkawaii
+P258|Clauer mono. Nina del temps i arc de Sant Martí superkawaii
+P259|Clauer mono. Nina astronauta superkawaii
+P260|Clauer mirall
+P261|Clauer magnètic que s'obre. Amb mirall a l'interior. Ornat amb estràs. Es ven en el seu estoig. D'acer inoxidable.
+P262|Clauer de nina mona en tons blaus
+P263|Lot de polseres gummy
+P264|Lot de 6 polseres gummy. 2 violetes, 2 negres i 2 roses. Per a adolescents o canells adults petits. De cautxú
+P265|Lot de 6 polseres gummy. Per a adolescents o canells adults petits. De plàstic
+P266|Lot de polseres gummy
+P267|Lot de 4 polseres gummy. 2 blanques, 2 negres. Per a adolescents o canells adults petits. De cautxú
+P268|Lot de 6 polseres gummy. 3 blaves, 3 blanques. Per a adolescents o canells adults petits. De cautxú
+P269|Lot de polseres Itàlia
+P270|Lot de 6 polseres gummy amb els colors d'Itàlia. 2 verdes, 2 blanques, 2 vermelles. Per a adolescents o canells adults petits. De cautxú
+P271|Lot de polseres gummy
+P272|Lot de 6 polseres gummy. 3 violetes i 3 roses. Per a adolescents o canells adults petits. De cautxú
+P273|Lot de 6 polseres gummy arc de Sant Martí. 1 vermella, 1 taronja, 1 groga, 1 verda, 1 blava, 1 violeta. Per a adolescents o canells adults petits. De cautxú
+P274|Lot de polseres rasta
+P275|Lot de 3 polseres gummy amb els colors rasta. 1 verda, 1 groga, 1 vermella. Per a adolescents o canells adults petits. De cautxú
+P276|Polsera asiàtica
+P277|Polsera de talla ajustable. Comptes de porcellana i de vidre.
+P278|Polsera amb penjolls de metall i resina platejada.
+P279|Polsera amb penjolls de metall i comptes de vidre.
+P280|Polsera de diverses voltes. De comptes de vidre i fils de ganxet.
+P281|Polsera de comptes sintètics. Muntada en fil elàstic
+P282|Polsera ampla de comptes de plàstic. Muntada en fil elàstic
+P283|Una polsera ampla de comptes de plàstic. Muntada en fil elàstic
+P284|Polsera ampla de pell sintètica
+P285|Polsera ampla de pell sintètica amb purpurina
+P286|Lot de polseres
+P287|Lot de 2 polseres de plàstic rígid. Ideal per a una adolescent.
+P288|Lot de polseres. Comptes de vidre, plàstic i fusta. Muntades en fils elàstics. Vermell i blanc.
+P289|Polsera de comptes de vidre. Tancament de metall daurat.
+P290|Polsera de comptes d'acrílic i polímer, muntada en fil elàstic
+P291|Polsera de metall envellit, imitació bronze. Gran estràs vermell engastat en un cor de metall.
+P292|Collaret de comptes de fusta. Contorn de coll ajustable.
+P293|Collaret de metall, estràs i comptes.
+P294|Collaret muntat en cordons de cotó, ornat amb comptes grans d'acrílic.
+P295|Collaret de diverses voltes. Comptes de fusta i de vidre
+P296|Collaret amb penjoll de plàstic i platejat.
+P297|Gargantilla de diverses voltes de comptes de vidre i fusta, cadeneta ajustable per al tancament.
+P298|Collaret de rodanxes de nacre i cordó de cotó.
+P299|Collaret de rodanxes de nacre i cordó de cotó.
+P300|Collaret llarg de cadena fina platejada i penjoll de càpsula de vidre amb microboletes a l'interior
+P301|Collaret de comptes grans d'acrílic.
+P302|Collaret llarg de diverses voltes de comptes de fusta.
+P303|Collaret llarg de fusta de coco.
+P304|Collaret llarg de fusta de coco.
+P305|Collaret de metall lleuger, comptes de fusta i acrílic transparent d'alta qualitat.
+P306|Collaret llarg sense tancament. Model únic. De comptes d'acrílic i de vidre.
+P307|Collaret llarg sense tancament de comptes de fusta i baldufes de plàstic. Model únic
+P308|Collaret de cordons de cotó encerat amb penjoll de vidre
+P309|Collaret de rocalla (vidre) blava i penjoll de nacre
+P310|Collaret curt de comptes de fusta
+P311|Collaret muntat en cordó de cotó amb comptes de fusta.
+P312|Collaret llarg tot de comptes de fusta.
+P313|Collaret llarg tot de comptes de fusta amb petxina.
+P314|Monedero combinat
+P315|Monedero de tela amb targeter i butxaca amb cremallera. El monedero es tanca del tot amb una cremallera.
+P316|Monedero de pell sintètica amb targeter i butxaca amb cremallera. El monedero es tanca del tot amb una cremallera.
+P317|Monedero amb obertura de metall. Recobriment plastificat.
+P318|Monedero rodó de 10 cm de tela amb motius d'elefants molt colorits.
+P319|Monedero amb obertura de metall. Recobriment plastificat. 10 cm x 8 cm sense comptar el tancament.
+P320|Monedero amb obertura de metall. Recobriment plastificat. 11 cm x 8,5 cm sense comptar el tancament.
+P321|Monedero. Recobriment plastificat.
+P322|Mocador de coll
+P323|Mocador de coll lleuger degradat de groc a blau clar, amb motius de papallones.
+P324|Mocador de coll lleuger degradat de gris a rosa clar, amb motius de papallones.
+P325|Mocador de coll lleuger amb motius florals i colors vius.
+P326|Mocador de coll petit transparent blau. Amb bonic serrell.
+P327|Cinturó 42/46
+P328|Cinturó ajustable de la talla 42 a la 46.
+P329|Agulles per a bufanda
+P330|Lot de 4 agulles per a bufanda. Dues de metall platejat i dues de metall daurat.
+P331|Parell de mitenes
+P332|Parell de mitenes curtes, taronja viu.
+P333|Parell de mitenes llargues. Per a adolescents o dones.
+P334|Pírcing de cella
+P335|Pírcing de cella. Barra d'acer quirúrgic 316L. Anella d'1,2 mm. Bola de 3 mm. Mida del cor: 7 mm x 7 mm.
+P336|Pírcing de cella. Barra d'acer quirúrgic 316L. Diàmetre de la barra: 1,2 cm
+P337|Pírcing de cella. D'acer quirúrgic 316L.\n. Diàmetre de la barra: 1,2 cm
+P338|Lot de pírcings de llengua
+P339|Lot de 2 pírcings de llengua. Barra d'acer quirúrgic 316L
+P340|Pírcing de melic. Barres i boles de plàstic
+P341|Pírcing de llengua
+P342|Pírcing de llengua. Acer quirúrgic 316L.\n- Diàmetre de la barra: 1,6 mm\n- Llargada de la barra: 16 mm
+P343|Pírcing de llengua. Barra d'acer quirúrgic 316L
+P344|Lot de comptes de fusta
+P345|Lot de 60 comptes de fusta de 10 mm
+P346|Lot de 45 comptes de fusta pintats de platejat, nous, de 14 mm
+P347|Lot de 300 comptes de fusta multicolors de 6 mm
+P348|Lot de 20 comptes de fusta en forma de gota d'1,80 cm x 8 mm
+P349|Lot de 39 comptes plans de fusta de 7 mm a 15 mm
+P350|Lot de 125 comptes de fusta de 5/7 mm
+P351|Lot de 6 comptes grossos de fusta de 22 mm x 20 mm
+P352|Lot de tancaments
+P353|Lot de 10 tancaments de palanca (toggle) de metall
+P354|Bobina de niló
+P355|Bobina de 25 metres de fil de niló.
+P356|Lot de 50 penjolls
+P357|Lot de 50 penjolls de papallona de metall de 13 mm x 9 mm.
+P358|Lot de penjolls grans
+P359|4 penjolls de metall de 40 mm x 32 mm
+P360|Lot de 115 botons
+P361|Lot de 115 botons de mides i colors diversos
+P362|Lot de 19 botons
+P363|Lot de 19 botons vintage de mides, formes i colors diversos.
+P364|Lot de 9 botons
+P365|Lot de 9 botons vintage d'1 cm
+P366|Lot de 20 botons
+P367|Lot de 20 botons de nacre d'1,5 cm
+P368|Lot de 12 botons
+P369|Lot de 12 botons d'1,8 cm
+P370|Lot de 35 botons
+P371|Lot de 35 botons d'1,4 cm
+P372|Lot de 10 botons
+P373|Lot de 10 botons de 2,5 cm
+P374|Lot de 10 botons de flor de 3 cm
+P375|Lot de 10 botons de 2 cm
+P376|Lot de 10 botons amb efecte jaspiat de 2,50 cm
+P377|Lot de 96 botons
+P378|Lot de 96 botons de plàstic de mides diferents. Groc i blanc.
+P379|Lot de 123 botons
+P380|Lot de 123 botons de plàstic de mides diferents.

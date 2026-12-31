@@ -314,3 +314,267 @@ P125|Runder grüner Metallbutton mit Smiley und gelbem Stern, glänzend, Sicherh
 J81|Startseite
 J82|Neuheiten
 J83|Mehr anzeigen
+K11|Schlüsselanhänger
+K12|Haarschmuck Erwachsene
+K13|Haarschmuck Kinder
+K14|Pride
+K15|Geldbörsen
+K16|Modeaccessoires
+K17|Piercings
+K18|Schmuckherstellung
+K19|Nähen
+P126|Modekette
+P127|Modekette mit Anhängern. Metallkette, bronzefarben. Emaillierte Anhänger und Strasssteine
+P128|Mehrreihiges Armband. Besteht aus 3 mit Perlen gefüllten Kunststoffröhrchen, die einen glänzenden Effekt erzeugen. Magnetverschluss
+P129|Modekette. Lila Kette aus Holz-Rondellperlen und Herzwürfeln aus Kunststoff. Halsumfang: ca. 45 cm
+P130|Lange Modekette
+P131|Lange Modekette. Holzperlen. Ohne Verschluss. Gewachste Baumwollbänder. Länge: ca. 31 cm
+P132|Schmetterling-Schlüsselanhänger
+P133|Schlüsselanhänger Schmetterling aus Holz, mit Kettchen und Ring aus Edelstahl.
+P134|Maus-Schlüsselanhänger
+P135|Schlüsselanhänger Maus aus Holz, mit Karabiner und Ring aus Edelstahl.
+P136|Schlüssel- oder Taschenanhänger
+P137|Großer Einhorn-Schlüsselanhänger, ganz aus Strass und Stoff. Kettchen und Ring aus goldfarbenem Metall.
+P138|Schlüsselanhänger
+P139|Schlüsselanhänger mit bunten Metallanhängern
+P140|Geldbörse
+P141|Kleine Geldbörse aus weichem Stoff. Praktisch dank der Schlaufe, mit der man sie am Handgelenk tragen kann. Blau mit bunten Punkten. Maße: 12,7 cm x 6,3 cm.
+P142|Kleine Geldbörse aus weichem Stoff. Praktisch dank der Schlaufe, mit der man sie am Handgelenk tragen kann. Fuchsia mit bunten Punkten. Maße: 12,7 cm x 6,3 cm.
+P143|Geldbörse
+P144|Geldbörse. Kleine Geldbörse aus weichem Stoff. Praktisch dank der Schlaufe, mit der man sie am Handgelenk tragen kann. Schwarz mit bunten Punkten. Maße: 12,7 cm x 6,3 cm.
+P145|Kleine Geldbörse aus beschichtetem Stoff. Maße: ca. 12 cm x 9 cm. Gold
+P146|Kleine Geldbörse aus beschichtetem Stoff. Maße: ca. 12 cm x 9 cm. Hellrosa
+P147|Kleine Geldbörse aus beschichtetem Stoff. Maße: ca. 12 cm x 9 cm. Blau
+P148|Kleine Geldbörse aus beschichtetem Stoff. Satin-Effekt. Farbe: Schwarz. Maße: ca. 12 cm x 9 cm.
+P149|Kleine Geldbörse aus beschichtetem Stoff. Satin-Effekt. Farbe: Bronze. Maße: ca. 12 cm x 9 cm.
+P150|Geldbörse aus beschichtetem Stoff. Satin-Effekt, Rosenmuster in Relief. Farbe: Blau und Silber. Maße: ca. 12 cm x 9 cm.
+P151|Geldbörse aus beschichtetem Stoff. Satin-Effekt, Rosenmuster in Relief. Farbe: Gold. Maße: ca. 12 cm x 9 cm.
+P152|Geldbörse aus beschichtetem Stoff. Satin-Effekt, Rosenmuster in Relief. Farbe: Hellrosa und Gold. Maße: ca. 12 cm x 9 cm.
+P153|Geldbörse. Kleine Geldbörse aus beschichtetem Stoff. Satin-Effekt, Rosenmuster in Relief. Farbe: Dunkelrosa und Gold. Maße: ca. 12 cm x 9 cm.
+P154|Geldbörse aus beschichtetem Stoff. Satin-Effekt, Rosenmuster in Relief. Farbe: Silber. Maße: ca. 12 cm x 9 cm.
+P155|Geldbörse aus beschichtetem Stoff. Satin-Effekt, Rosenmuster in Relief. Farbe: Schwarz und Silber. Maße: ca. 12 cm x 9 cm.
+P156|Ohrringe aus zwei Sternanhängern aus Abalone-Perlmutt.
+P157|Ohrringe aus zwei Perlmutt-Sternen und zwei kleinen Anhängern aus tibetischem Silber. Farbe: Orange. Gesamtlänge: ca. 3 cm
+P158|Modeschmuck. Ohrringe aus zwei gewellten Glasperlen und zwei leichten Anhängern aus kupferfarbenem Harz. Ohrhaken aus kupferfarbenem Metall.
+P159|Ohrringe aus kupferfarbenem Metall. Verziert mit zwei Glasperlen und zwei Anhängern aus kupferfarbenem Metall.
+P160|Modeschmuck. Ohrringe aus kupferfarbenem Metall. Verziert mit zwei Glasperlen und zwei Anhängern aus kupferfarbenem Metall.
+P161|Modekette. Kette ganz aus Holzperlen in verschiedenen Formen und Kokosholz. Halsumfang: ca. 45 cm. Verschluss ebenfalls aus Holz
+P162|Modekette. Kette ganz aus Holzperlen in verschiedenen Formen und Kokosperlen. Halsumfang: ca. 45 cm. Verschluss ebenfalls aus Holz
+P163|Modekette. Kette ganz aus Holzperlen in verschiedenen Formen. Halsumfang: ca. 45 cm. Verschluss ebenfalls aus Holz
+P164|Kette aus Metall und Holz. Unikat.
+P165|Hübsche Kette aus feinen Perlmutt-Anhängern und Kokosholz
+P166|Lange Kette aus Holzperlen und Glasperlen. Farben Schwarz und Gold
+P167|Modekette
+P168|Lange Kette aus Holzperlen und Glasperlen. Naturfarben und Gold
+P169|Lange Kette aus Holzperlen und Glasperlen. Farben Blau und Gold
+P170|Lange Kette aus Holzperlen und Glasperlen. Farben Rosa und Gold
+P171|Lange Kette aus Holzperlen und Glasperlen. Farben Lila und Gold
+P172|Modekette
+P173|Lange Kette ohne Verschluss. Holzperlen, Kunststoffanhänger und gewachste Baumwollfäden. Länge verstellbar.
+P174|Kette, lange Modekette
+P175|Lange Kette von etwa 1 Meter. Ganz aus Holzperlen in verschiedenen Farben und Größen
+P176|Kette aus Holz- und Acrylperlen. Halsumfang verstellbar.
+P177|Kette ganz aus Holzperlen in verschiedenen Größen. Verstellbarer Metallverschluss.
+P178|Lange mehrreihige Modekette aus Holzperlen und Kokosholz
+P179|Modekette. Kette aus synthetischen Perlen. Ohne Verschluss. Gewachste Baumwollbänder. Länge der Kette: ca. 32 cm.
+P180|Modekette. Kette aus synthetischen Perlen. Ohne Verschluss. Gewachste Baumwollbänder. Länge der Kette: ca. 31 cm.
+P181|Bauchnabelpiercing
+P182|Bauchnabelpiercing mit Kristall-Strasssteinen. Gebogene Stange (Banane) aus chirurgischem Stahl 316L\n\n. Stangendurchmesser: 1,6 cm\n. Stangenlänge: 10 mm
+P183|UV-Bauchnabelpiercing. Chirurgischer Stahl 316L. Stern. - Stangendurchmesser: 1,6 mm - Stangenlänge: 10 mm
+P184|Bauchnabelpiercing. Gebogene Stange (Banane) aus chirurgischem Stahl 316L.\n\n. Stangendurchmesser: 1,6 cm\n. Stangenlänge: 10 mm
+P185|Piercings Rock Attitude. Bauchnabelpiercing. Gebogene Stange (Banane) aus chirurgischem Stahl 316L.\n\n. Stangendurchmesser: 1,6 cm\n. Stangenlänge: 10 mm
+P186|Piercing Rock Attitude. Bauchnabelpiercing. Gebogene Stange (Banane) aus chirurgischem Stahl 316L.\n\n. Stangendurchmesser: 1,6 cm\n. Stangenlänge: 10 mm
+P187|Piercings. Bauchnabelpiercing. Chirurgischer Stahl 316L. Rock Attitude.
+P188|Bauchnabelpiercing. Stange aus chirurgischem Stahl 316L.\n. Stangendurchmesser: 1,6 cm\n. Stangenlänge: 10 mm
+P189|Bauchnabelpiercing. Chirurgischer Stahl 316L. Logo und Acrylperle. - Stangendurchmesser: 1,6 mm - Stangenlänge: 12 mm - Kugeldurchmesser: 5 mm - Logodurchmesser: 10 mm
+P190|Lange Modekette
+P191|Kette, lange Kette aus schwarzen synthetischen Perlen. Vorne mit einem Knoten gebunden
+P192|Modekette aus Metall. Bronzefarben. Stellt einen Tintenfisch dar.
+P193|Schmetterlingskette aus gealtertem Metall und Strass. Stellt einen Schmetterling dar
+P194|Kette mit handgefertigtem Anhänger aus Polymerton. Band aus Wildlederimitat.
+P195|Kette aus goldfarbenem Metall mit Strassanhänger
+P196|Mehrreihige Kette. Synthetische Perlen, Bänder aus Wildlederimitat und gewachster Baumwolle.
+P197|Hübsche hängende Schmetterlingsohrringe aus kupferfarbenem Metall und Strass.
+P198|Creolen aus Metall mit silberfarbenen Spitzen.
+P199|Herzförmige Ohrringe. Kupferfarbenes Metall und Strass
+P200|Ohrringe, verziert mit lila Federimitaten
+P201|Ohrringe für durchstochene Ohren. Aus Metall
+P202|Ohrringe für durchstochene Ohren. Chinesische Inschrift mit der Bedeutung „Freund“. Aus Metall
+P203|Herzförmige Ohrringe. Aus feinem graviertem Metall.
+P204|Haarband
+P205|Haarband aus marineblauem Stoff mit Vogelmuster. Vintage-Stil
+P206|Haarschmuck-Set
+P207|Set aus Haargummis, einem Scrunchie und zwei Haarspangen.
+P208|Haarreif
+P209|Roter Haarreif. Weiches, samtartiges Material. Für Jugendliche und/oder Erwachsene
+P210|Schwarzer Haarreif. Weiches, samtartiges Material. Für Jugendliche und/oder Erwachsene
+P211|Set Haarspangen
+P212|Set aus zwei Paar schwarzen Haarspangen, verziert mit Strass
+P213|Elastisches Stoff-Haarband, verziert mit einer großen, sehr mädchenhaften Schleife
+P214|Set Haargummis
+P215|Set dicker Haargummis in dezenten Farben zwischen Schwarz, Braun und Grau.
+P216|Set Scrunchies
+P217|Set Scrunchies in dezenten Farben in Brauntönen
+P218|Schmuck-Haargummi
+P219|Schmuck-Haargummi, auch als Armband getragen hübsch.
+P220|Elastisches Haarband. Mehrere Reihen Perlen
+P221|Elastisches Haarband aus Kunstleder und goldfarbenem Kettchen.
+P222|Rosa Haarband
+P223|Haarband. Kunststoffband in Rosa und Schwarz. Mit Zacken für besseren Halt.
+P224|Rotes Haarband
+P225|Haarband. Kunststoffband in Rot und Schwarz. Mit Zacken für besseren Halt.
+P226|Grünes Haarband
+P227|Haarband. Kunststoffband in Grün und Schwarz. Mit Zacken für besseren Halt.
+P228|Blaues Haarband
+P229|Haarband. Kunststoffband in Blau und Schwarz. Mit Zacken für besseren Halt.
+P230|Lila Haarband
+P231|Gelbes Haarband
+P232|Haarband. Kunststoffband in Gelb und Schwarz. Mit Zacken für besseren Halt.
+P233|Set modische Haargummis
+P234|Set Haargummis in Pastellfarben, einige mit Schleifen verziert
+P235|Set dicker, bunter und modischer Haargummis
+P236|Set Scrunchies
+P237|Set Haargummis und Scrunchies in sanften Farben
+P238|Set modische Haargummis mit leuchtend bunten Kunststoffblumen
+P239|Elastisches Haarband aus Blumenstoff, verziert mit einer hübschen Schleife
+P240|Haarband aus hellrosa Stoff, verziert mit einer hübschen Schleife
+P241|Elastisches Haarband aus rotem Stoff, verziert mit einer hübschen roten Schleife mit weißen Punkten
+P242|Set modische Scrunchies
+P243|Set aus 12 modischen Scrunchies, Bändern und Bärchen
+P244|Set Haargummis, die auch hübsch am Handgelenk getragen werden können
+P245|Haarspange
+P246|Große Haarspange aus emailliertem Metall und Strass
+P247|Pompon-Schlüsselanhänger
+P248|Einhorn-Pompon-Schlüsselanhänger. Kunstfell in Pastellrosa. Anhänger, Kettchen und Ring aus goldfarbenem Metall
+P249|Katzen-Pompon-Schlüsselanhänger. Kunstfell und Kunstlederstoff. Kettchen und Ring aus Metall.
+P250|Ballerina-Pompon-Schlüsselanhänger. Kunstfell, Strasssteine in verschiedenen Größen.
+P251|Katzen-Schlüsselanhänger
+P252|Katzen-Schlüsselanhänger aus Stoff, mit Glitzer bedeckt
+P253|Kawaii-Schlüsselanhänger
+P254|Sehr süßer Schlüsselanhänger in Form einer superkawaii Ente
+P255|Süßer Schlüsselanhänger. Superkawaii Einhorn-Puppe
+P256|Süßer Schlüsselanhänger. Superkawaii Bienen-Puppe
+P257|Süßer Schlüsselanhänger. Superkawaii Zahnfee-Puppe
+P258|Süßer Schlüsselanhänger. Superkawaii Wetter-und-Regenbogen-Puppe
+P259|Süßer Schlüsselanhänger. Superkawaii Astronauten-Puppe
+P260|Spiegel-Schlüsselanhänger
+P261|Magnetischer Schlüsselanhänger zum Aufklappen. Mit Spiegel im Inneren. Mit Strass verziert. Wird in seinem Etui verkauft. Aus Edelstahl.
+P262|Süßer Puppen-Schlüsselanhänger in Blautönen
+P263|Set Gummy-Armbänder
+P264|Set aus 6 Gummy-Armbändern. 2 lila, 2 schwarz und 2 rosa. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Gummi
+P265|Set aus 6 Gummy-Armbändern. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Kunststoff
+P266|Set Gummy-Armbänder
+P267|Set aus 4 Gummy-Armbändern. 2 weiß, 2 schwarz. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Gummi
+P268|Set aus 6 Gummy-Armbändern. 3 blau, 3 weiß. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Gummi
+P269|Armband-Set Italien
+P270|Set aus 6 Gummy-Armbändern in den Farben Italiens. 2 grün, 2 weiß, 2 rot. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Gummi
+P271|Set Gummy-Armbänder
+P272|Set aus 6 Gummy-Armbändern. 3 lila und 3 rosa. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Gummi
+P273|Set aus 6 Regenbogen-Gummy-Armbändern. 1 rot, 1 orange, 1 gelb, 1 grün, 1 blau, 1 lila. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Gummi
+P274|Rasta-Armband-Set
+P275|Set aus 3 Gummy-Armbändern in Rasta-Farben. 1 grün, 1 gelb, 1 rot. Für Jugendliche oder kleine Erwachsenenhandgelenke. Aus Gummi
+P276|Asiatisches Armband
+P277|Armband mit verstellbarer Größe. Porzellan- und Glasperlen.
+P278|Armband mit Anhängern aus Metall und versilbertem Harz.
+P279|Armband mit Metallanhängern und Glasperlen.
+P280|Mehrreihiges Armband. Aus Glasperlen und gehäkelten Fäden.
+P281|Armband aus synthetischen Perlen. Auf Elastikfaden aufgezogen
+P282|Manschettenarmband aus Kunststoffperlen. Auf Elastikfaden aufgezogen
+P283|Ein Manschettenarmband aus Kunststoffperlen. Auf Elastikfaden aufgezogen
+P284|Manschettenarmband aus Kunstleder
+P285|Manschettenarmband aus Kunstleder mit Glitzer
+P286|Set Armbänder
+P287|Set aus 2 starren Kunststoffarmreifen. Ideal für einen Teenager.
+P288|Set Armbänder. Glas-, Kunststoff- und Holzperlen. Auf Elastikfäden aufgezogen. Rot und Weiß.
+P289|Armband aus Glasperlen. Verschluss aus goldfarbenem Metall.
+P290|Armband aus Acryl- und Polymerperlen, auf Elastikfaden aufgezogen
+P291|Armband aus gealtertem Metall, Bronzeimitat. Großer roter Strassstein in einem Metallherz gefasst.
+P292|Kette aus Holzperlen. Halsumfang verstellbar.
+P293|Kette aus Metall, Strass und Perlen.
+P294|Kette auf Baumwollbändern, verziert mit großen Acrylperlen.
+P295|Mehrreihige Kette. Holz- und Glasperlen
+P296|Kette mit Anhänger aus Kunststoff und Silberfarbe.
+P297|Mehrreihiges Collier aus Glas- und Holzperlen, verstellbares Kettchen zum Verschließen.
+P298|Kette aus Perlmutt-Rondellen und Baumwollband.
+P299|Kette aus Perlmutt-Rondellen und Baumwollband.
+P300|Lange Kette mit feiner silberfarbener Kette und Glaskapselanhänger mit Mikrokügelchen im Inneren
+P301|Kette aus großen Acrylperlen.
+P302|Lange mehrreihige Kette aus Holzperlen.
+P303|Lange Kette aus Kokosholz.
+P304|Lange Kette aus Kokosholz.
+P305|Kette aus leichtem Metall, Holzperlen und hochwertigem transparentem Acryl.
+P306|Lange Kette ohne Verschluss. Unikat. Aus Acryl- und Glasperlen.
+P307|Lange Kette ohne Verschluss aus Holzperlen und Kunststoffkreiseln. Unikat
+P308|Kette aus gewachsten Baumwollbändern mit Glasanhänger
+P309|Kette aus blauen Glasrocailles und Perlmuttanhänger
+P310|Kurze Kette aus Holzperlen
+P311|Kette auf Baumwollband mit Holzperlen.
+P312|Lange Kette ganz aus Holzperlen.
+P313|Lange Kette ganz aus Holzperlen mit Muschel.
+P314|Kombi-Geldbörse
+P315|Geldbörse aus Stoff mit Kartenfach und Reißverschlusstasche. Die Geldbörse lässt sich komplett mit einem Reißverschluss schließen.
+P316|Geldbörse aus Kunstleder mit Kartenfach und Reißverschlusstasche. Die Geldbörse lässt sich komplett mit einem Reißverschluss schließen.
+P317|Geldbörse mit Metallbügel. Beschichtete Oberfläche.
+P318|Runde Geldbörse, 10 cm, aus Stoff mit sehr bunten Elefantenmotiven.
+P319|Geldbörse mit Metallbügel. Beschichtete Oberfläche. 10 cm x 8 cm ohne Verschlusshaken.
+P320|Geldbörse mit Metallbügel. Beschichtete Oberfläche. 11 cm x 8,5 cm ohne Verschlusshaken.
+P321|Geldbörse. Beschichtete Oberfläche.
+P322|Schal
+P323|Leichter Schal mit Farbverlauf von Gelb nach Hellblau, mit Schmetterlingsmotiven.
+P324|Leichter Schal mit Farbverlauf von Grau nach Hellrosa, mit Schmetterlingsmotiven.
+P325|Leichter Schal mit Blumenmotiven in leuchtenden Farben.
+P326|Kleines durchsichtiges blaues Tuch. Mit hübschen Fransen.
+P327|Gürtel 42/46
+P328|Verstellbarer Gürtel von Größe 42 bis 46.
+P329|Schalnadeln
+P330|Set aus 4 Schalnadeln. Zwei aus silberfarbenem und zwei aus goldfarbenem Metall.
+P331|Paar Fingerlose Handschuhe
+P332|Paar kurze fingerlose Handschuhe, leuchtend orange.
+P333|Paar lange fingerlose Handschuhe. Für Jugendliche oder Frauen.
+P334|Augenbrauenpiercing
+P335|Augenbrauenpiercing. Stange aus chirurgischem Stahl 316L. Ring 1,2 mm. Kugel 3 mm. Herzgröße 7 mm x 7 mm.
+P336|Augenbrauenpiercing. Stange aus chirurgischem Stahl 316L. Stangendurchmesser: 1,2 cm
+P337|Augenbrauenpiercing. Aus chirurgischem Stahl 316L.\n. Stangendurchmesser: 1,2 cm
+P338|Set Zungenpiercings
+P339|Set aus 2 Zungenpiercings. Stange aus chirurgischem Stahl 316L
+P340|Bauchnabelpiercing. Stangen und Kugeln aus Kunststoff
+P341|Zungenpiercing
+P342|Zungenpiercing. Chirurgischer Stahl 316L.\n- Stangendurchmesser: 1,6 mm\n- Stangenlänge: 16 mm
+P343|Zungenpiercing. Stange aus chirurgischem Stahl 316L
+P344|Set Holzperlen
+P345|Set aus 60 Holzperlen, 10 mm
+P346|Set aus 45 neuen silberfarben bemalten Holzperlen, 14 mm
+P347|Set aus 300 mehrfarbigen Holzperlen, 6 mm
+P348|Set aus 20 tropfenförmigen Holzperlen, 1,80 cm x 8 mm
+P349|Set aus 39 Holz-Rondellperlen von 7 mm bis 15 mm
+P350|Set aus 125 Holzperlen, 5/7 mm
+P351|Set aus 6 großen Holzperlen, 22 mm x 20 mm
+P352|Set Verschlüsse
+P353|Set aus 10 Knebelverschlüssen (Toggle) aus Metall
+P354|Nylonspule
+P355|Spule mit 25 Metern Nylonfaden.
+P356|Set aus 50 Anhängern
+P357|Set aus 50 Schmetterlingsanhängern aus Metall, 13 mm x 9 mm.
+P358|Set große Anhänger
+P359|4 Anhänger aus Metall, 40 mm x 32 mm
+P360|Set aus 115 Knöpfen
+P361|Set aus 115 Knöpfen in verschiedenen Größen und Farben
+P362|Set aus 19 Knöpfen
+P363|Set aus 19 Vintage-Knöpfen in verschiedenen Größen, Formen und Farben.
+P364|Set aus 9 Knöpfen
+P365|Set aus 9 Vintage-Knöpfen, 1 cm
+P366|Set aus 20 Knöpfen
+P367|Set aus 20 Perlmuttknöpfen, 1,5 cm
+P368|Set aus 12 Knöpfen
+P369|Set aus 12 Knöpfen, 1,8 cm
+P370|Set aus 35 Knöpfen
+P371|Set aus 35 Knöpfen, 1,4 cm
+P372|Set aus 10 Knöpfen
+P373|Set aus 10 Knöpfen, 2,5 cm
+P374|Set aus 10 Blumenknöpfen, 3 cm
+P375|Set aus 10 Knöpfen, 2 cm
+P376|Set aus 10 Knöpfen mit Marmoreffekt, 2,50 cm
+P377|Set aus 96 Knöpfen
+P378|Set aus 96 Kunststoffknöpfen in verschiedenen Größen. Gelb und Weiß.
+P379|Set aus 123 Knöpfen
+P380|Set aus 123 Kunststoffknöpfen in verschiedenen Größen.
